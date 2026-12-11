@@ -1,0 +1,174 @@
+{"id":"rosol-z-kurczaka-z-makaronem","titlePl":"Rosół z kurczaka z makaronem","titleEn":"Chicken broth with noodles","anchor":"en:chickens","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kotlet-de-volaille","titlePl":"Kotlet de volaille","titleEn":"Chicken de volaille cutlet","anchor":"en:chickens","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"piers-z-kurczaka-w-panierce","titlePl":"Pierś z kurczaka w panierce","titleEn":"Breaded chicken breast","anchor":"en:chickens","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"udka-z-kurczaka-pieczone-z-ziemniakami","titlePl":"Udka z kurczaka pieczone z ziemniakami","titleEn":"Roast chicken thighs with potatoes","anchor":"en:chickens","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"potrawka-z-kurczaka-z-ryzem","titlePl":"Potrawka z kurczaka z ryżem","titleEn":"Chicken fricassee with rice","anchor":"en:chickens","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kurczak-w-sosie-smietanowo-pieczarkowym","titlePl":"Kurczak w sosie śmietanowo-pieczarkowym","titleEn":"Chicken in creamy mushroom sauce","anchor":"en:chickens","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kurczak-tikka-masala","titlePl":"Kurczak tikka masala","titleEn":"Chicken tikka masala","anchor":"en:chickens","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"kurczak-curry-z-mlekiem-kokosowym","titlePl":"Kurczak curry z mlekiem kokosowym","titleEn":"Chicken curry with coconut milk","anchor":"en:chickens","meal":"obiad","cuisine":"tajska","classic":false}
+{"id":"kurczak-po-tajsku-z-bazylia","titlePl":"Kurczak po tajsku z bazylią","titleEn":"Thai basil chicken","anchor":"en:chickens","meal":"obiad","cuisine":"tajska","classic":true}
+{"id":"kurczak-w-slodko-kwasnym-sosie","titlePl":"Kurczak w słodko-kwaśnym sosie","titleEn":"Sweet and sour chicken","anchor":"en:chickens","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"salatka-cezar-z-kurczakiem","titlePl":"Sałatka cezar z kurczakiem","titleEn":"Chicken Caesar salad","anchor":"en:chickens","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"tortilla-z-kurczakiem-i-warzywami","titlePl":"Tortilla z kurczakiem i warzywami","titleEn":"Chicken and vegetable wrap","anchor":"en:chickens","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"kurczak-teriyaki-z-ryzem","titlePl":"Kurczak teriyaki z ryżem","titleEn":"Chicken teriyaki with rice","anchor":"en:chickens","meal":"kolacja","cuisine":"japońska","classic":true}
+{"id":"salatka-z-grillowanym-kurczakiem-i-awokado","titlePl":"Sałatka z grillowanym kurczakiem i awokado","titleEn":"Grilled chicken salad with avocado","anchor":"en:chickens","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"quesadilla-z-kurczakiem","titlePl":"Quesadilla z kurczakiem","titleEn":"Chicken quesadilla","anchor":"en:chickens","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"kurczak-gyros-z-sosem-czosnkowym","titlePl":"Kurczak gyros z sosem czosnkowym","titleEn":"Chicken gyros with garlic sauce","anchor":"en:chickens","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"kurczak-z-warzywami-z-woka","titlePl":"Kurczak z warzywami z woka","titleEn":"Chicken and vegetable stir-fry","anchor":"en:chickens","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"skrzydelka-z-kurczaka-w-miodzie-i-sosie-sojowym","titlePl":"Skrzydełka z kurczaka w miodzie i sosie sojowym","titleEn":"Honey soy chicken wings","anchor":"en:chickens","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"stripsy-z-kurczaka-w-platkach-kukurydzianych","titlePl":"Stripsy z kurczaka w płatkach kukurydzianych","titleEn":"Cornflake chicken strips","anchor":"en:chickens","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"szaszlyki-z-kurczaka-satay","titlePl":"Szaszłyki z kurczaka satay","titleEn":"Chicken satay skewers","anchor":"en:chickens","meal":"przekąska-deser","cuisine":"indonezyjska","classic":true}
+{"id":"pikantne-skrzydelka-buffalo","titlePl":"Pikantne skrzydełka buffalo","titleEn":"Buffalo chicken wings","anchor":"en:chickens","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"nuggetsy-z-kurczaka","titlePl":"Nuggetsy z kurczaka","titleEn":"Homemade chicken nuggets","anchor":"en:chickens","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"pasta-kanapkowa-z-kurczaka","titlePl":"Pasta kanapkowa z kurczaka","titleEn":"Chicken sandwich spread","anchor":"en:chickens","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"pieczen-z-indyka","titlePl":"Pieczeń z indyka","titleEn":"Roast turkey breast","anchor":"en:turkeys","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"indyk-w-sosie-koperkowym","titlePl":"Indyk w sosie koperkowym","titleEn":"Turkey in dill sauce","anchor":"en:turkeys","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"gulasz-z-indyka-z-papryka","titlePl":"Gulasz z indyka z papryką","titleEn":"Turkey goulash with peppers","anchor":"en:turkeys","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"roladki-z-indyka-ze-szpinakiem-i-feta","titlePl":"Roladki z indyka ze szpinakiem i fetą","titleEn":"Turkey roulades with spinach and feta","anchor":"en:turkeys","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kotlety-z-piersi-indyka-w-panierce-sezamowej","titlePl":"Kotlety z piersi indyka w panierce sezamowej","titleEn":"Sesame-crusted turkey cutlets","anchor":"en:turkeys","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"udziec-z-indyka-duszony-z-warzywami","titlePl":"Udziec z indyka duszony z warzywami","titleEn":"Braised turkey leg with vegetables","anchor":"en:turkeys","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"indyk-w-sosie-curry-z-ryzem","titlePl":"Indyk w sosie curry z ryżem","titleEn":"Turkey curry with rice","anchor":"en:turkeys","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"salatka-z-indykiem-i-zurawina","titlePl":"Sałatka z indykiem i żurawiną","titleEn":"Turkey and cranberry salad","anchor":"en:turkeys","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"indyk-stir-fry-z-brokulem","titlePl":"Indyk stir-fry z brokułem","titleEn":"Turkey and broccoli stir-fry","anchor":"en:turkeys","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"szaszlyki-z-indyka-z-cukinia","titlePl":"Szaszłyki z indyka z cukinią","titleEn":"Turkey and zucchini skewers","anchor":"en:turkeys","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"wrap-z-indykiem-i-hummusem","titlePl":"Wrap z indykiem i hummusem","titleEn":"Turkey and hummus wrap","anchor":"en:turkeys","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"indyk-w-sosie-musztardowo-miodowym","titlePl":"Indyk w sosie musztardowo-miodowym","titleEn":"Turkey in honey mustard sauce","anchor":"en:turkeys","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"poledwiczki-z-indyka-z-grillowanymi-warzywami","titlePl":"Polędwiczki z indyka z grillowanymi warzywami","titleEn":"Turkey tenderloin with grilled vegetables","anchor":"en:turkeys","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"kaczka-pieczona-z-jablkami","titlePl":"Kaczka pieczona z jabłkami","titleEn":"Roast duck with apples","anchor":"en:ducks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"piers-z-kaczki-z-sosem-wisniowym","titlePl":"Pierś z kaczki z sosem wiśniowym","titleEn":"Duck breast with cherry sauce","anchor":"en:ducks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"udka-kacze-duszone-z-czerwona-kapusta","titlePl":"Udka kacze duszone z czerwoną kapustą","titleEn":"Braised duck legs with red cabbage","anchor":"en:ducks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kaczka-z-pyzami-i-modra-kapusta","titlePl":"Kaczka z pyzami i modrą kapustą","titleEn":"Duck with potato dumplings and red cabbage","anchor":"en:ducks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"confit-z-kaczych-udek","titlePl":"Confit z kaczych udek","titleEn":"Duck leg confit","anchor":"en:ducks","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"kaczka-w-pomaranczach","titlePl":"Kaczka w pomarańczach","titleEn":"Duck à l'orange","anchor":"en:ducks","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"czernina","titlePl":"Czernina","titleEn":"Polish duck blood soup","anchor":"en:ducks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"salatka-z-piersia-kaczki-i-gruszka","titlePl":"Sałatka z piersią kaczki i gruszką","titleEn":"Duck breast salad with pear","anchor":"en:ducks","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"kaczka-po-pekinsku-w-nalesnikach","titlePl":"Kaczka po pekińsku w naleśnikach","titleEn":"Peking-style duck pancakes","anchor":"en:ducks","meal":"kolacja","cuisine":"chińska","classic":true}
+{"id":"piers-z-kaczki-z-kasza-jeczmienna-i-burakami","titlePl":"Pierś z kaczki z kaszą jęczmienną i burakami","titleEn":"Duck breast with barley and beetroot","anchor":"en:ducks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"kaczka-z-makaronem-ryzowym-i-warzywami","titlePl":"Kaczka z makaronem ryżowym i warzywami","titleEn":"Duck with rice noodles and vegetables","anchor":"en:ducks","meal":"kolacja","cuisine":"wietnamska","classic":false}
+{"id":"rillettes-z-kaczki","titlePl":"Rillettes z kaczki","titleEn":"Duck rillettes","anchor":"en:ducks","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"gesina-pieczona-z-jablkami-i-majerankiem","titlePl":"Gęsina pieczona z jabłkami i majerankiem","titleEn":"Roast goose with apples and marjoram","anchor":"en:geese","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"piers-gesi-z-sosem-zurawinowym","titlePl":"Pierś gęsi z sosem żurawinowym","titleEn":"Goose breast with cranberry sauce","anchor":"en:geese","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"udka-gesie-z-kluskami-slaskimi","titlePl":"Udka gęsie z kluskami śląskimi","titleEn":"Goose legs with Silesian dumplings","anchor":"en:geese","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"ges-duszona-z-kapusta-kiszona","titlePl":"Gęś duszona z kapustą kiszoną","titleEn":"Goose braised with sauerkraut","anchor":"en:geese","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"gesina-na-sw-marcina-z-kasza-gryczana","titlePl":"Gęsina na św. Marcina z kaszą gryczaną","titleEn":"St. Martin's goose with buckwheat","anchor":"en:geese","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"piers-gesi-z-modra-kapusta-i-pyzami","titlePl":"Pierś gęsi z modrą kapustą i pyzami","titleEn":"Goose breast with red cabbage and dumplings","anchor":"en:geese","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kotlet-schabowy-z-ziemniakami-i-mizeria","titlePl":"Kotlet schabowy z ziemniakami i mizerią","titleEn":"Pork schnitzel with potatoes and cucumber salad","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"karkowka-duszona-w-cebuli","titlePl":"Karkówka duszona w cebuli","titleEn":"Pork neck braised in onions","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"schab-pieczony-ze-sliwkami","titlePl":"Schab pieczony ze śliwkami","titleEn":"Roast pork loin with prunes","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"golonka-pieczona-w-piwie","titlePl":"Golonka pieczona w piwie","titleEn":"Beer-roasted pork knuckle","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"bigos","titlePl":"Bigos","titleEn":"Hunter's stew (bigos)","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zeberka-pieczone-w-miodzie","titlePl":"Żeberka pieczone w miodzie","titleEn":"Honey-roasted pork ribs","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"gulasz-wieprzowy","titlePl":"Gulasz wieprzowy","titleEn":"Pork goulash","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"wieprzowina-w-sosie-slodko-kwasnym","titlePl":"Wieprzowina w sosie słodko-kwaśnym","titleEn":"Sweet and sour pork","anchor":"en:pork","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"zrazy-wieprzowe-z-ogorkiem","titlePl":"Zrazy wieprzowe z ogórkiem","titleEn":"Pork roulades with pickles","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"poledwiczki-wieprzowe-w-sosie-kurkowym","titlePl":"Polędwiczki wieprzowe w sosie kurkowym","titleEn":"Pork tenderloin in chanterelle sauce","anchor":"en:pork","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"karkowka-z-grilla-z-salatka","titlePl":"Karkówka z grilla z sałatką","titleEn":"Grilled pork neck with salad","anchor":"en:pork","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"szaszlyki-wieprzowe-z-cebula-i-papryka","titlePl":"Szaszłyki wieprzowe z cebulą i papryką","titleEn":"Pork skewers with onion and peppers","anchor":"en:pork","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"wieprzowina-pulled-pork-w-bulce","titlePl":"Wieprzowina pulled pork w bułce","titleEn":"Pulled pork sandwich","anchor":"en:pork","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"tacos-z-wieprzowina","titlePl":"Tacos z wieprzowiną","titleEn":"Pork tacos","anchor":"en:pork","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"wieprzowina-z-warzywami-z-woka","titlePl":"Wieprzowina z warzywami z woka","titleEn":"Pork and vegetable stir-fry","anchor":"en:pork","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"souvlaki-wieprzowe-z-pita","titlePl":"Souvlaki wieprzowe z pitą","titleEn":"Pork souvlaki with pita","anchor":"en:pork","meal":"kolacja","cuisine":"grecka","classic":true}
+{"id":"bulgogi-z-wieprzowina","titlePl":"Bulgogi z wieprzowiną","titleEn":"Korean spicy pork bulgogi","anchor":"en:pork","meal":"kolacja","cuisine":"koreańska","classic":false}
+{"id":"zrazy-wolowe-zawijane-z-kasza-gryczana","titlePl":"Zrazy wołowe zawijane z kaszą gryczaną","titleEn":"Beef roulades with buckwheat","anchor":"en:beef","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"gulasz-wolowy-z-papryka","titlePl":"Gulasz wołowy z papryką","titleEn":"Beef goulash with paprika","anchor":"en:beef","meal":"obiad","cuisine":"węgierska","classic":true}
+{"id":"rosol-wolowy","titlePl":"Rosół wołowy","titleEn":"Beef broth","anchor":"en:beef","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"sztuka-miesa-z-chrzanem","titlePl":"Sztuka mięsa z chrzanem","titleEn":"Boiled beef with horseradish sauce","anchor":"en:beef","meal":"obiad","cuisine":"austriacka","classic":true}
+{"id":"wolowina-po-burgundzku","titlePl":"Wołowina po burgundzku","titleEn":"Beef bourguignon","anchor":"en:beef","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"pieczen-wolowa-w-sosie-wlasnym","titlePl":"Pieczeń wołowa w sosie własnym","titleEn":"Pot roast beef in its own gravy","anchor":"en:beef","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"strogonow-wolowy","titlePl":"Strogonow wołowy","titleEn":"Beef stroganoff","anchor":"en:beef","meal":"obiad","cuisine":"rosyjska","classic":true}
+{"id":"chili-con-carne-z-wolowina","titlePl":"Chili con carne z wołowiną","titleEn":"Beef chili con carne","anchor":"en:beef","meal":"obiad","cuisine":"meksykańska","classic":true}
+{"id":"wolowina-z-brokulami","titlePl":"Wołowina z brokułami","titleEn":"Beef and broccoli","anchor":"en:beef","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"stek-wolowy-z-maslem-czosnkowym","titlePl":"Stek wołowy z masłem czosnkowym","titleEn":"Beef steak with garlic butter","anchor":"en:beef","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"tatar-wolowy","titlePl":"Tatar wołowy","titleEn":"Beef tartare","anchor":"en:beef","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-z-wolowina-po-tajsku","titlePl":"Sałatka z wołowiną po tajsku","titleEn":"Thai beef salad","anchor":"en:beef","meal":"kolacja","cuisine":"tajska","classic":false}
+{"id":"fajitas-z-wolowina","titlePl":"Fajitas z wołowiną","titleEn":"Beef fajitas","anchor":"en:beef","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"bulgogi-wolowe-z-ryzem","titlePl":"Bulgogi wołowe z ryżem","titleEn":"Beef bulgogi with rice","anchor":"en:beef","meal":"kolacja","cuisine":"koreańska","classic":true}
+{"id":"rostbef-na-zimno-z-sosem-tatarskim","titlePl":"Rostbef na zimno z sosem tatarskim","titleEn":"Cold roast beef with tartare sauce","anchor":"en:beef","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"pho-z-wolowina","titlePl":"Pho z wołowiną","titleEn":"Beef pho","anchor":"en:beef","meal":"kolacja","cuisine":"wietnamska","classic":true}
+{"id":"sznycel-wiedenski","titlePl":"Sznycel wiedeński","titleEn":"Wiener schnitzel","anchor":"en:veal-meat","meal":"obiad","cuisine":"austriacka","classic":true}
+{"id":"potrawka-cieleca-z-koperkiem","titlePl":"Potrawka cielęca z koperkiem","titleEn":"Veal fricassee with dill","anchor":"en:veal-meat","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"ossobuco","titlePl":"Ossobuco","titleEn":"Osso buco","anchor":"en:veal-meat","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"saltimbocca-cieleca","titlePl":"Saltimbocca cielęca","titleEn":"Veal saltimbocca","anchor":"en:veal-meat","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"pieczen-cieleca-z-warzywami","titlePl":"Pieczeń cielęca z warzywami","titleEn":"Roast veal with vegetables","anchor":"en:veal-meat","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"gulasz-cielecy-z-papryka","titlePl":"Gulasz cielęcy z papryką","titleEn":"Veal paprikash","anchor":"en:veal-meat","meal":"obiad","cuisine":"węgierska","classic":false}
+{"id":"cielecina-w-sosie-cytrynowym","titlePl":"Cielęcina w sosie cytrynowym","titleEn":"Veal piccata","anchor":"en:veal-meat","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"blanquette-z-cieleciny","titlePl":"Blanquette z cielęciny","titleEn":"Veal blanquette","anchor":"en:veal-meat","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"udziec-jagniecy-pieczony-z-rozmarynem","titlePl":"Udziec jagnięcy pieczony z rozmarynem","titleEn":"Roast leg of lamb with rosemary","anchor":"en:lamb-meat","meal":"obiad","cuisine":"domowa","classic":true}
+{"id":"gulasz-jagniecy-z-ciecierzyca","titlePl":"Gulasz jagnięcy z ciecierzycą","titleEn":"Lamb stew with chickpeas","anchor":"en:lamb-meat","meal":"obiad","cuisine":"północnoafrykańska","classic":false}
+{"id":"tagine-jagniecy-z-morelami","titlePl":"Tagine jagnięcy z morelami","titleEn":"Lamb tagine with apricots","anchor":"en:lamb-meat","meal":"obiad","cuisine":"północnoafrykańska","classic":true}
+{"id":"kotleciki-jagniece-z-ziemniakami","titlePl":"Kotleciki jagnięce z ziemniakami","titleEn":"Lamb chops with potatoes","anchor":"en:lamb-meat","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"jagniecina-curry-rogan-josh","titlePl":"Jagnięcina curry rogan josh","titleEn":"Lamb rogan josh","anchor":"en:lamb-meat","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"kleftiko","titlePl":"Kleftiko","titleEn":"Greek slow-roasted lamb kleftiko","anchor":"en:lamb-meat","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"szaszlyki-jagniece-z-ryzem","titlePl":"Szaszłyki jagnięce z ryżem","titleEn":"Lamb kebabs with rice","anchor":"en:lamb-meat","meal":"obiad","cuisine":"turecka","classic":false}
+{"id":"jagniecina-duszona-z-fasola","titlePl":"Jagnięcina duszona z fasolą","titleEn":"Lamb stew with white beans","anchor":"en:lamb-meat","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"krolik-w-smietanie","titlePl":"Królik w śmietanie","titleEn":"Rabbit in sour cream","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"krolik-pieczony-z-musztarda","titlePl":"Królik pieczony z musztardą","titleEn":"Rabbit with mustard","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"krolik-duszony-w-winie-z-warzywami","titlePl":"Królik duszony w winie z warzywami","titleEn":"Rabbit braised in wine with vegetables","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"pasztet-z-krolika","titlePl":"Pasztet z królika","titleEn":"Rabbit pâté","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"potrawka-z-krolika-z-koperkiem","titlePl":"Potrawka z królika z koperkiem","titleEn":"Rabbit fricassee with dill","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"krolik-po-wlosku-z-oliwkami","titlePl":"Królik po włosku z oliwkami","titleEn":"Italian rabbit with olives","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"krolik-z-czosnkiem-i-rozmarynem","titlePl":"Królik z czosnkiem i rozmarynem","titleEn":"Rabbit with garlic and rosemary","anchor":"en:rabbit-meat","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"kotlety-mielone-z-ziemniakami","titlePl":"Kotlety mielone z ziemniakami","titleEn":"Polish meat patties with potatoes","anchor":"en:ground-meats","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"golabki-w-sosie-pomidorowym","titlePl":"Gołąbki w sosie pomidorowym","titleEn":"Cabbage rolls in tomato sauce","anchor":"en:ground-meats","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pulpety-w-sosie-koperkowym","titlePl":"Pulpety w sosie koperkowym","titleEn":"Meatballs in dill sauce","anchor":"en:ground-meats","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"spaghetti-bolognese","titlePl":"Spaghetti bolognese","titleEn":"Spaghetti bolognese","anchor":"en:ground-meats","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"lasagne-z-miesem","titlePl":"Lasagne z mięsem","titleEn":"Meat lasagne","anchor":"en:ground-meats","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"pierogi-z-miesem","titlePl":"Pierogi z mięsem","titleEn":"Meat pierogi","anchor":"en:ground-meats","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"klopsiki-po-szwedzku","titlePl":"Klopsiki po szwedzku","titleEn":"Swedish meatballs","anchor":"en:ground-meats","meal":"obiad","cuisine":"skandynawska","classic":true}
+{"id":"musaka","titlePl":"Musaka","titleEn":"Moussaka","anchor":"en:ground-meats","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"pieczen-rzymska","titlePl":"Pieczeń rzymska","titleEn":"Polish meatloaf","anchor":"en:ground-meats","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"burgery-wolowe","titlePl":"Burgery wołowe","titleEn":"Homemade beef burgers","anchor":"en:ground-meats","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"kofty-z-sosem-jogurtowym","titlePl":"Kofty z sosem jogurtowym","titleEn":"Kofta with yogurt sauce","anchor":"en:ground-meats","meal":"kolacja","cuisine":"bliskowschodnia","classic":true}
+{"id":"papryka-faszerowana-miesem-i-ryzem","titlePl":"Papryka faszerowana mięsem i ryżem","titleEn":"Peppers stuffed with meat and rice","anchor":"en:ground-meats","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"tacos-z-miesem-mielonym","titlePl":"Tacos z mięsem mielonym","titleEn":"Ground beef tacos","anchor":"en:ground-meats","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"cevapcici-z-ajvarem","titlePl":"Ćevapčići z ajvarem","titleEn":"Ćevapčići with ajvar","anchor":"en:ground-meats","meal":"kolacja","cuisine":"bałkańska","classic":true}
+{"id":"zapiekanka-ziemniaczana-z-miesem-mielonym","titlePl":"Zapiekanka ziemniaczana z mięsem mielonym","titleEn":"Shepherd's pie","anchor":"en:ground-meats","meal":"kolacja","cuisine":"brytyjska","classic":true}
+{"id":"mieso-mielone-z-ryzem-i-warzywami-po-azjatycku","titlePl":"Mięso mielone z ryżem i warzywami po azjatycku","titleEn":"Asian ground meat with rice and vegetables","anchor":"en:ground-meats","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"zoladki-drobiowe-w-sosie-wlasnym","titlePl":"Żołądki drobiowe w sosie własnym","titleEn":"Chicken gizzards in gravy","anchor":"en:gizzards","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"gulasz-z-zoladkow-z-kasza","titlePl":"Gulasz z żołądków z kaszą","titleEn":"Gizzard goulash with groats","anchor":"en:gizzards","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zoladki-duszone-z-warzywami","titlePl":"Żołądki duszone z warzywami","titleEn":"Braised gizzards with vegetables","anchor":"en:gizzards","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-z-zoladkow-drobiowych","titlePl":"Zupa z żołądków drobiowych","titleEn":"Chicken gizzard soup","anchor":"en:gizzards","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zoladki-w-sosie-pomidorowym-z-makaronem","titlePl":"Żołądki w sosie pomidorowym z makaronem","titleEn":"Gizzards in tomato sauce with pasta","anchor":"en:gizzards","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"zoladki-smazone-z-cebula","titlePl":"Żołądki smażone z cebulą","titleEn":"Fried gizzards with onions","anchor":"en:gizzards","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"boczek-pieczony-z-ziemniakami","titlePl":"Boczek pieczony z ziemniakami","titleEn":"Roast pork belly with potatoes","anchor":"en:pork-belly","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"boczek-duszony-z-kapusta","titlePl":"Boczek duszony z kapustą","titleEn":"Pork belly braised with cabbage","anchor":"en:pork-belly","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"chrupiacy-boczek-z-jablkami","titlePl":"Chrupiący boczek z jabłkami","titleEn":"Crispy pork belly with apples","anchor":"en:pork-belly","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"boczek-po-chinsku-czerwono-duszony","titlePl":"Boczek po chińsku czerwono duszony","titleEn":"Red-braised pork belly","anchor":"en:pork-belly","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"rolada-z-boczku-z-ziolami","titlePl":"Rolada z boczku z ziołami","titleEn":"Herb-rolled pork belly porchetta","anchor":"en:pork-belly","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"boczek-w-sosie-piwnym","titlePl":"Boczek w sosie piwnym","titleEn":"Pork belly in beer sauce","anchor":"en:pork-belly","meal":"obiad","cuisine":"niemiecka","classic":false}
+{"id":"samgyeopsal-z-salata","titlePl":"Samgyeopsal z sałatą","titleEn":"Korean grilled pork belly with lettuce","anchor":"en:pork-belly","meal":"kolacja","cuisine":"koreańska","classic":true}
+{"id":"buleczki-bao-z-boczkiem","titlePl":"Bułeczki bao z boczkiem","titleEn":"Pork belly bao buns","anchor":"en:pork-belly","meal":"kolacja","cuisine":"chińska","classic":true}
+{"id":"boczek-z-grilla-z-salatka-ziemniaczana","titlePl":"Boczek z grilla z sałatką ziemniaczaną","titleEn":"Grilled pork belly with potato salad","anchor":"en:pork-belly","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"boczek-glazurowany-z-ryzem-i-ogorkiem","titlePl":"Boczek glazurowany z ryżem i ogórkiem","titleEn":"Glazed pork belly rice bowl","anchor":"en:pork-belly","meal":"kolacja","cuisine":"japońska","classic":false}
+{"id":"smalec-ze-skwarkami-i-jablkiem","titlePl":"Smalec ze skwarkami i jabłkiem","titleEn":"Lard spread with cracklings and apple","anchor":"en:pork-belly","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"boczek-z-grilla-z-warzywami","titlePl":"Boczek z grilla z warzywami","titleEn":"Grilled pork belly with vegetables","anchor":"en:pork-belly","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-wieprzowa-z-cebula","titlePl":"Wątróbka wieprzowa z cebulą","titleEn":"Pork liver with onions","anchor":"en:pork-liver","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pasztet-pieczony-z-watrobki","titlePl":"Pasztet pieczony z wątróbki","titleEn":"Baked liver pâté","anchor":"en:pork-liver","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"watrobka-wieprzowa-w-sosie-pieczarkowym","titlePl":"Wątróbka wieprzowa w sosie pieczarkowym","titleEn":"Pork liver in mushroom sauce","anchor":"en:pork-liver","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"watrobka-duszona-z-jablkiem","titlePl":"Wątróbka duszona z jabłkiem","titleEn":"Pork liver braised with apple","anchor":"en:pork-liver","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"leberknodel-z-watrobki","titlePl":"Leberknödel z wątróbki","titleEn":"Liver dumplings","anchor":"en:pork-liver","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"pasztetowka-domowa","titlePl":"Pasztetówka domowa","titleEn":"Homemade liver sausage spread","anchor":"en:pork-liver","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-smazona-z-ziemniakami-puree","titlePl":"Wątróbka smażona z ziemniakami purée","titleEn":"Fried liver with mashed potatoes","anchor":"en:pork-liver","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-w-panierce","titlePl":"Wątróbka w panierce","titleEn":"Breaded pork liver","anchor":"en:pork-liver","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-z-papryka-i-cebula","titlePl":"Wątróbka z papryką i cebulą","titleEn":"Pork liver with peppers and onion","anchor":"en:pork-liver","meal":"kolacja","cuisine":"węgierska","classic":false}
+{"id":"kanapki-z-pasztetem-i-ogorkiem","titlePl":"Kanapki z pasztetem i ogórkiem","titleEn":"Pâté sandwiches with pickles","anchor":"en:pork-liver","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-na-kwasno","titlePl":"Wątróbka na kwaśno","titleEn":"Sour-style pork liver","anchor":"en:pork-liver","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-z-grilla-z-salatka","titlePl":"Wątróbka z grilla z sałatką","titleEn":"Grilled liver with salad","anchor":"en:pork-liver","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"watrobka-wolowa-po-wenecku","titlePl":"Wątróbka wołowa po wenecku","titleEn":"Venetian-style liver with onions","anchor":"en:beef-livers","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"watrobka-wolowa-w-sosie-smietanowym","titlePl":"Wątróbka wołowa w sosie śmietanowym","titleEn":"Beef liver in cream sauce","anchor":"en:beef-livers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"watrobka-wolowa-z-boczkiem-i-cebula","titlePl":"Wątróbka wołowa z boczkiem i cebulą","titleEn":"Liver and bacon with onions","anchor":"en:beef-livers","meal":"obiad","cuisine":"brytyjska","classic":true}
+{"id":"watrobka-wolowa-ze-stroganowem","titlePl":"Wątróbka wołowa ze stroganowem","titleEn":"Beef liver stroganoff","anchor":"en:beef-livers","meal":"obiad","cuisine":"rosyjska","classic":false}
+{"id":"watrobka-wolowa-z-puree-i-jablkami","titlePl":"Wątróbka wołowa z puree i jabłkami","titleEn":"Beef liver with mash and apples","anchor":"en:beef-livers","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"watrobka-wolowa-duszona-z-warzywami","titlePl":"Wątróbka wołowa duszona z warzywami","titleEn":"Beef liver braised with vegetables","anchor":"en:beef-livers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"watrobka-drobiowa-z-jablkiem-i-cebula","titlePl":"Wątróbka drobiowa z jabłkiem i cebulą","titleEn":"Chicken livers with apple and onion","anchor":"en:chicken-liver","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"watrobka-drobiowa-w-sosie-smietanowym-z-ryzem","titlePl":"Wątróbka drobiowa w sosie śmietanowym z ryżem","titleEn":"Creamy chicken livers with rice","anchor":"en:chicken-liver","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"risotto-z-watrobka-drobiowa","titlePl":"Risotto z wątróbką drobiową","titleEn":"Risotto with chicken livers","anchor":"en:chicken-liver","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"makaron-z-watrobka-drobiowa-i-szalwia","titlePl":"Makaron z wątróbką drobiową i szałwią","titleEn":"Pasta with chicken livers and sage","anchor":"en:chicken-liver","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"watrobka-drobiowa-z-kasza-gryczana","titlePl":"Wątróbka drobiowa z kaszą gryczaną","titleEn":"Chicken livers with buckwheat","anchor":"en:chicken-liver","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"watrobka-drobiowa-po-azjatycku-z-warzywami","titlePl":"Wątróbka drobiowa po azjatycku z warzywami","titleEn":"Asian-style chicken livers with vegetables","anchor":"en:chicken-liver","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"pasta-z-watrobki-drobiowej","titlePl":"Pasta z wątróbki drobiowej","titleEn":"Chicken liver pâté","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"salatka-z-watrobka-drobiowa-i-rukola","titlePl":"Sałatka z wątróbką drobiową i rukolą","titleEn":"Warm chicken liver salad with rocket","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"crostini-z-watrobka","titlePl":"Crostini z wątróbką","titleEn":"Tuscan chicken liver crostini","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"watrobka-drobiowa-z-zurawina","titlePl":"Wątróbka drobiowa z żurawiną","titleEn":"Chicken livers with cranberries","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"watrobka-drobiowa-w-winie-z-grzankami","titlePl":"Wątróbka drobiowa w winie z grzankami","titleEn":"Chicken livers in wine on toast","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"watrobka-drobiowa-po-zydowsku-z-jajkiem","titlePl":"Wątróbka drobiowa po żydowsku z jajkiem","titleEn":"Chopped chicken liver with egg","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"żydowska","classic":true}
