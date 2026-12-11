@@ -1021,3 +1021,166 @@
 {"id":"ogorki-konserwowe-w-plasterkach-z-miodem","titlePl":"Ogórki konserwowe w plasterkach z miodem","titleEn":"Bread and butter pickles","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
 {"id":"tortilla-rolls-z-ogorkiem-i-szynka","titlePl":"Tortilla rolls z ogórkiem i szynką","titleEn":"Ham and gherkin tortilla pinwheels","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"domowa","classic":false}
 {"id":"kanapki-z-pasta-tatarska","titlePl":"Kanapki z pastą tatarską","titleEn":"Tartare spread sandwiches","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"owsianka-na-mleku-z-owocami","titlePl":"Owsianka na mleku z owocami","titleEn":"Porridge with milk and fruit","anchor":"en:milks","meal":"śniadanie","cuisine":"domowa","classic":true}
+{"id":"zupa-mleczna-z-kluskami-lanymi","titlePl":"Zupa mleczna z kluskami lanymi","titleEn":"Milk soup with drop noodles","anchor":"en:milks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"kasza-manna-na-mleku-z-sokiem-malinowym","titlePl":"Kasza manna na mleku z sokiem malinowym","titleEn":"Semolina porridge with raspberry syrup","anchor":"en:milks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"nalesniki-na-mleku-z-dzemem","titlePl":"Naleśniki na mleku z dżemem","titleEn":"Milk crêpes with jam","anchor":"en:milks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"tosty-francuskie","titlePl":"Tosty francuskie","titleEn":"French toast","anchor":"en:milks","meal":"śniadanie","cuisine":"francuska","classic":true}
+{"id":"pancakes-z-syropem-klonowym","titlePl":"Pancakes z syropem klonowym","titleEn":"Buttermilk-style pancakes with maple syrup","anchor":"en:milks","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"kakao-z-grzankami","titlePl":"Kakao z grzankami","titleEn":"Hot cocoa with toast","anchor":"en:milks","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"zupa-mleczna-z-ryzem","titlePl":"Zupa mleczna z ryżem","titleEn":"Milk soup with rice","anchor":"en:milks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"makaron-z-serem-zapiekany","titlePl":"Makaron z serem zapiekany","titleEn":"Baked macaroni and cheese","anchor":"en:milks","meal":"obiad","cuisine":"amerykańska","classic":true}
+{"id":"lasagne-z-sosem-beszamelowym-i-szynka","titlePl":"Lasagne z sosem beszamelowym i szynką","titleEn":"Ham and béchamel lasagne","anchor":"en:milks","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kurczak-w-sosie-beszamelowym-z-brokulami","titlePl":"Kurczak w sosie beszamelowym z brokułami","titleEn":"Chicken and broccoli in béchamel","anchor":"en:milks","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"placki-na-mleku-z-jablkami","titlePl":"Placki na mleku z jabłkami","titleEn":"Milk pancakes with apples","anchor":"en:milks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zapiekanka-ziemniaczana-z-mlekiem-i-szynka","titlePl":"Zapiekanka ziemniaczana z mlekiem i szynką","titleEn":"Potato and ham bake with milk","anchor":"en:milks","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"dorsz-duszony-w-mleku","titlePl":"Dorsz duszony w mleku","titleEn":"Cod poached in milk","anchor":"en:milks","meal":"obiad","cuisine":"portugalska","classic":false}
+{"id":"budyn-waniliowy","titlePl":"Budyń waniliowy","titleEn":"Vanilla pudding","anchor":"en:milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"ryz-na-mleku-z-cynamonem","titlePl":"Ryż na mleku z cynamonem","titleEn":"Rice pudding with cinnamon","anchor":"en:milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"panna-cotta","titlePl":"Panna cotta","titleEn":"Panna cotta","anchor":"en:milks","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"creme-brulee","titlePl":"Crème brûlée","titleEn":"Crème brûlée","anchor":"en:milks","meal":"przekąska-deser","cuisine":"francuska","classic":true}
+{"id":"koktajl-mleczny-truskawkowy","titlePl":"Koktajl mleczny truskawkowy","titleEn":"Strawberry milkshake","anchor":"en:milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"kisiel-mleczny","titlePl":"Kisiel mleczny","titleEn":"Milk kissel","anchor":"en:milks","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"flan-karmelowy","titlePl":"Flan karmelowy","titleEn":"Caramel flan","anchor":"en:milks","meal":"przekąska-deser","cuisine":"hiszpańska","classic":true}
+{"id":"kajmak-domowy","titlePl":"Kajmak domowy","titleEn":"Homemade dulce de leche","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"tort-orzechowy-z-masa-kajmakowa","titlePl":"Tort orzechowy z masą kajmakową","titleEn":"Walnut cake with dulce de leche","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"krowki-domowe","titlePl":"Krówki domowe","titleEn":"Homemade Polish fudge","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"tres-leches","titlePl":"Tres leches","titleEn":"Tres leches cake","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"meksykańska","classic":true}
+{"id":"banoffee-pie","titlePl":"Banoffee pie","titleEn":"Banoffee pie","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"brytyjska","classic":true}
+{"id":"brigadeiros","titlePl":"Brigadeiros","titleEn":"Brigadeiros","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"południowoamerykańska","classic":true}
+{"id":"lody-bez-maszyny-z-mlekiem-skondensowanym","titlePl":"Lody bez maszyny z mlekiem skondensowanym","titleEn":"No-churn ice cream","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"wafle-z-masa-kajmakowa","titlePl":"Wafle z masą kajmakową","titleEn":"Wafers with dulce de leche","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"mazurek-kajmakowy","titlePl":"Mazurek kajmakowy","titleEn":"Caramel mazurek","anchor":"en:condensed-milks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"makaron-carbonara-ze-smietanka","titlePl":"Makaron carbonara ze śmietanką","titleEn":"Creamy carbonara","anchor":"en:creams","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kurczak-w-sosie-smietankowo-czosnkowym","titlePl":"Kurczak w sosie śmietankowo-czosnkowym","titleEn":"Chicken in garlic cream sauce","anchor":"en:creams","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"poledwiczki-w-sosie-smietankowym-z-zielonym-pieprzem","titlePl":"Polędwiczki w sosie śmietankowym z zielonym pieprzem","titleEn":"Pork tenderloin in green peppercorn cream","anchor":"en:creams","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"fettuccine-alfredo","titlePl":"Fettuccine Alfredo","titleEn":"Fettuccine Alfredo","anchor":"en:creams","meal":"obiad","cuisine":"amerykańska","classic":true}
+{"id":"zupa-krem-z-pieczarek","titlePl":"Zupa krem z pieczarek","titleEn":"Cream of mushroom soup","anchor":"en:creams","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"losos-w-sosie-smietankowym-z-koperkiem","titlePl":"Łosoś w sosie śmietankowym z koperkiem","titleEn":"Salmon in dill cream sauce","anchor":"en:creams","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"penne-z-kurczakiem-i-suszonymi-pomidorami-w-smietanie","titlePl":"Penne z kurczakiem i suszonymi pomidorami w śmietanie","titleEn":"Creamy chicken penne with sun-dried tomatoes","anchor":"en:creams","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"ziemniaki-zapiekane-w-smietance","titlePl":"Ziemniaki zapiekane w śmietance","titleEn":"Potatoes baked in cream","anchor":"en:creams","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"bita-smietana-z-truskawkami","titlePl":"Bita śmietana z truskawkami","titleEn":"Strawberries and whipped cream","anchor":"en:creams","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"tiramisu-bez-jajek","titlePl":"Tiramisu bez jajek","titleEn":"Egg-free tiramisu","anchor":"en:creams","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"mus-czekoladowy","titlePl":"Mus czekoladowy","titleEn":"Chocolate mousse","anchor":"en:creams","meal":"przekąska-deser","cuisine":"francuska","classic":true}
+{"id":"lody-waniliowe-domowe","titlePl":"Lody waniliowe domowe","titleEn":"Homemade vanilla ice cream","anchor":"en:creams","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"eton-mess","titlePl":"Eton mess","titleEn":"Eton mess","anchor":"en:creams","meal":"przekąska-deser","cuisine":"brytyjska","classic":true}
+{"id":"rurki-z-kremem","titlePl":"Rurki z kremem","titleEn":"Cream horns","anchor":"en:creams","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"bezowy-tort-pavlova","titlePl":"Bezowy tort Pavlova","titleEn":"Pavlova","anchor":"en:creams","meal":"przekąska-deser","cuisine":"domowa","classic":true}
+{"id":"zurek-ze-smietana-i-jajkiem","titlePl":"Żurek ze śmietaną i jajkiem","titleEn":"Sour rye soup with cream and egg","anchor":"en:fermented-creams","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"gulasz-z-kurczaka-w-smietanie-z-papryka","titlePl":"Gulasz z kurczaka w śmietanie z papryką","titleEn":"Chicken paprikash in sour cream","anchor":"en:fermented-creams","meal":"obiad","cuisine":"węgierska","classic":false}
+{"id":"pierogi-z-serem-na-slodko-ze-smietana","titlePl":"Pierogi z serem na słodko ze śmietaną","titleEn":"Sweet cheese pierogi with sour cream","anchor":"en:fermented-creams","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kurczak-w-smietanie-z-koperkiem","titlePl":"Kurczak w śmietanie z koperkiem","titleEn":"Chicken in sour cream and dill","anchor":"en:fermented-creams","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kluski-leniwe-ze-smietana","titlePl":"Kluski leniwe ze śmietaną","titleEn":"Lazy dumplings with sour cream","anchor":"en:fermented-creams","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"ryba-w-smietanie-zapiekana","titlePl":"Ryba w śmietanie zapiekana","titleEn":"Fish baked in sour cream","anchor":"en:fermented-creams","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"grzyby-w-smietanie-z-ziemniakami","titlePl":"Grzyby w śmietanie z ziemniakami","titleEn":"Mushrooms in sour cream with potatoes","anchor":"en:fermented-creams","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"sledz-w-smietanie-z-jablkiem","titlePl":"Śledź w śmietanie z jabłkiem","titleEn":"Herring in sour cream with apple","anchor":"en:fermented-creams","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"ziemniaki-z-twarozkiem-i-smietana","titlePl":"Ziemniaki z twarożkiem i śmietaną","titleEn":"Potatoes with quark and sour cream","anchor":"en:fermented-creams","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"nalesniki-z-miesem-i-smietana","titlePl":"Naleśniki z mięsem i śmietaną","titleEn":"Meat crêpes with sour cream","anchor":"en:fermented-creams","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"salatka-z-ogorkow-i-rzodkiewki-w-smietanie","titlePl":"Sałatka z ogórków i rzodkiewki w śmietanie","titleEn":"Cucumber radish salad in sour cream","anchor":"en:fermented-creams","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"zapiekanka-z-kurczakiem-i-smietana","titlePl":"Zapiekanka z kurczakiem i śmietaną","titleEn":"Chicken and sour cream bake","anchor":"en:fermented-creams","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"bliny-ze-smietana-i-lososiem","titlePl":"Bliny ze śmietaną i łososiem","titleEn":"Blini with sour cream and salmon","anchor":"en:fermented-creams","meal":"kolacja","cuisine":"rosyjska","classic":true}
+{"id":"placek-ze-smietana-i-owocami","titlePl":"Placek ze śmietaną i owocami","titleEn":"Sour cream fruit tart","anchor":"en:fermented-creams","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"kremowka-ze-smietana","titlePl":"Kremówka ze śmietaną","titleEn":"Sour cream cake","anchor":"en:fermented-creams","meal":"przekąska-deser","cuisine":"rosyjska","classic":true}
+{"id":"sernik-na-zimno-ze-smietana","titlePl":"Sernik na zimno ze śmietaną","titleEn":"No-bake sour cream cheesecake","anchor":"en:fermented-creams","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"truskawki-ze-smietana-i-cukrem","titlePl":"Truskawki ze śmietaną i cukrem","titleEn":"Strawberries with sour cream and sugar","anchor":"en:fermented-creams","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"ciasto-smietanowe-z-wisniami","titlePl":"Ciasto śmietanowe z wiśniami","titleEn":"Sour cream cherry cake","anchor":"en:fermented-creams","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"dip-ze-smietany-i-ziol","titlePl":"Dip ze śmietany i ziół","titleEn":"Sour cream herb dip","anchor":"en:fermented-creams","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"kurczak-w-masle-po-indyjsku","titlePl":"Kurczak w maśle po indyjsku","titleEn":"Butter chicken","anchor":"en:butters","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"ziemniaki-z-maslem-i-koperkiem","titlePl":"Ziemniaki z masłem i koperkiem","titleEn":"Buttered new potatoes with dill","anchor":"en:butters","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"makaron-z-maslem-i-szalwia","titlePl":"Makaron z masłem i szałwią","titleEn":"Pasta with butter and sage","anchor":"en:butters","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"ryba-z-maslem-cytrynowym","titlePl":"Ryba z masłem cytrynowym","titleEn":"Fish with lemon butter","anchor":"en:butters","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"stek-z-maslem-ziolowym","titlePl":"Stek z masłem ziołowym","titleEn":"Steak with herb butter","anchor":"en:butters","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"kluski-kladzione-z-maslem","titlePl":"Kluski kładzione z masłem","titleEn":"Spoon dumplings with butter","anchor":"en:butters","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kotlety-po-kijowsku","titlePl":"Kotlety po kijowsku","titleEn":"Chicken Kiev","anchor":"en:butters","meal":"obiad","cuisine":"ukraińska","classic":true}
+{"id":"kruche-ciasteczka-maslane","titlePl":"Kruche ciasteczka maślane","titleEn":"Butter shortbread cookies","anchor":"en:butters","meal":"przekąska-deser","cuisine":"domowa","classic":true}
+{"id":"rogaliki-maslane","titlePl":"Rogaliki maślane","titleEn":"Butter crescent rolls","anchor":"en:butters","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"placek-drozdzowy-z-kruszonka","titlePl":"Placek drożdżowy z kruszonką","titleEn":"Yeast cake with crumble","anchor":"en:butters","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"babka-piaskowa","titlePl":"Babka piaskowa","titleEn":"Polish sand cake","anchor":"en:butters","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"karmel-maslany-ze-slonym-maslem","titlePl":"Karmel maślany ze słonym masłem","titleEn":"Salted butter caramel","anchor":"en:butters","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"buleczki-maslane-z-cynamonem","titlePl":"Bułeczki maślane z cynamonem","titleEn":"Cinnamon butter buns","anchor":"en:butters","meal":"przekąska-deser","cuisine":"skandynawska","classic":true}
+{"id":"jogurt-z-granola-i-owocami","titlePl":"Jogurt z granolą i owocami","titleEn":"Yogurt with granola and fruit","anchor":"en:plain-yogurts","meal":"śniadanie","cuisine":"domowa","classic":true}
+{"id":"owsianka-nocna-z-jogurtem","titlePl":"Owsianka nocna z jogurtem","titleEn":"Overnight oats with yogurt","anchor":"en:plain-yogurts","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"placuszki-jogurtowe","titlePl":"Placuszki jogurtowe","titleEn":"Yogurt pancakes","anchor":"en:plain-yogurts","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"koktajl-jogurtowy-z-bananem","titlePl":"Koktajl jogurtowy z bananem","titleEn":"Banana yogurt smoothie","anchor":"en:plain-yogurts","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"jajka-po-turecku-z-jogurtem","titlePl":"Jajka po turecku z jogurtem","titleEn":"Turkish eggs with yogurt","anchor":"en:plain-yogurts","meal":"śniadanie","cuisine":"turecka","classic":true}
+{"id":"chlebek-jogurtowy-z-patelni","titlePl":"Chlebek jogurtowy z patelni","titleEn":"Yogurt flatbread","anchor":"en:plain-yogurts","meal":"śniadanie","cuisine":"bliskowschodnia","classic":false}
+{"id":"kurczak-marynowany-w-jogurcie","titlePl":"Kurczak marynowany w jogurcie","titleEn":"Yogurt-marinated chicken","anchor":"en:plain-yogurts","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"zupa-jogurtowa-z-ryzem-i-mieta","titlePl":"Zupa jogurtowa z ryżem i miętą","titleEn":"Yogurt soup with rice and mint","anchor":"en:plain-yogurts","meal":"obiad","cuisine":"turecka","classic":true}
+{"id":"kofta-z-sosem-jogurtowo-czosnkowym","titlePl":"Kofta z sosem jogurtowo-czosnkowym","titleEn":"Kofta with garlic yogurt sauce","anchor":"en:plain-yogurts","meal":"obiad","cuisine":"turecka","classic":false}
+{"id":"kurczak-tandoori","titlePl":"Kurczak tandoori","titleEn":"Tandoori chicken","anchor":"en:plain-yogurts","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"manti-z-jogurtem","titlePl":"Manti z jogurtem","titleEn":"Manti with yogurt sauce","anchor":"en:plain-yogurts","meal":"obiad","cuisine":"turecka","classic":true}
+{"id":"zupa-chlodnik-jogurtowy-z-ogorkiem","titlePl":"Zupa chłodnik jogurtowy z ogórkiem","titleEn":"Cold yogurt cucumber soup","anchor":"en:plain-yogurts","meal":"obiad","cuisine":"bałkańska","classic":false}
+{"id":"ciasto-jogurtowe-z-owocami","titlePl":"Ciasto jogurtowe z owocami","titleEn":"Yogurt cake with fruit","anchor":"en:plain-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":true}
+{"id":"lody-jogurtowe-z-owocami","titlePl":"Lody jogurtowe z owocami","titleEn":"Frozen yogurt with fruit","anchor":"en:plain-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"lassi-mango","titlePl":"Lassi mango","titleEn":"Mango lassi","anchor":"en:plain-yogurts","meal":"przekąska-deser","cuisine":"indyjska","classic":true}
+{"id":"muffiny-jogurtowe","titlePl":"Muffiny jogurtowe","titleEn":"Yogurt muffins","anchor":"en:plain-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"kora-jogurtowa-z-owocami","titlePl":"Kora jogurtowa z owocami","titleEn":"Frozen yogurt bark","anchor":"en:plain-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"galaretka-jogurtowa","titlePl":"Galaretka jogurtowa","titleEn":"Yogurt jelly dessert","anchor":"en:plain-yogurts","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"jogurt-grecki-z-miodem-i-orzechami","titlePl":"Jogurt grecki z miodem i orzechami","titleEn":"Greek yogurt with honey and walnuts","anchor":"en:greek-style-yogurts","meal":"śniadanie","cuisine":"grecka","classic":true}
+{"id":"parfait-z-jogurtem-greckim-i-owocami","titlePl":"Parfait z jogurtem greckim i owocami","titleEn":"Greek yogurt parfait","anchor":"en:greek-style-yogurts","meal":"śniadanie","cuisine":"amerykańska","classic":false}
+{"id":"jogurt-grecki-z-jajkiem-w-koszulce","titlePl":"Jogurt grecki z jajkiem w koszulce","titleEn":"Poached eggs on Greek yogurt","anchor":"en:greek-style-yogurts","meal":"śniadanie","cuisine":"turecka","classic":false}
+{"id":"bowl-z-jogurtem-greckim-i-granola","titlePl":"Bowl z jogurtem greckim i granolą","titleEn":"Greek yogurt granola bowl","anchor":"en:greek-style-yogurts","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"placuszki-proteinowe-z-jogurtem-greckim","titlePl":"Placuszki proteinowe z jogurtem greckim","titleEn":"Greek yogurt protein pancakes","anchor":"en:greek-style-yogurts","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"labneh-z-oliwa-i-zaatarem","titlePl":"Labneh z oliwą i zaatarem","titleEn":"Labneh with olive oil and za'atar","anchor":"en:greek-style-yogurts","meal":"śniadanie","cuisine":"bliskowschodnia","classic":true}
+{"id":"souvlaki-z-kurczaka-z-tzatziki","titlePl":"Souvlaki z kurczaka z tzatziki","titleEn":"Chicken souvlaki with tzatziki","anchor":"en:greek-style-yogurts","meal":"kolacja","cuisine":"grecka","classic":true}
+{"id":"pita-z-jagniecina-i-jogurtem","titlePl":"Pita z jagnięciną i jogurtem","titleEn":"Lamb pita with yogurt","anchor":"en:greek-style-yogurts","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"salatka-z-kurczakiem-w-sosie-jogurtowym","titlePl":"Sałatka z kurczakiem w sosie jogurtowym","titleEn":"Chicken salad with yogurt dressing","anchor":"en:greek-style-yogurts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"losos-z-sosem-z-jogurtu-greckiego","titlePl":"Łosoś z sosem z jogurtu greckiego","titleEn":"Salmon with Greek yogurt sauce","anchor":"en:greek-style-yogurts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"bowl-z-kurczakiem-kasza-i-jogurtem","titlePl":"Bowl z kurczakiem, kaszą i jogurtem","titleEn":"Chicken grain bowl with yogurt","anchor":"en:greek-style-yogurts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pieczone-warzywa-z-jogurtem-i-harissa","titlePl":"Pieczone warzywa z jogurtem i harissą","titleEn":"Roasted vegetables with yogurt and harissa","anchor":"en:greek-style-yogurts","meal":"kolacja","cuisine":"północnoafrykańska","classic":false}
+{"id":"sernik-z-jogurtu-greckiego","titlePl":"Sernik z jogurtu greckiego","titleEn":"Greek yogurt cheesecake","anchor":"en:greek-style-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"mrozone-kaski-jogurtowe-z-jagodami","titlePl":"Mrożone kąski jogurtowe z jagodami","titleEn":"Frozen yogurt blueberry bites","anchor":"en:greek-style-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"dip-jogurtowy-z-ziolami-i-warzywami","titlePl":"Dip jogurtowy z ziołami i warzywami","titleEn":"Herb yogurt dip with crudités","anchor":"en:greek-style-yogurts","meal":"przekąska-deser","cuisine":"grecka","classic":false}
+{"id":"jogurt-grecki-z-pieczonymi-figami","titlePl":"Jogurt grecki z pieczonymi figami","titleEn":"Greek yogurt with roasted figs","anchor":"en:greek-style-yogurts","meal":"przekąska-deser","cuisine":"grecka","classic":false}
+{"id":"mus-z-jogurtu-greckiego-i-czekolady","titlePl":"Mus z jogurtu greckiego i czekolady","titleEn":"Greek yogurt chocolate mousse","anchor":"en:greek-style-yogurts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"placuszki-na-kefirze","titlePl":"Placuszki na kefirze","titleEn":"Kefir pancakes","anchor":"en:kefir","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"koktajl-z-kefiru-i-truskawek","titlePl":"Koktajl z kefiru i truskawek","titleEn":"Kefir strawberry smoothie","anchor":"en:kefir","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"owsianka-na-kefirze","titlePl":"Owsianka na kefirze","titleEn":"Kefir overnight oats","anchor":"en:kefir","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"oladki-na-kefirze","titlePl":"Oladki na kefirze","titleEn":"Kefir fritters","anchor":"en:kefir","meal":"śniadanie","cuisine":"ukraińska","classic":true}
+{"id":"chleb-na-kefirze","titlePl":"Chleb na kefirze","titleEn":"Kefir soda bread","anchor":"en:kefir","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"chlodnik-na-kefirze","titlePl":"Chłodnik na kefirze","titleEn":"Kefir cold soup","anchor":"en:kefir","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"okroszka-na-kefirze","titlePl":"Okroszka na kefirze","titleEn":"Okroshka","anchor":"en:kefir","meal":"obiad","cuisine":"rosyjska","classic":true}
+{"id":"kurczak-marynowany-w-kefirze","titlePl":"Kurczak marynowany w kefirze","titleEn":"Kefir-marinated chicken","anchor":"en:kefir","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"ziemniaki-z-kefirem-i-jajkiem-sadzonym","titlePl":"Ziemniaki z kefirem i jajkiem sadzonym","titleEn":"Potatoes with kefir and fried egg","anchor":"en:kefir","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pieczen-z-indyka-marynowana-w-kefirze","titlePl":"Pieczeń z indyka marynowana w kefirze","titleEn":"Kefir-marinated roast turkey","anchor":"en:kefir","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"ciasto-na-kefirze-z-owocami","titlePl":"Ciasto na kefirze z owocami","titleEn":"Kefir fruit cake","anchor":"en:kefir","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"muffiny-na-kefirze","titlePl":"Muffiny na kefirze","titleEn":"Kefir muffins","anchor":"en:kefir","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"racuchy-na-kefirze-z-jablkami","titlePl":"Racuchy na kefirze z jabłkami","titleEn":"Kefir apple fritters","anchor":"en:kefir","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"galaretka-kefirowa-z-owocami","titlePl":"Galaretka kefirowa z owocami","titleEn":"Kefir jelly with fruit","anchor":"en:kefir","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"lody-kefirowe","titlePl":"Lody kefirowe","titleEn":"Kefir ice cream","anchor":"en:kefir","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"placki-na-maslance","titlePl":"Placki na maślance","titleEn":"Buttermilk pancakes","anchor":"en:buttermilks","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"koktajl-z-maslanki-i-malin","titlePl":"Koktajl z maślanki i malin","titleEn":"Buttermilk raspberry smoothie","anchor":"en:buttermilks","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"scones-na-maslance","titlePl":"Scones na maślance","titleEn":"Buttermilk scones","anchor":"en:buttermilks","meal":"śniadanie","cuisine":"brytyjska","classic":true}
+{"id":"gofry-na-maslance","titlePl":"Gofry na maślance","titleEn":"Buttermilk waffles","anchor":"en:buttermilks","meal":"śniadanie","cuisine":"amerykańska","classic":false}
+{"id":"biscuits-na-maslance-z-jajkiem","titlePl":"Biscuits na maślance z jajkiem","titleEn":"Buttermilk biscuits with egg","anchor":"en:buttermilks","meal":"śniadanie","cuisine":"amerykańska","classic":false}
+{"id":"kurczak-w-maslance-z-goframi","titlePl":"Kurczak w maślance z goframi","titleEn":"Buttermilk chicken and waffles","anchor":"en:buttermilks","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"ciasto-maslankowe-z-owocami","titlePl":"Ciasto maślankowe z owocami","titleEn":"Buttermilk fruit cake","anchor":"en:buttermilks","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"babeczki-na-maslance","titlePl":"Babeczki na maślance","titleEn":"Buttermilk cupcakes","anchor":"en:buttermilks","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"panna-cotta-z-maslanki","titlePl":"Panna cotta z maślanki","titleEn":"Buttermilk panna cotta","anchor":"en:buttermilks","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"kurczak-w-maslance-z-panierka","titlePl":"Kurczak w maślance z panierką","titleEn":"Buttermilk fried chicken","anchor":"en:buttermilks","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"racuchy-na-maslance","titlePl":"Racuchy na maślance","titleEn":"Buttermilk fritters","anchor":"en:buttermilks","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"ciasto-czekoladowe-na-maslance","titlePl":"Ciasto czekoladowe na maślance","titleEn":"Buttermilk chocolate cake","anchor":"en:buttermilks","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"twarozek-ze-szczypiorkiem","titlePl":"Twarożek ze szczypiorkiem","titleEn":"Quark with chives","anchor":"en:quarks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"racuszki-z-twarogu","titlePl":"Racuszki z twarogu","titleEn":"Quark pancakes","anchor":"en:quarks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"syrniki","titlePl":"Syrniki","titleEn":"Syrniki","anchor":"en:quarks","meal":"śniadanie","cuisine":"ukraińska","classic":true}
+{"id":"twarozek-z-miodem-i-orzechami","titlePl":"Twarożek z miodem i orzechami","titleEn":"Quark with honey and nuts","anchor":"en:quarks","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"nalesniki-z-twarogiem","titlePl":"Naleśniki z twarogiem","titleEn":"Crêpes with sweet quark","anchor":"en:quarks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"gzik-z-ziemniakami","titlePl":"Gzik z ziemniakami","titleEn":"Gzik with potatoes","anchor":"en:quarks","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"twarozek-z-wedzona-makrela","titlePl":"Twarożek z wędzoną makrelą","titleEn":"Quark with smoked mackerel","anchor":"en:quarks","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"pierogi-leniwe-z-maslem-i-cukrem","titlePl":"Pierogi leniwe z masłem i cukrem","titleEn":"Lazy pierogi with butter and sugar","anchor":"en:quarks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"knedle-z-twarogu-ze-sliwkami","titlePl":"Knedle z twarogu ze śliwkami","titleEn":"Quark dumplings with plums","anchor":"en:quarks","meal":"obiad","cuisine":"czeska","classic":true}
+{"id":"makaron-z-twarogiem-i-cukrem","titlePl":"Makaron z twarogiem i cukrem","titleEn":"Pasta with quark and sugar","anchor":"en:quarks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"nalesniki-z-serem-zapiekane","titlePl":"Naleśniki z serem zapiekane","titleEn":"Baked quark crêpes","anchor":"en:quarks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"pierogi-z-twarogiem-i-ziemniakami-po-lemkowsku","titlePl":"Pierogi z twarogiem i ziemniakami po łemkowsku","titleEn":"Lemko pierogi with quark","anchor":"en:quarks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kluski-z-twarogiem-i-skwarkami","titlePl":"Kluski z twarogiem i skwarkami","titleEn":"Dumplings with quark and cracklings","anchor":"en:quarks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"twarozek-z-rzodkiewka-na-chlebie-z-wedlina","titlePl":"Twarożek z rzodkiewką na chlebie z wędliną","titleEn":"Quark and radish open sandwich with ham","anchor":"en:quarks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"paszteciki-z-twarogiem-i-szpinakiem","titlePl":"Paszteciki z twarogiem i szpinakiem","titleEn":"Quark and spinach pastries","anchor":"en:quarks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"zapiekanka-z-twarogiem-i-makaronem","titlePl":"Zapiekanka z twarogiem i makaronem","titleEn":"Quark pasta bake","anchor":"en:quarks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"buleczki-twarogowe","titlePl":"Bułeczki twarogowe","titleEn":"Quark buns","anchor":"en:quarks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"placki-z-twarogu-i-szynki","titlePl":"Placki z twarogu i szynki","titleEn":"Quark and ham patties","anchor":"en:quarks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"sernik-krakowski","titlePl":"Sernik krakowski","titleEn":"Kraków cheesecake","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"sernik-na-zimno","titlePl":"Sernik na zimno","titleEn":"No-bake cheesecake","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"paczki-serowe","titlePl":"Pączki serowe","titleEn":"Quark doughnuts","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"drozdzowki-z-serem","titlePl":"Drożdżówki z serem","titleEn":"Sweet quark buns","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"pascha-wielkanocna","titlePl":"Pascha wielkanocna","titleEn":"Easter paskha","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"twarozek-z-owocami-i-miodem","titlePl":"Twarożek z owocami i miodem","titleEn":"Quark with fruit and honey","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":false}
