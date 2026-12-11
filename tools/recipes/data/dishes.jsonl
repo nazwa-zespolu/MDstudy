@@ -567,3 +567,155 @@
 {"id":"czerwona-kapusta-pieczona-z-balsamico","titlePl":"Czerwona kapusta pieczona z balsamico","titleEn":"Balsamic roasted red cabbage","anchor":"en:red-cabbage","meal":"kolacja","cuisine":"domowa","classic":false}
 {"id":"wrap-z-kurczakiem-i-czerwona-kapusta","titlePl":"Wrap z kurczakiem i czerwoną kapustą","titleEn":"Chicken wrap with red cabbage","anchor":"en:red-cabbage","meal":"kolacja","cuisine":"domowa","classic":false}
 {"id":"salatka-z-czerwonej-kapusty-z-jablkiem-i-boczkiem","titlePl":"Sałatka z czerwonej kapusty z jabłkiem i boczkiem","titleEn":"Red cabbage salad with apple and bacon","anchor":"en:red-cabbage","meal":"kolacja","cuisine":"niemiecka","classic":false}
+{"id":"zupa-z-kapusta-pekinska-i-kurczakiem","titlePl":"Zupa z kapustą pekińską i kurczakiem","titleEn":"Chicken and napa cabbage soup","anchor":"en:chinese-cabbage","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"kapusta-pekinska-duszona-z-wieprzowina","titlePl":"Kapusta pekińska duszona z wieprzowiną","titleEn":"Napa cabbage braised with pork","anchor":"en:chinese-cabbage","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"pierozki-jiaozi-z-kapusta-i-wieprzowina","titlePl":"Pierożki jiaozi z kapustą i wieprzowiną","titleEn":"Pork and cabbage jiaozi","anchor":"en:chinese-cabbage","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"kimchi-jjigae","titlePl":"Kimchi jjigae","titleEn":"Kimchi jjigae","anchor":"en:chinese-cabbage","meal":"obiad","cuisine":"koreańska","classic":true}
+{"id":"kapusta-pekinska-z-makaronem-i-jajkiem","titlePl":"Kapusta pekińska z makaronem i jajkiem","titleEn":"Napa cabbage noodles with egg","anchor":"en:chinese-cabbage","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"zupa-miso-z-kapusta-pekinska-i-tofu","titlePl":"Zupa miso z kapustą pekińską i tofu","titleEn":"Miso soup with napa cabbage and tofu","anchor":"en:chinese-cabbage","meal":"obiad","cuisine":"japońska","classic":false}
+{"id":"surowka-z-kapusty-pekinskiej-z-kukurydza","titlePl":"Surówka z kapusty pekińskiej z kukurydzą","titleEn":"Napa cabbage salad with corn","anchor":"en:chinese-cabbage","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-z-kapusty-pekinskiej-z-kurczakiem-i-ananasem","titlePl":"Sałatka z kapusty pekińskiej z kurczakiem i ananasem","titleEn":"Napa cabbage salad with chicken and pineapple","anchor":"en:chinese-cabbage","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"kimchi-domowe","titlePl":"Kimchi domowe","titleEn":"Homemade kimchi","anchor":"en:chinese-cabbage","meal":"kolacja","cuisine":"koreańska","classic":true}
+{"id":"kapusta-pekinska-z-czosnkiem-z-woka","titlePl":"Kapusta pekińska z czosnkiem z woka","titleEn":"Garlic stir-fried napa cabbage","anchor":"en:chinese-cabbage","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"salatka-z-kapusty-pekinskiej-z-ogorkiem-i-koperkiem","titlePl":"Sałatka z kapusty pekińskiej z ogórkiem i koperkiem","titleEn":"Napa cabbage, cucumber and dill salad","anchor":"en:chinese-cabbage","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"wrapy-z-lisci-kapusty-pekinskiej-z-miesem","titlePl":"Wrapy z liści kapusty pekińskiej z mięsem","titleEn":"Napa cabbage lettuce wraps with meat","anchor":"en:chinese-cabbage","meal":"kolacja","cuisine":"koreańska","classic":false}
+{"id":"kapusniak-z-kiszonej-kapusty","titlePl":"Kapuśniak z kiszonej kapusty","titleEn":"Sauerkraut soup","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kapusta-kiszona-z-grochem","titlePl":"Kapusta kiszona z grochem","titleEn":"Sauerkraut with split peas","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pierogi-z-kapusta-kiszona","titlePl":"Pierogi z kapustą kiszoną","titleEn":"Sauerkraut pierogi","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kapusta-kiszona-zasmazana-z-zeberkami","titlePl":"Kapusta kiszona zasmażana z żeberkami","titleEn":"Fried sauerkraut with pork ribs","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"krokiety-z-kapusta-i-grzybami","titlePl":"Krokiety z kapustą i grzybami","titleEn":"Croquettes with sauerkraut and mushrooms","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"choucroute-garnie","titlePl":"Choucroute garnie","titleEn":"Choucroute garnie","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"lazanki-z-kiszona-kapusta-i-grzybami","titlePl":"Łazanki z kiszoną kapustą i grzybami","titleEn":"Pasta squares with sauerkraut and mushrooms","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"szare-kluski-z-kapusta-kiszona","titlePl":"Szare kluski z kapustą kiszoną","titleEn":"Grey potato dumplings with sauerkraut","anchor":"en:sauerkrauts","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"surowka-z-kiszonej-kapusty","titlePl":"Surówka z kiszonej kapusty","titleEn":"Sauerkraut salad","anchor":"en:sauerkrauts","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"paszteciki-z-kapusta","titlePl":"Paszteciki z kapustą","titleEn":"Sauerkraut pasties","anchor":"en:sauerkrauts","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"kielbasa-z-kapusta-kiszona","titlePl":"Kiełbasa z kapustą kiszoną","titleEn":"Sausage with sauerkraut","anchor":"en:sauerkrauts","meal":"kolacja","cuisine":"niemiecka","classic":true}
+{"id":"placki-z-kapusty-kiszonej","titlePl":"Placki z kapusty kiszonej","titleEn":"Sauerkraut fritters","anchor":"en:sauerkrauts","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"kanapka-reuben","titlePl":"Kanapka Reuben","titleEn":"Reuben sandwich","anchor":"en:sauerkrauts","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"kapusta-kiszona-z-jablkiem-i-marchewka","titlePl":"Kapusta kiszona z jabłkiem i marchewką","titleEn":"Sauerkraut with apple and carrot","anchor":"en:sauerkrauts","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"kalafior-z-maslem-i-bulka-tarta","titlePl":"Kalafior z masłem i bułką tartą","titleEn":"Cauliflower with buttered breadcrumbs","anchor":"en:cauliflowers","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zupa-kalafiorowa","titlePl":"Zupa kalafiorowa","titleEn":"Cauliflower soup","anchor":"en:cauliflowers","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kalafior-zapiekany-z-serem","titlePl":"Kalafior zapiekany z serem","titleEn":"Cauliflower cheese","anchor":"en:cauliflowers","meal":"obiad","cuisine":"brytyjska","classic":true}
+{"id":"curry-z-kalafiorem-i-ciecierzyca","titlePl":"Curry z kalafiorem i ciecierzycą","titleEn":"Cauliflower chickpea curry","anchor":"en:cauliflowers","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"kalafior-w-panierce","titlePl":"Kalafior w panierce","titleEn":"Breaded cauliflower","anchor":"en:cauliflowers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kalafior-pieczony-w-calosci-z-tahini","titlePl":"Kalafior pieczony w całości z tahini","titleEn":"Whole roasted cauliflower with tahini","anchor":"en:cauliflowers","meal":"obiad","cuisine":"bliskowschodnia","classic":false}
+{"id":"zapiekanka-z-kalafiorem-i-kurczakiem","titlePl":"Zapiekanka z kalafiorem i kurczakiem","titleEn":"Chicken and cauliflower bake","anchor":"en:cauliflowers","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kalafior-w-ciescie-z-sosem-bawolim","titlePl":"Kalafior w cieście z sosem bawolim","titleEn":"Buffalo cauliflower bites","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"ryz-z-kalafiora-z-warzywami","titlePl":"Ryż z kalafiora z warzywami","titleEn":"Cauliflower fried rice","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-kalafiora-i-brokulu","titlePl":"Sałatka z kalafiora i brokułu","titleEn":"Cauliflower and broccoli salad","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"steki-z-kalafiora","titlePl":"Steki z kalafiora","titleEn":"Cauliflower steaks","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"kotlety-z-kalafiora","titlePl":"Kotlety z kalafiora","titleEn":"Cauliflower patties","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"kalafior-pieczony-z-kurkuma-i-kminem","titlePl":"Kalafior pieczony z kurkumą i kminem","titleEn":"Roasted cauliflower with turmeric and cumin","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"indyjska","classic":false}
+{"id":"kalafior-z-boczkiem-zapiekany","titlePl":"Kalafior z boczkiem zapiekany","titleEn":"Cauliflower baked with bacon","anchor":"en:cauliflowers","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"zupa-krem-z-brokulow","titlePl":"Zupa krem z brokułów","titleEn":"Broccoli cream soup","anchor":"en:broccoli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-brokulami-i-czosnkiem","titlePl":"Makaron z brokułami i czosnkiem","titleEn":"Pasta with broccoli and garlic","anchor":"en:broccoli","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"zapiekanka-z-brokulami-i-kurczakiem","titlePl":"Zapiekanka z brokułami i kurczakiem","titleEn":"Chicken broccoli bake","anchor":"en:broccoli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"brokuly-z-sosem-serowym-i-ziemniakami","titlePl":"Brokuły z sosem serowym i ziemniakami","titleEn":"Broccoli with cheese sauce and potatoes","anchor":"en:broccoli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"risotto-z-brokulami","titlePl":"Risotto z brokułami","titleEn":"Broccoli risotto","anchor":"en:broccoli","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"brokuly-z-tofu-po-chinsku","titlePl":"Brokuły z tofu po chińsku","titleEn":"Chinese broccoli and tofu","anchor":"en:broccoli","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"losos-z-brokulami-w-sosie-smietanowym","titlePl":"Łosoś z brokułami w sosie śmietanowym","titleEn":"Salmon with broccoli in cream sauce","anchor":"en:broccoli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"salatka-brokulowa-z-jajkiem","titlePl":"Sałatka brokułowa z jajkiem","titleEn":"Broccoli salad with egg","anchor":"en:broccoli","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"tarta-z-brokulami-i-feta","titlePl":"Tarta z brokułami i fetą","titleEn":"Broccoli and feta tart","anchor":"en:broccoli","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"brokuly-pieczone-z-parmezanem","titlePl":"Brokuły pieczone z parmezanem","titleEn":"Parmesan roasted broccoli","anchor":"en:broccoli","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placki-z-brokulow","titlePl":"Placki z brokułów","titleEn":"Broccoli fritters","anchor":"en:broccoli","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-brokulem-boczkiem-i-slonecznikiem","titlePl":"Sałatka z brokułem, boczkiem i słonecznikiem","titleEn":"Broccoli salad with bacon and sunflower seeds","anchor":"en:broccoli","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"brokuly-z-sezamem-i-sosem-sojowym","titlePl":"Brokuły z sezamem i sosem sojowym","titleEn":"Sesame soy broccoli","anchor":"en:broccoli","meal":"kolacja","cuisine":"japońska","classic":false}
+{"id":"brukselka-z-maslem-i-bulka-tarta","titlePl":"Brukselka z masłem i bułką tartą","titleEn":"Brussels sprouts with buttered breadcrumbs","anchor":"en:brussels-sprouts","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"brukselka-z-boczkiem","titlePl":"Brukselka z boczkiem","titleEn":"Brussels sprouts with bacon","anchor":"en:brussels-sprouts","meal":"obiad","cuisine":"brytyjska","classic":true}
+{"id":"zapiekanka-z-brukselka-i-szynka","titlePl":"Zapiekanka z brukselką i szynką","titleEn":"Brussels sprouts and ham gratin","anchor":"en:brussels-sprouts","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"zupa-z-brukselki","titlePl":"Zupa z brukselki","titleEn":"Brussels sprouts soup","anchor":"en:brussels-sprouts","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"brukselka-z-kurczakiem-i-ziemniakami-z-blachy","titlePl":"Brukselka z kurczakiem i ziemniakami z blachy","titleEn":"Sheet-pan chicken with sprouts and potatoes","anchor":"en:brussels-sprouts","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-brukselka-i-parmezanem","titlePl":"Makaron z brukselką i parmezanem","titleEn":"Pasta with Brussels sprouts and parmesan","anchor":"en:brussels-sprouts","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"brukselka-pieczona-z-balsamico","titlePl":"Brukselka pieczona z balsamico","titleEn":"Balsamic roasted Brussels sprouts","anchor":"en:brussels-sprouts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-surowej-brukselki-z-orzechami","titlePl":"Sałatka z surowej brukselki z orzechami","titleEn":"Shaved Brussels sprouts salad with nuts","anchor":"en:brussels-sprouts","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"brukselka-z-kasztanami","titlePl":"Brukselka z kasztanami","titleEn":"Brussels sprouts with chestnuts","anchor":"en:brussels-sprouts","meal":"kolacja","cuisine":"brytyjska","classic":true}
+{"id":"brukselka-z-miodem-i-musztarda","titlePl":"Brukselka z miodem i musztardą","titleEn":"Honey mustard Brussels sprouts","anchor":"en:brussels-sprouts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"brukselka-smazona-z-czosnkiem-i-chili","titlePl":"Brukselka smażona z czosnkiem i chili","titleEn":"Garlic chili Brussels sprouts","anchor":"en:brussels-sprouts","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"brukselka-zapiekana-z-serem","titlePl":"Brukselka zapiekana z serem","titleEn":"Brussels sprouts cheese bake","anchor":"en:brussels-sprouts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"zupa-z-kalarepy","titlePl":"Zupa z kalarepy","titleEn":"Kohlrabi soup","anchor":"en:kohlrabi","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kalarepa-duszona-w-sosie-beszamelowym","titlePl":"Kalarepa duszona w sosie beszamelowym","titleEn":"Kohlrabi in béchamel","anchor":"en:kohlrabi","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"kalarepa-faszerowana-miesem","titlePl":"Kalarepa faszerowana mięsem","titleEn":"Meat-stuffed kohlrabi","anchor":"en:kohlrabi","meal":"obiad","cuisine":"czeska","classic":false}
+{"id":"kalarepa-z-kurczakiem-z-woka","titlePl":"Kalarepa z kurczakiem z woka","titleEn":"Kohlrabi and chicken stir-fry","anchor":"en:kohlrabi","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"gulasz-z-kalarepa-i-ziemniakami","titlePl":"Gulasz z kalarepą i ziemniakami","titleEn":"Kohlrabi and potato stew","anchor":"en:kohlrabi","meal":"obiad","cuisine":"węgierska","classic":false}
+{"id":"kalarepa-w-panierce","titlePl":"Kalarepa w panierce","titleEn":"Breaded kohlrabi schnitzel","anchor":"en:kohlrabi","meal":"obiad","cuisine":"niemiecka","classic":false}
+{"id":"surowka-z-kalarepy-i-jablka","titlePl":"Surówka z kalarepy i jabłka","titleEn":"Kohlrabi and apple slaw","anchor":"en:kohlrabi","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"kalarepa-z-dipem-jogurtowym","titlePl":"Kalarepa z dipem jogurtowym","titleEn":"Kohlrabi sticks with yogurt dip","anchor":"en:kohlrabi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-kalarepy-i-rzodkiewki","titlePl":"Sałatka z kalarepy i rzodkiewki","titleEn":"Kohlrabi and radish salad","anchor":"en:kohlrabi","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"frytki-z-kalarepy","titlePl":"Frytki z kalarepy","titleEn":"Kohlrabi fries","anchor":"en:kohlrabi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"carpaccio-z-kalarepy","titlePl":"Carpaccio z kalarepy","titleEn":"Kohlrabi carpaccio","anchor":"en:kohlrabi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placki-z-kalarepy","titlePl":"Placki z kalarepy","titleEn":"Kohlrabi fritters","anchor":"en:kohlrabi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"caldo-verde","titlePl":"Caldo verde","titleEn":"Caldo verde","anchor":"en:curly-kale","meal":"obiad","cuisine":"portugalska","classic":true}
+{"id":"makaron-z-jarmuzem-i-czosnkiem","titlePl":"Makaron z jarmużem i czosnkiem","titleEn":"Pasta with kale and garlic","anchor":"en:curly-kale","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"jarmuz-duszony-z-kielbasa","titlePl":"Jarmuż duszony z kiełbasą","titleEn":"Kale stewed with sausage","anchor":"en:curly-kale","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"zupa-z-jarmuzem-i-fasola","titlePl":"Zupa z jarmużem i fasolą","titleEn":"Kale and white bean soup","anchor":"en:curly-kale","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"risotto-z-jarmuzem","titlePl":"Risotto z jarmużem","titleEn":"Kale risotto","anchor":"en:curly-kale","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"ziemniaki-z-jarmuzem","titlePl":"Ziemniaki z jarmużem","titleEn":"Dutch kale and potato mash","anchor":"en:curly-kale","meal":"obiad","cuisine":"domowa","classic":true}
+{"id":"chipsy-z-jarmuzu","titlePl":"Chipsy z jarmużu","titleEn":"Kale chips","anchor":"en:curly-kale","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-jarmuzu-z-jablkiem-i-orzechami","titlePl":"Sałatka z jarmużu z jabłkiem i orzechami","titleEn":"Kale salad with apple and walnuts","anchor":"en:curly-kale","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"jarmuz-z-jajkiem-sadzonym","titlePl":"Jarmuż z jajkiem sadzonym","titleEn":"Kale with fried egg","anchor":"en:curly-kale","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pesto-z-jarmuzu-z-makaronem","titlePl":"Pesto z jarmużu z makaronem","titleEn":"Kale pesto pasta","anchor":"en:curly-kale","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-jarmuzu-z-kurczakiem-i-parmezanem","titlePl":"Sałatka z jarmużu z kurczakiem i parmezanem","titleEn":"Kale Caesar with chicken","anchor":"en:curly-kale","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"jarmuz-z-ciecierzyca-i-tahini","titlePl":"Jarmuż z ciecierzycą i tahini","titleEn":"Kale with chickpeas and tahini","anchor":"en:curly-kale","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"botwinka-na-zeberkach","titlePl":"Botwinka na żeberkach","titleEn":"Young beet soup with pork ribs","anchor":"en:chards","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"botwinka-z-ziemniakami-i-koperkiem","titlePl":"Botwinka z ziemniakami i koperkiem","titleEn":"Young beet greens with potatoes and dill","anchor":"en:chards","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"liscie-botwiny-duszone-z-czosnkiem","titlePl":"Liście botwiny duszone z czosnkiem","titleEn":"Beet greens sautéed with garlic","anchor":"en:chards","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pierogi-z-botwina-i-serem","titlePl":"Pierogi z botwiną i serem","titleEn":"Pierogi with beet greens and cheese","anchor":"en:chards","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"chlodnik-z-botwiny","titlePl":"Chłodnik z botwiny","titleEn":"Cold beet green soup","anchor":"en:chards","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"golabki-w-lisciach-botwiny","titlePl":"Gołąbki w liściach botwiny","titleEn":"Rice rolls in beet leaves","anchor":"en:chards","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"cukinia-faszerowana-miesem","titlePl":"Cukinia faszerowana mięsem","titleEn":"Meat-stuffed zucchini","anchor":"en:zucchini","meal":"obiad","cuisine":"domowa","classic":true}
+{"id":"leczo-z-cukinia","titlePl":"Leczo z cukinią","titleEn":"Zucchini lecsó","anchor":"en:zucchini","meal":"obiad","cuisine":"węgierska","classic":true}
+{"id":"zupa-krem-z-cukinii","titlePl":"Zupa krem z cukinii","titleEn":"Zucchini cream soup","anchor":"en:zucchini","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-cukinia-i-krewetkami","titlePl":"Makaron z cukinią i krewetkami","titleEn":"Pasta with zucchini and shrimp","anchor":"en:zucchini","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"ratatouille","titlePl":"Ratatouille","titleEn":"Ratatouille","anchor":"en:zucchini","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"cukinia-zapiekana-z-mozzarella","titlePl":"Cukinia zapiekana z mozzarellą","titleEn":"Zucchini baked with mozzarella","anchor":"en:zucchini","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"cukinia-z-ryzem-i-kurczakiem-po-azjatycku","titlePl":"Cukinia z ryżem i kurczakiem po azjatycku","titleEn":"Asian chicken with zucchini and rice","anchor":"en:zucchini","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"placki-z-cukinii-z-sosem-jogurtowym","titlePl":"Placki z cukinii z sosem jogurtowym","titleEn":"Zucchini fritters with yogurt sauce","anchor":"en:zucchini","meal":"kolacja","cuisine":"domowa","classic":true}
+{"id":"cukinia-z-grilla-z-feta-i-mieta","titlePl":"Cukinia z grilla z fetą i miętą","titleEn":"Grilled zucchini with feta and mint","anchor":"en:zucchini","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"spaghetti-z-cukinii-z-pesto","titlePl":"Spaghetti z cukinii z pesto","titleEn":"Zucchini noodles with pesto","anchor":"en:zucchini","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"lodeczki-z-cukinii-z-tunczykiem","titlePl":"Łódeczki z cukinii z tuńczykiem","titleEn":"Zucchini boats with tuna","anchor":"en:zucchini","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"mucver","titlePl":"Mücver","titleEn":"Turkish zucchini fritters","anchor":"en:zucchini","meal":"kolacja","cuisine":"turecka","classic":true}
+{"id":"cukinia-faszerowana-kasza-i-warzywami","titlePl":"Cukinia faszerowana kaszą i warzywami","titleEn":"Zucchini stuffed with groats and vegetables","anchor":"en:zucchini","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"ciasto-czekoladowe-z-cukinia","titlePl":"Ciasto czekoladowe z cukinią","titleEn":"Chocolate zucchini cake","anchor":"en:zucchini","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"chlebek-cukiniowy","titlePl":"Chlebek cukiniowy","titleEn":"Zucchini bread","anchor":"en:zucchini","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"frytki-z-cukinii-z-parmezanem","titlePl":"Frytki z cukinii z parmezanem","titleEn":"Parmesan zucchini fries","anchor":"en:zucchini","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"muffiny-z-cukinia-i-serem","titlePl":"Muffiny z cukinią i serem","titleEn":"Savoury zucchini cheese muffins","anchor":"en:zucchini","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"roladki-z-cukinii-z-ricotta","titlePl":"Roladki z cukinii z ricottą","titleEn":"Zucchini roll-ups with ricotta","anchor":"en:zucchini","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"chipsy-z-cukinii","titlePl":"Chipsy z cukinii","titleEn":"Zucchini chips","anchor":"en:zucchini","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"baklazan-zapiekany-z-parmezanem","titlePl":"Bakłażan zapiekany z parmezanem","titleEn":"Eggplant parmigiana","anchor":"en:aubergines","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"imam-bayildi","titlePl":"Imam bayildi","titleEn":"Imam bayildi","anchor":"en:aubergines","meal":"obiad","cuisine":"turecka","classic":true}
+{"id":"baklazan-faszerowany-miesem","titlePl":"Bakłażan faszerowany mięsem","titleEn":"Meat-stuffed eggplant","anchor":"en:aubergines","meal":"obiad","cuisine":"turecka","classic":true}
+{"id":"curry-z-baklazanem","titlePl":"Curry z bakłażanem","titleEn":"Eggplant curry","anchor":"en:aubergines","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"makaron-alla-norma","titlePl":"Makaron alla Norma","titleEn":"Pasta alla Norma","anchor":"en:aubergines","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"baklazan-w-sosie-rybnym-po-syczuansku","titlePl":"Bakłażan w sosie rybnym po syczuańsku","titleEn":"Sichuan fish-fragrant eggplant","anchor":"en:aubergines","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"baklazan-z-miesem-mielonym-i-ryzem","titlePl":"Bakłażan z mięsem mielonym i ryżem","titleEn":"Eggplant with ground meat and rice","anchor":"en:aubergines","meal":"obiad","cuisine":"bliskowschodnia","classic":false}
+{"id":"baba-ghanoush","titlePl":"Baba ghanoush","titleEn":"Baba ghanoush","anchor":"en:aubergines","meal":"kolacja","cuisine":"bliskowschodnia","classic":true}
+{"id":"baklazan-z-grilla-z-jogurtem-i-granatem","titlePl":"Bakłażan z grilla z jogurtem i granatem","titleEn":"Grilled eggplant with yogurt and pomegranate","anchor":"en:aubergines","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"baklazan-z-miso","titlePl":"Bakłażan z miso","titleEn":"Miso-glazed eggplant","anchor":"en:aubergines","meal":"kolacja","cuisine":"japońska","classic":true}
+{"id":"caponata","titlePl":"Caponata","titleEn":"Caponata","anchor":"en:aubergines","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"roladki-z-baklazana-z-serem","titlePl":"Roladki z bakłażana z serem","titleEn":"Eggplant rolls with cheese","anchor":"en:aubergines","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-pieczonym-baklazanem-i-ciecierzyca","titlePl":"Sałatka z pieczonym bakłażanem i ciecierzycą","titleEn":"Roasted eggplant and chickpea salad","anchor":"en:aubergines","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"chipsy-z-baklazana","titlePl":"Chipsy z bakłażana","titleEn":"Eggplant crisps","anchor":"en:aubergines","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"baklazan-w-tempurze","titlePl":"Bakłażan w tempurze","titleEn":"Eggplant tempura","anchor":"en:aubergines","meal":"przekąska-deser","cuisine":"japońska","classic":false}
+{"id":"pasta-z-baklazana-na-grzankach","titlePl":"Pasta z bakłażana na grzankach","titleEn":"Eggplant spread on toast","anchor":"en:aubergines","meal":"przekąska-deser","cuisine":"bałkańska","classic":false}
+{"id":"baklazan-w-panierce-z-sosem-czosnkowym","titlePl":"Bakłażan w panierce z sosem czosnkowym","titleEn":"Fried eggplant with garlic sauce","anchor":"en:aubergines","meal":"przekąska-deser","cuisine":"bałkańska","classic":false}
+{"id":"kawior-z-baklazana","titlePl":"Kawior z bakłażana","titleEn":"Eggplant caviar","anchor":"en:aubergines","meal":"przekąska-deser","cuisine":"rosyjska","classic":true}
+{"id":"placuszki-z-baklazana","titlePl":"Placuszki z bakłażana","titleEn":"Eggplant fritters","anchor":"en:aubergines","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-twarozkiem-i-ogorkiem","titlePl":"Kanapki z twarożkiem i ogórkiem","titleEn":"Quark and cucumber sandwiches","anchor":"en:cucumbers","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"kanapki-z-maslem-i-ogorkiem","titlePl":"Kanapki z masłem i ogórkiem","titleEn":"Cucumber and butter sandwiches","anchor":"en:cucumbers","meal":"śniadanie","cuisine":"brytyjska","classic":true}
+{"id":"jajka-na-twardo-z-ogorkiem-i-rzodkiewka","titlePl":"Jajka na twardo z ogórkiem i rzodkiewką","titleEn":"Hard-boiled eggs with cucumber and radish","anchor":"en:cucumbers","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"szakszuka-zielona-z-ogorkiem","titlePl":"Szakszuka zielona z ogórkiem","titleEn":"Shakshuka with cucumber salad","anchor":"en:cucumbers","meal":"śniadanie","cuisine":"bliskowschodnia","classic":false}
+{"id":"twarozek-z-ogorkiem-i-koperkiem","titlePl":"Twarożek z ogórkiem i koperkiem","titleEn":"Quark with cucumber and dill","anchor":"en:cucumbers","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"kanapki-z-lososiem-i-ogorkiem","titlePl":"Kanapki z łososiem i ogórkiem","titleEn":"Salmon and cucumber sandwiches","anchor":"en:cucumbers","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"mizeria","titlePl":"Mizeria","titleEn":"Cucumber and sour cream salad","anchor":"en:cucumbers","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"chlodnik-ogorkowy","titlePl":"Chłodnik ogórkowy","titleEn":"Cold cucumber soup","anchor":"en:cucumbers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"tarator","titlePl":"Tarator","titleEn":"Tarator cold cucumber soup","anchor":"en:cucumbers","meal":"obiad","cuisine":"bałkańska","classic":true}
+{"id":"schabowy-z-mizeria-i-mlodymi-ziemniakami","titlePl":"Schabowy z mizerią i młodymi ziemniakami","titleEn":"Pork chop with cucumber salad and new potatoes","anchor":"en:cucumbers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kurczak-z-ryzem-i-salatka-z-ogorka","titlePl":"Kurczak z ryżem i sałatką z ogórka","titleEn":"Chicken with rice and cucumber salad","anchor":"en:cucumbers","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"ogorki-duszone-z-koperkiem","titlePl":"Ogórki duszone z koperkiem","titleEn":"Braised cucumbers with dill","anchor":"en:cucumbers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"tzatziki-z-pita","titlePl":"Tzatziki z pitą","titleEn":"Tzatziki with pita","anchor":"en:cucumbers","meal":"kolacja","cuisine":"grecka","classic":true}
+{"id":"salatka-grecka","titlePl":"Sałatka grecka","titleEn":"Greek salad","anchor":"en:cucumbers","meal":"kolacja","cuisine":"grecka","classic":true}
+{"id":"salatka-z-ogorka-po-azjatycku","titlePl":"Sałatka z ogórka po azjatycku","titleEn":"Smashed cucumber salad","anchor":"en:cucumbers","meal":"kolacja","cuisine":"chińska","classic":true}
+{"id":"salatka-szopska","titlePl":"Sałatka szopska","titleEn":"Shopska salad","anchor":"en:cucumbers","meal":"kolacja","cuisine":"bałkańska","classic":true}
+{"id":"salatka-z-ogorka-i-kurczaka-z-sezamem","titlePl":"Sałatka z ogórka i kurczaka z sezamem","titleEn":"Sesame chicken cucumber salad","anchor":"en:cucumbers","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"rolki-z-ogorka-z-serkiem-i-lososiem","titlePl":"Rolki z ogórka z serkiem i łososiem","titleEn":"Cucumber rolls with cream cheese and salmon","anchor":"en:cucumbers","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"raita-z-ogorkiem","titlePl":"Raita z ogórkiem","titleEn":"Cucumber raita","anchor":"en:cucumbers","meal":"kolacja","cuisine":"indyjska","classic":true}
