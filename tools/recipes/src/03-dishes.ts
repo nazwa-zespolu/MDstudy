@@ -4,9 +4,11 @@
  *   tsx src/03-dishes.ts grid             → .cache/dish-grid.json (plan: kotwice, komórki, pominięte, stan)
  *   tsx src/03-dishes.ts next [n]         → kolejne kotwice bez dań, z komórkami
  *   tsx src/03-dishes.ts add <plik.txt>   → dopisuje dania z odpowiedzi modelu do data/dishes.jsonl,
- *                                           kopia surowej odpowiedzi w .cache/dishes-raw/
+ *                                           kopia surowej odpowiedzi w .cache/dishes-raw/; kotwice, które mają
+ *                                           już dania, są pomijane, chyba że podano --top-up
  *   tsx src/03-dishes.ts dedupe           → scala dania o tym samym znormalizowanym tytule
- *   tsx src/03-dishes.ts merge            → stosuje data/dish-merges.json (to samo danie pod inną nazwą)
+ *   tsx src/03-dishes.ts merge            → stosuje data/dish-merges.json (to samo danie pod inną nazwą,
+ *                                           także spod innej kotwicy; `anchor` to kotwica dania `keep`)
  *   tsx src/03-dishes.ts stats            → notes/dishes-stats.md
  *
  * Format odpowiedzi modelu (zwarty, żeby nie powtarzać kluczy JSON 3000 razy):
@@ -338,12 +340,14 @@ function cmdAdd() {
   const ids = new Set(existing.map((d) => d.id));
   const titles = new Set(existing.map((d) => normalizeTitle(d.titlePl)));
 
+  // --top-up: uzupełnianie komórek, które po scaleniu spadły poniżej 6 dań — wtedy kotwice z daniami nie są pomijane.
+  const topUp = process.argv.includes("--top-up");
   const batchAnchors = new Set(raw.map((d) => d.anchor));
   const skipAnchors = new Set<string>();
   for (const a of batchAnchors) {
     const g = known.get(a);
     if (!g) throw new Error(`${a}: kotwicy nie ma w siatce`);
-    if (g.dishes > 0) skipAnchors.add(a);
+    if (g.dishes > 0 && !topUp) skipAnchors.add(a);
   }
 
   const added: Dish[] = [];
@@ -408,6 +412,7 @@ function cmdMerge() {
   const dishes = readDishes();
   const byId = new Map(dishes.map((d) => [d.id, d]));
   const drop = new Set<string>();
+  let crossAnchor = 0;
   for (const m of merges) {
     const keep = byId.get(m.keep);
     if (!keep) throw new Error(`merge: brak ${m.keep}`);
@@ -418,13 +423,15 @@ function cmdMerge() {
         if (!drop.has(id)) console.log(`merge: ${id} już usunięte`);
         continue;
       }
-      if (d.anchor !== m.anchor) throw new Error(`merge: ${id} ma kotwicę ${d.anchor}, nie ${m.anchor}`);
+      // To samo danie bywa pod dwiema kotwicami (fasolka po bretońsku: fasola, pomidory z puszki) —
+      // zostaje wersja z `keep`, kotwica usuniętej trafi do przepisu jako zwykły składnik.
+      if (d.anchor !== m.anchor) crossAnchor++;
       drop.add(id);
     }
   }
   const kept = dishes.filter((d) => !drop.has(d.id));
   writeDishes(kept);
-  console.log(`scalono ${drop.size} dań w ${merges.length} grupach, zostało ${kept.length}`);
+  console.log(`scalono ${drop.size} dań w ${merges.length} grupach (${crossAnchor} spod innej kotwicy), zostało ${kept.length}`);
 }
 
 // ---------------------------------------------------------------------------
