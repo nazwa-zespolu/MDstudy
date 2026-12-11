@@ -1184,3 +1184,219 @@
 {"id":"drozdzowki-z-serem","titlePl":"Drożdżówki z serem","titleEn":"Sweet quark buns","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
 {"id":"pascha-wielkanocna","titlePl":"Pascha wielkanocna","titleEn":"Easter paskha","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":true}
 {"id":"twarozek-z-owocami-i-miodem","titlePl":"Twarożek z owocami i miodem","titleEn":"Quark with fruit and honey","anchor":"en:quarks","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"serek-wiejski-ze-szczypiorkiem-i-pomidorem","titlePl":"Serek wiejski ze szczypiorkiem i pomidorem","titleEn":"Cottage cheese with chives and tomato","anchor":"en:cottage-cheeses","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"serek-wiejski-z-owocami-i-miodem","titlePl":"Serek wiejski z owocami i miodem","titleEn":"Cottage cheese with fruit and honey","anchor":"en:cottage-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"placuszki-z-serka-wiejskiego","titlePl":"Placuszki z serka wiejskiego","titleEn":"Cottage cheese pancakes","anchor":"en:cottage-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"omlet-z-serkiem-wiejskim-i-szpinakiem","titlePl":"Omlet z serkiem wiejskim i szpinakiem","titleEn":"Cottage cheese and spinach omelette","anchor":"en:cottage-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-serkiem-wiejskim-i-szynka","titlePl":"Kanapki z serkiem wiejskim i szynką","titleEn":"Cottage cheese and ham sandwiches","anchor":"en:cottage-cheeses","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"serek-wiejski-z-ogorkiem-i-rzodkiewka","titlePl":"Serek wiejski z ogórkiem i rzodkiewką","titleEn":"Cottage cheese with cucumber and radish","anchor":"en:cottage-cheeses","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"zapiekanka-z-serkiem-wiejskim-i-kurczakiem","titlePl":"Zapiekanka z serkiem wiejskim i kurczakiem","titleEn":"Chicken cottage cheese bake","anchor":"en:cottage-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-serkiem-wiejskim-i-tunczykiem","titlePl":"Sałatka z serkiem wiejskim i tuńczykiem","titleEn":"Cottage cheese tuna salad","anchor":"en:cottage-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pierogi-z-serkiem-wiejskim-i-szpinakiem","titlePl":"Pierogi z serkiem wiejskim i szpinakiem","titleEn":"Cottage cheese and spinach pierogi","anchor":"en:cottage-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"papryka-faszerowana-serkiem-wiejskim","titlePl":"Papryka faszerowana serkiem wiejskim","titleEn":"Peppers stuffed with cottage cheese","anchor":"en:cottage-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"muffiny-z-serkiem-wiejskim-i-szynka","titlePl":"Muffiny z serkiem wiejskim i szynką","titleEn":"Cottage cheese and ham muffins","anchor":"en:cottage-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"serek-wiejski-z-wedzonym-lososiem","titlePl":"Serek wiejski z wędzonym łososiem","titleEn":"Cottage cheese with smoked salmon","anchor":"en:cottage-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"bajgle-z-serkiem-kremowym-i-szczypiorkiem","titlePl":"Bajgle z serkiem kremowym i szczypiorkiem","titleEn":"Bagels with cream cheese and chives","anchor":"en:cream-cheeses","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"tosty-z-serkiem-kremowym-i-awokado","titlePl":"Tosty z serkiem kremowym i awokado","titleEn":"Toast with cream cheese and avocado","anchor":"en:cream-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"nalesniki-z-serkiem-kremowym-i-owocami","titlePl":"Naleśniki z serkiem kremowym i owocami","titleEn":"Crêpes with cream cheese and berries","anchor":"en:cream-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"jajecznica-z-serkiem-kremowym","titlePl":"Jajecznica z serkiem kremowym","titleEn":"Creamy scrambled eggs with cream cheese","anchor":"en:cream-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-serkiem-kremowym-i-lososiem","titlePl":"Kanapki z serkiem kremowym i łososiem","titleEn":"Cream cheese and salmon sandwiches","anchor":"en:cream-cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-serkiem-kremowym-i-szynka","titlePl":"Kanapki z serkiem kremowym i szynką","titleEn":"Cream cheese and ham sandwiches","anchor":"en:cream-cheeses","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"kurczak-faszerowany-serkiem-kremowym-i-szpinakiem","titlePl":"Kurczak faszerowany serkiem kremowym i szpinakiem","titleEn":"Chicken stuffed with cream cheese and spinach","anchor":"en:cream-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"makaron-w-sosie-z-serka-kremowego-i-kurczaka","titlePl":"Makaron w sosie z serka kremowego i kurczaka","titleEn":"Pasta with chicken in cream cheese sauce","anchor":"en:cream-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"tortilla-z-serkiem-kremowym-i-lososiem","titlePl":"Tortilla z serkiem kremowym i łososiem","titleEn":"Cream cheese and salmon tortilla wrap","anchor":"en:cream-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"papryczki-jalapeno-z-serkiem-kremowym","titlePl":"Papryczki jalapeño z serkiem kremowym","titleEn":"Jalapeño poppers","anchor":"en:cream-cheeses","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"zupa-z-serkiem-kremowym-i-porem","titlePl":"Zupa z serkiem kremowym i porem","titleEn":"Cream cheese and leek soup","anchor":"en:cream-cheeses","meal":"kolacja","cuisine":"niemiecka","classic":false}
+{"id":"roladki-z-szynki-z-serkiem-kremowym","titlePl":"Roladki z szynki z serkiem kremowym","titleEn":"Ham roll-ups with cream cheese","anchor":"en:cream-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"sernik-nowojorski","titlePl":"Sernik nowojorski","titleEn":"New York cheesecake","anchor":"en:cream-cheeses","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"babeczki-z-kremem-z-serka","titlePl":"Babeczki z kremem z serka","titleEn":"Cupcakes with cream cheese frosting","anchor":"en:cream-cheeses","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"ciasto-red-velvet","titlePl":"Ciasto red velvet","titleEn":"Red velvet cake","anchor":"en:cream-cheeses","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"trufle-z-serka-kremowego","titlePl":"Trufle z serka kremowego","titleEn":"Cream cheese truffles","anchor":"en:cream-cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"dip-z-serka-kremowego-i-ziol","titlePl":"Dip z serka kremowego i ziół","titleEn":"Herbed cream cheese dip","anchor":"en:cream-cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"rogaliki-z-serkiem-kremowym","titlePl":"Rogaliki z serkiem kremowym","titleEn":"Cream cheese crescent rolls","anchor":"en:cream-cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"makaron-z-mascarpone-i-szpinakiem","titlePl":"Makaron z mascarpone i szpinakiem","titleEn":"Pasta with mascarpone and spinach","anchor":"en:mascarpone","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"risotto-z-mascarpone-i-cytryna","titlePl":"Risotto z mascarpone i cytryną","titleEn":"Lemon mascarpone risotto","anchor":"en:mascarpone","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kurczak-w-sosie-z-mascarpone-i-pieczarek","titlePl":"Kurczak w sosie z mascarpone i pieczarek","titleEn":"Chicken in mascarpone mushroom sauce","anchor":"en:mascarpone","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"makaron-z-mascarpone-i-szynka-parmenska","titlePl":"Makaron z mascarpone i szynką parmeńską","titleEn":"Pasta with mascarpone and prosciutto","anchor":"en:mascarpone","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"gnocchi-w-sosie-mascarpone-z-boczkiem","titlePl":"Gnocchi w sosie mascarpone z boczkiem","titleEn":"Gnocchi in mascarpone sauce with bacon","anchor":"en:mascarpone","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"losos-z-mascarpone-i-koperkiem","titlePl":"Łosoś z mascarpone i koperkiem","titleEn":"Salmon with mascarpone and dill","anchor":"en:mascarpone","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"tiramisu","titlePl":"Tiramisu","titleEn":"Tiramisu","anchor":"en:mascarpone","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"krem-mascarpone-z-owocami","titlePl":"Krem mascarpone z owocami","titleEn":"Mascarpone cream with berries","anchor":"en:mascarpone","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"tarta-z-mascarpone-i-truskawkami","titlePl":"Tarta z mascarpone i truskawkami","titleEn":"Strawberry mascarpone tart","anchor":"en:mascarpone","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"sernik-z-mascarpone","titlePl":"Sernik z mascarpone","titleEn":"Mascarpone cheesecake","anchor":"en:mascarpone","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"figi-pieczone-z-mascarpone","titlePl":"Figi pieczone z mascarpone","titleEn":"Baked figs with mascarpone","anchor":"en:mascarpone","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"tort-z-kremem-mascarpone","titlePl":"Tort z kremem mascarpone","titleEn":"Mascarpone layer cake","anchor":"en:mascarpone","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"placuszki-z-ricotta-i-cytryna","titlePl":"Placuszki z ricottą i cytryną","titleEn":"Lemon ricotta pancakes","anchor":"en:ricotta","meal":"śniadanie","cuisine":"włoska","classic":false}
+{"id":"tosty-z-ricotta-i-miodem","titlePl":"Tosty z ricottą i miodem","titleEn":"Ricotta and honey toast","anchor":"en:ricotta","meal":"śniadanie","cuisine":"włoska","classic":false}
+{"id":"ricotta-z-owocami-i-orzechami","titlePl":"Ricotta z owocami i orzechami","titleEn":"Ricotta with fruit and nuts","anchor":"en:ricotta","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"frittata-z-ricotta-i-cukinia","titlePl":"Frittata z ricottą i cukinią","titleEn":"Ricotta and zucchini frittata","anchor":"en:ricotta","meal":"śniadanie","cuisine":"włoska","classic":false}
+{"id":"tosty-z-ricotta-i-szynka-parmenska","titlePl":"Tosty z ricottą i szynką parmeńską","titleEn":"Ricotta and prosciutto toast","anchor":"en:ricotta","meal":"śniadanie","cuisine":"włoska","classic":false}
+{"id":"cannelloni-z-ricotta-i-szpinakiem","titlePl":"Cannelloni z ricottą i szpinakiem","titleEn":"Spinach and ricotta cannelloni","anchor":"en:ricotta","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"ravioli-z-ricotta","titlePl":"Ravioli z ricottą","titleEn":"Ricotta ravioli","anchor":"en:ricotta","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"lasagne-z-ricotta-i-miesem","titlePl":"Lasagne z ricottą i mięsem","titleEn":"Ricotta and meat lasagne","anchor":"en:ricotta","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kurczak-faszerowany-ricotta-i-szynka","titlePl":"Kurczak faszerowany ricottą i szynką","titleEn":"Chicken stuffed with ricotta and ham","anchor":"en:ricotta","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"gnudi-z-ricotty","titlePl":"Gnudi z ricotty","titleEn":"Ricotta gnudi","anchor":"en:ricotta","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"muszle-makaronowe-nadziewane-ricotta-i-miesem","titlePl":"Muszle makaronowe nadziewane ricottą i mięsem","titleEn":"Stuffed pasta shells with ricotta and meat","anchor":"en:ricotta","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"cannoli","titlePl":"Cannoli","titleEn":"Cannoli","anchor":"en:ricotta","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"sernik-z-ricotty","titlePl":"Sernik z ricotty","titleEn":"Ricotta cheesecake","anchor":"en:ricotta","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"ciasto-cytrynowe-z-ricotta","titlePl":"Ciasto cytrynowe z ricottą","titleEn":"Lemon ricotta cake","anchor":"en:ricotta","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"paczki-z-ricotty","titlePl":"Pączki z ricotty","titleEn":"Ricotta doughnuts","anchor":"en:ricotta","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"ricotta-pieczona-z-miodem","titlePl":"Ricotta pieczona z miodem","titleEn":"Baked ricotta with honey","anchor":"en:ricotta","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"pizza-z-mozzarella-i-szynka","titlePl":"Pizza z mozzarellą i szynką","titleEn":"Ham and mozzarella pizza","anchor":"en:mozzarella","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"kurczak-po-parmensku","titlePl":"Kurczak po parmeńsku","titleEn":"Chicken parmigiana","anchor":"en:mozzarella","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"makaron-zapiekany-z-mozzarella","titlePl":"Makaron zapiekany z mozzarellą","titleEn":"Baked ziti with mozzarella","anchor":"en:mozzarella","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"kotlety-z-mozzarella-w-srodku","titlePl":"Kotlety z mozzarellą w środku","titleEn":"Mozzarella-stuffed meat patties","anchor":"en:mozzarella","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gnocchi-zapiekane-z-pomidorami-i-mozzarella","titlePl":"Gnocchi zapiekane z pomidorami i mozzarellą","titleEn":"Gnocchi alla sorrentina","anchor":"en:mozzarella","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"calzone-z-szynka-i-mozzarella","titlePl":"Calzone z szynką i mozzarellą","titleEn":"Ham and mozzarella calzone","anchor":"en:mozzarella","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"pulpety-nadziewane-mozzarella","titlePl":"Pulpety nadziewane mozzarellą","titleEn":"Mozzarella-stuffed meatballs","anchor":"en:mozzarella","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"panini-z-mozzarella-i-pesto","titlePl":"Panini z mozzarellą i pesto","titleEn":"Mozzarella pesto panini","anchor":"en:mozzarella","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"bruschetta-z-mozzarella-i-szynka","titlePl":"Bruschetta z mozzarellą i szynką","titleEn":"Mozzarella and ham bruschetta","anchor":"en:mozzarella","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-mozzarella-i-brzoskwinia","titlePl":"Sałatka z mozzarellą i brzoskwinią","titleEn":"Mozzarella and peach salad","anchor":"en:mozzarella","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"zapiekanka-z-pieczarkami-i-mozzarella","titlePl":"Zapiekanka z pieczarkami i mozzarellą","titleEn":"Mushroom and mozzarella open sandwich","anchor":"en:mozzarella","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"tortilla-z-kurczakiem-i-mozzarella","titlePl":"Tortilla z kurczakiem i mozzarellą","titleEn":"Chicken and mozzarella tortilla","anchor":"en:mozzarella","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"burrata-z-pomidorami","titlePl":"Burrata z pomidorami","titleEn":"Burrata with tomatoes","anchor":"en:mozzarella","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"paluszki-z-mozzarelli-w-panierce","titlePl":"Paluszki z mozzarelli w panierce","titleEn":"Mozzarella sticks","anchor":"en:mozzarella","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"mozzarella-in-carrozza","titlePl":"Mozzarella in carrozza","titleEn":"Mozzarella in carrozza","anchor":"en:mozzarella","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"arancini-z-mozzarella","titlePl":"Arancini z mozzarellą","titleEn":"Arancini with mozzarella","anchor":"en:mozzarella","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"kulki-mozzarelli-z-ziolami","titlePl":"Kulki mozzarelli z ziołami","titleEn":"Herb-marinated mozzarella balls","anchor":"en:mozzarella","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"buleczki-z-mozzarella-i-czosnkiem","titlePl":"Bułeczki z mozzarellą i czosnkiem","titleEn":"Cheesy garlic pull-apart bread","anchor":"en:mozzarella","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"mini-pizze-z-mozzarella-i-salami","titlePl":"Mini pizze z mozzarellą i salami","titleEn":"Mini salami pizzas","anchor":"en:mozzarella","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"jajecznica-z-feta-i-pomidorami","titlePl":"Jajecznica z fetą i pomidorami","titleEn":"Scrambled eggs with feta and tomatoes","anchor":"en:feta","meal":"śniadanie","cuisine":"grecka","classic":false}
+{"id":"omlet-z-feta-i-oliwkami","titlePl":"Omlet z fetą i oliwkami","titleEn":"Feta and olive omelette","anchor":"en:feta","meal":"śniadanie","cuisine":"grecka","classic":false}
+{"id":"feta-pieczona-z-miodem-i-tymiankiem","titlePl":"Feta pieczona z miodem i tymiankiem","titleEn":"Baked feta with honey and thyme","anchor":"en:feta","meal":"śniadanie","cuisine":"grecka","classic":false}
+{"id":"borek-z-feta","titlePl":"Börek z fetą","titleEn":"Feta börek","anchor":"en:feta","meal":"śniadanie","cuisine":"turecka","classic":true}
+{"id":"kanapki-z-pasta-z-fety-i-papryki","titlePl":"Kanapki z pastą z fety i papryki","titleEn":"Feta and pepper spread sandwiches","anchor":"en:feta","meal":"śniadanie","cuisine":"bałkańska","classic":false}
+{"id":"makaron-z-pieczona-feta-i-pomidorami","titlePl":"Makaron z pieczoną fetą i pomidorami","titleEn":"Baked feta pasta","anchor":"en:feta","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kurczak-z-feta-i-oliwkami","titlePl":"Kurczak z fetą i oliwkami","titleEn":"Chicken with feta and olives","anchor":"en:feta","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"krewetki-z-feta-w-sosie-pomidorowym","titlePl":"Krewetki z fetą w sosie pomidorowym","titleEn":"Shrimp with feta in tomato sauce","anchor":"en:feta","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"kotlety-z-indyka-z-feta","titlePl":"Kotlety z indyka z fetą","titleEn":"Turkey and feta patties","anchor":"en:feta","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"bougiourdi-feta-pieczona-z-warzywami","titlePl":"Bougiourdi – feta pieczona z warzywami","titleEn":"Bouyiourdi baked feta","anchor":"en:feta","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"jagniecina-z-feta-i-ziemniakami","titlePl":"Jagnięcina z fetą i ziemniakami","titleEn":"Lamb with feta and potatoes","anchor":"en:feta","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"salatka-z-arbuzem-i-feta","titlePl":"Sałatka z arbuzem i fetą","titleEn":"Watermelon feta salad","anchor":"en:feta","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"wrapy-z-feta-i-kurczakiem","titlePl":"Wrapy z fetą i kurczakiem","titleEn":"Chicken feta wraps","anchor":"en:feta","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"pita-z-feta-i-warzywami","titlePl":"Pita z fetą i warzywami","titleEn":"Feta and vegetable pita","anchor":"en:feta","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"salatka-z-kasza-bulgur-i-feta","titlePl":"Sałatka z kaszą bulgur i fetą","titleEn":"Bulgur and feta salad","anchor":"en:feta","meal":"kolacja","cuisine":"turecka","classic":false}
+{"id":"burgery-jagniece-z-feta","titlePl":"Burgery jagnięce z fetą","titleEn":"Lamb and feta burgers","anchor":"en:feta","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"tiropita","titlePl":"Tiropita","titleEn":"Tiropita","anchor":"en:feta","meal":"przekąska-deser","cuisine":"grecka","classic":true}
+{"id":"pasta-z-fety-i-jogurtu","titlePl":"Pasta z fety i jogurtu","titleEn":"Whipped feta dip","anchor":"en:feta","meal":"przekąska-deser","cuisine":"grecka","classic":false}
+{"id":"feta-saganaki","titlePl":"Feta saganaki","titleEn":"Fried feta saganaki","anchor":"en:feta","meal":"przekąska-deser","cuisine":"grecka","classic":true}
+{"id":"muffiny-z-feta-i-szpinakiem","titlePl":"Muffiny z fetą i szpinakiem","titleEn":"Feta spinach muffins","anchor":"en:feta","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"koreczki-z-feta-i-arbuzem","titlePl":"Koreczki z fetą i arbuzem","titleEn":"Feta and watermelon bites","anchor":"en:feta","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"risotto-z-parmezanem","titlePl":"Risotto z parmezanem","titleEn":"Risotto alla parmigiana","anchor":"en:parmigiano-reggiano","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"spaghetti-carbonara","titlePl":"Spaghetti carbonara","titleEn":"Spaghetti carbonara","anchor":"en:parmigiano-reggiano","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"makaron-cacio-e-pepe","titlePl":"Makaron cacio e pepe","titleEn":"Cacio e pepe","anchor":"en:parmigiano-reggiano","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"kurczak-w-panierce-z-parmezanem","titlePl":"Kurczak w panierce z parmezanem","titleEn":"Parmesan-crusted chicken","anchor":"en:parmigiano-reggiano","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"zupa-z-parmezanem-i-jajkiem","titlePl":"Zupa z parmezanem i jajkiem","titleEn":"Stracciatella soup","anchor":"en:parmigiano-reggiano","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"poledwiczki-wieprzowe-z-parmezanem","titlePl":"Polędwiczki wieprzowe z parmezanem","titleEn":"Parmesan pork tenderloin","anchor":"en:parmigiano-reggiano","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"carpaccio-wolowe-z-parmezanem","titlePl":"Carpaccio wołowe z parmezanem","titleEn":"Beef carpaccio with parmesan","anchor":"en:parmigiano-reggiano","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"salatka-z-parmezanem-i-grzankami","titlePl":"Sałatka z parmezanem i grzankami","titleEn":"Parmesan and crouton salad","anchor":"en:parmigiano-reggiano","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"frico-placki-z-parmezanu","titlePl":"Frico – placki z parmezanu","titleEn":"Frico parmesan crisps","anchor":"en:parmigiano-reggiano","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"szparagi-z-jajkiem-i-parmezanem","titlePl":"Szparagi z jajkiem i parmezanem","titleEn":"Asparagus with egg and parmesan","anchor":"en:parmigiano-reggiano","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"polenta-z-parmezanem-i-grzybami","titlePl":"Polenta z parmezanem i grzybami","titleEn":"Parmesan polenta with mushrooms","anchor":"en:parmigiano-reggiano","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"piers-z-kurczaka-z-rukola-i-parmezanem","titlePl":"Pierś z kurczaka z rukolą i parmezanem","titleEn":"Chicken with rocket and parmesan","anchor":"en:parmigiano-reggiano","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"tarta-z-kozim-serem-i-cebula","titlePl":"Tarta z kozim serem i cebulą","titleEn":"Goat cheese and onion tart","anchor":"en:goat-cheeses","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"makaron-z-kozim-serem-i-szpinakiem","titlePl":"Makaron z kozim serem i szpinakiem","titleEn":"Pasta with goat cheese and spinach","anchor":"en:goat-cheeses","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kurczak-faszerowany-kozim-serem","titlePl":"Kurczak faszerowany kozim serem","titleEn":"Chicken stuffed with goat cheese","anchor":"en:goat-cheeses","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"risotto-z-kozim-serem-i-burakiem","titlePl":"Risotto z kozim serem i burakiem","titleEn":"Goat cheese and beetroot risotto","anchor":"en:goat-cheeses","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"piers-z-kaczki-z-kozim-serem-i-gruszka","titlePl":"Pierś z kaczki z kozim serem i gruszką","titleEn":"Duck breast with goat cheese and pear","anchor":"en:goat-cheeses","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"kozi-ser-zapiekany-z-ziemniakami","titlePl":"Kozi ser zapiekany z ziemniakami","titleEn":"Goat cheese potato gratin","anchor":"en:goat-cheeses","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"salatka-z-cieplym-kozim-serem","titlePl":"Sałatka z ciepłym kozim serem","titleEn":"Warm goat cheese salad","anchor":"en:goat-cheeses","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"grzanki-z-kozim-serem-i-miodem","titlePl":"Grzanki z kozim serem i miodem","titleEn":"Goat cheese and honey toasts","anchor":"en:goat-cheeses","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"kozi-ser-z-figami-i-szynka-parmenska","titlePl":"Kozi ser z figami i szynką parmeńską","titleEn":"Goat cheese with figs and prosciutto","anchor":"en:goat-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"burgery-z-kozim-serem-i-karmelizowana-cebula","titlePl":"Burgery z kozim serem i karmelizowaną cebulą","titleEn":"Burgers with goat cheese and caramelised onion","anchor":"en:goat-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-kozim-serem-i-pieczona-dynia","titlePl":"Sałatka z kozim serem i pieczoną dynią","titleEn":"Goat cheese and roasted pumpkin salad","anchor":"en:goat-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"kulki-z-koziego-sera-w-orzechach","titlePl":"Kulki z koziego sera w orzechach","titleEn":"Goat cheese balls in nuts","anchor":"en:goat-cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"sernik-z-koziego-sera","titlePl":"Sernik z koziego sera","titleEn":"Goat cheese cheesecake","anchor":"en:goat-cheeses","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"kozi-ser-pieczony-w-ciescie-francuskim","titlePl":"Kozi ser pieczony w cieście francuskim","titleEn":"Goat cheese in puff pastry","anchor":"en:goat-cheeses","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"daktyle-nadziewane-kozim-serem-i-boczkiem","titlePl":"Daktyle nadziewane kozim serem i boczkiem","titleEn":"Bacon-wrapped dates with goat cheese","anchor":"en:goat-cheeses","meal":"przekąska-deser","cuisine":"hiszpańska","classic":false}
+{"id":"kozi-ser-z-konfitura-i-krakersami","titlePl":"Kozi ser z konfiturą i krakersami","titleEn":"Goat cheese with jam and crackers","anchor":"en:goat-cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"camembert-pieczony-z-zurawina","titlePl":"Camembert pieczony z żurawiną","titleEn":"Baked camembert with cranberries","anchor":"en:camemberts","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"camembert-w-panierce","titlePl":"Camembert w panierce","titleEn":"Breaded camembert","anchor":"en:camemberts","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"burger-z-camembertem-i-boczkiem","titlePl":"Burger z camembertem i boczkiem","titleEn":"Burger with camembert and bacon","anchor":"en:camemberts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"tosty-z-camembertem-i-gruszka","titlePl":"Tosty z camembertem i gruszką","titleEn":"Camembert and pear toasties","anchor":"en:camemberts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-camembertem-i-orzechami","titlePl":"Sałatka z camembertem i orzechami","titleEn":"Camembert and walnut salad","anchor":"en:camemberts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"kurczak-z-camembertem-i-zurawina","titlePl":"Kurczak z camembertem i żurawiną","titleEn":"Chicken with camembert and cranberries","anchor":"en:camemberts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"camembert-z-grilla-w-lupince","titlePl":"Camembert z grilla w łupince","titleEn":"Grilled camembert","anchor":"en:camemberts","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"camembert-zapiekany-z-miodem-i-rozmarynem","titlePl":"Camembert zapiekany z miodem i rozmarynem","titleEn":"Baked camembert with honey and rosemary","anchor":"en:camemberts","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"camembert-w-ciescie-francuskim","titlePl":"Camembert w cieście francuskim","titleEn":"Camembert in puff pastry","anchor":"en:camemberts","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"koreczki-z-camembertem-i-winogronami","titlePl":"Koreczki z camembertem i winogronami","titleEn":"Camembert and grape skewers","anchor":"en:camemberts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"pasta-z-camemberta","titlePl":"Pasta z camemberta","titleEn":"Camembert spread","anchor":"en:camemberts","meal":"przekąska-deser","cuisine":"niemiecka","classic":true}
+{"id":"camembert-z-konfitura-z-cebuli","titlePl":"Camembert z konfiturą z cebuli","titleEn":"Camembert with onion jam","anchor":"en:camemberts","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"camembert-z-szynka-parmenska-i-figa","titlePl":"Camembert z szynką parmeńską i figą","titleEn":"Camembert with prosciutto and fig","anchor":"en:camemberts","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"makaron-z-gorgonzola-i-orzechami","titlePl":"Makaron z gorgonzolą i orzechami","titleEn":"Pasta with gorgonzola and walnuts","anchor":"en:blue-veined-cheeses","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"risotto-z-gorgonzola-i-gruszka","titlePl":"Risotto z gorgonzolą i gruszką","titleEn":"Gorgonzola and pear risotto","anchor":"en:blue-veined-cheeses","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"stek-z-sosem-z-sera-plesniowego","titlePl":"Stek z sosem z sera pleśniowego","titleEn":"Steak with blue cheese sauce","anchor":"en:blue-veined-cheeses","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gnocchi-w-sosie-gorgonzola","titlePl":"Gnocchi w sosie gorgonzola","titleEn":"Gnocchi with gorgonzola sauce","anchor":"en:blue-veined-cheeses","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"kurczak-w-sosie-z-sera-plesniowego","titlePl":"Kurczak w sosie z sera pleśniowego","titleEn":"Chicken in blue cheese sauce","anchor":"en:blue-veined-cheeses","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"poledwiczki-wieprzowe-z-sosem-z-gorgonzoli","titlePl":"Polędwiczki wieprzowe z sosem z gorgonzoli","titleEn":"Pork tenderloin with gorgonzola sauce","anchor":"en:blue-veined-cheeses","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"salatka-z-gruszka-serem-plesniowym-i-orzechami","titlePl":"Sałatka z gruszką, serem pleśniowym i orzechami","titleEn":"Pear, blue cheese and walnut salad","anchor":"en:blue-veined-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pizza-z-gorgonzola-i-gruszka","titlePl":"Pizza z gorgonzolą i gruszką","titleEn":"Gorgonzola and pear pizza","anchor":"en:blue-veined-cheeses","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"burgery-z-serem-plesniowym","titlePl":"Burgery z serem pleśniowym","titleEn":"Blue cheese burgers","anchor":"en:blue-veined-cheeses","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"grzanki-z-serem-plesniowym-i-miodem","titlePl":"Grzanki z serem pleśniowym i miodem","titleEn":"Blue cheese and honey toasts","anchor":"en:blue-veined-cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"skrzydelka-z-dipem-z-sera-plesniowego","titlePl":"Skrzydełka z dipem z sera pleśniowego","titleEn":"Wings with blue cheese dip","anchor":"en:blue-veined-cheeses","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"tarta-z-serem-plesniowym-i-porem","titlePl":"Tarta z serem pleśniowym i porem","titleEn":"Blue cheese and leek tart","anchor":"en:blue-veined-cheeses","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"halloumi-z-grilla-z-jajkiem-sadzonym","titlePl":"Halloumi z grilla z jajkiem sadzonym","titleEn":"Grilled halloumi with fried egg","anchor":"en:halloumi","meal":"śniadanie","cuisine":"bliskowschodnia","classic":false}
+{"id":"halloumi-z-pomidorami-i-awokado","titlePl":"Halloumi z pomidorami i awokado","titleEn":"Halloumi with tomatoes and avocado","anchor":"en:halloumi","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"szakszuka-z-halloumi","titlePl":"Szakszuka z halloumi","titleEn":"Shakshuka with halloumi","anchor":"en:halloumi","meal":"śniadanie","cuisine":"bliskowschodnia","classic":false}
+{"id":"kanapki-z-halloumi-i-pesto","titlePl":"Kanapki z halloumi i pesto","titleEn":"Halloumi and pesto sandwich","anchor":"en:halloumi","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"halloumi-z-arbuzem-i-mieta","titlePl":"Halloumi z arbuzem i miętą","titleEn":"Halloumi with watermelon and mint","anchor":"en:halloumi","meal":"śniadanie","cuisine":"bliskowschodnia","classic":false}
+{"id":"halloumi-z-kuskusem-i-warzywami","titlePl":"Halloumi z kuskusem i warzywami","titleEn":"Halloumi with couscous and vegetables","anchor":"en:halloumi","meal":"obiad","cuisine":"bliskowschodnia","classic":false}
+{"id":"curry-z-halloumi","titlePl":"Curry z halloumi","titleEn":"Halloumi curry","anchor":"en:halloumi","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"szaszlyki-z-halloumi-i-kurczakiem","titlePl":"Szaszłyki z halloumi i kurczakiem","titleEn":"Halloumi and chicken skewers","anchor":"en:halloumi","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"halloumi-z-pieczonymi-warzywami","titlePl":"Halloumi z pieczonymi warzywami","titleEn":"Halloumi with roasted vegetables","anchor":"en:halloumi","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"halloumi-z-soczewica-i-szpinakiem","titlePl":"Halloumi z soczewicą i szpinakiem","titleEn":"Halloumi with lentils and spinach","anchor":"en:halloumi","meal":"obiad","cuisine":"bliskowschodnia","classic":false}
+{"id":"burgery-z-halloumi","titlePl":"Burgery z halloumi","titleEn":"Halloumi burgers","anchor":"en:halloumi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-halloumi-i-granatem","titlePl":"Sałatka z halloumi i granatem","titleEn":"Halloumi and pomegranate salad","anchor":"en:halloumi","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"frytki-z-halloumi","titlePl":"Frytki z halloumi","titleEn":"Halloumi fries","anchor":"en:halloumi","meal":"kolacja","cuisine":"brytyjska","classic":false}
+{"id":"wrap-z-halloumi-i-hummusem","titlePl":"Wrap z halloumi i hummusem","titleEn":"Halloumi and hummus wrap","anchor":"en:halloumi","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"halloumi-z-chorizo-i-papryka","titlePl":"Halloumi z chorizo i papryką","titleEn":"Halloumi with chorizo and peppers","anchor":"en:halloumi","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"zupa-serowa-z-pieczarkami","titlePl":"Zupa serowa z pieczarkami","titleEn":"Cheese soup with mushrooms","anchor":"en:processed-cheeses","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zupa-serowa-z-porem-i-kurczakiem","titlePl":"Zupa serowa z porem i kurczakiem","titleEn":"Cheese and leek soup with chicken","anchor":"en:processed-cheeses","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"makaron-w-sosie-z-serka-topionego-z-szynka","titlePl":"Makaron w sosie z serka topionego z szynką","titleEn":"Pasta in processed cheese sauce with ham","anchor":"en:processed-cheeses","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zapiekanka-z-serkiem-topionym-i-brokulem","titlePl":"Zapiekanka z serkiem topionym i brokułem","titleEn":"Processed cheese and broccoli bake","anchor":"en:processed-cheeses","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"piers-z-kurczaka-w-sosie-serowym","titlePl":"Pierś z kurczaka w sosie serowym","titleEn":"Chicken breast in cheese sauce","anchor":"en:processed-cheeses","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-serowa-z-boczkiem","titlePl":"Zupa serowa z boczkiem","titleEn":"Cheese soup with bacon","anchor":"en:processed-cheeses","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"pasta-jajeczna-z-serkiem-topionym","titlePl":"Pasta jajeczna z serkiem topionym","titleEn":"Egg and processed cheese spread","anchor":"en:processed-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"salatka-z-serkiem-topionym-i-jajkiem","titlePl":"Sałatka z serkiem topionym i jajkiem","titleEn":"Processed cheese and egg salad","anchor":"en:processed-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"tosty-z-serkiem-topionym-i-szynka","titlePl":"Tosty z serkiem topionym i szynką","titleEn":"Ham and processed cheese toasties","anchor":"en:processed-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"nachos-z-sosem-serowym","titlePl":"Nachos z sosem serowym","titleEn":"Nachos with cheese sauce","anchor":"en:processed-cheeses","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"pasta-z-serka-topionego-i-czosnku","titlePl":"Pasta z serka topionego i czosnku","titleEn":"Processed cheese and garlic spread","anchor":"en:processed-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"bulki-zapiekane-z-serkiem-i-kielbasa","titlePl":"Bułki zapiekane z serkiem i kiełbasą","titleEn":"Baked rolls with cheese and sausage","anchor":"en:processed-cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"tosty-z-serem-i-szynka","titlePl":"Tosty z serem i szynką","titleEn":"Ham and cheese toast","anchor":"en:cheeses","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"omlet-z-serem","titlePl":"Omlet z serem","titleEn":"Cheese omelette","anchor":"en:cheeses","meal":"śniadanie","cuisine":"domowa","classic":true}
+{"id":"croque-monsieur","titlePl":"Croque monsieur","titleEn":"Croque monsieur","anchor":"en:cheeses","meal":"śniadanie","cuisine":"francuska","classic":true}
+{"id":"croque-madame","titlePl":"Croque madame","titleEn":"Croque madame","anchor":"en:cheeses","meal":"śniadanie","cuisine":"francuska","classic":true}
+{"id":"chaczapuri-adzarskie","titlePl":"Chaczapuri adżarskie","titleEn":"Adjarian khachapuri","anchor":"en:cheeses","meal":"śniadanie","cuisine":"gruzińska","classic":true}
+{"id":"placki-z-serem-zoltym-i-szczypiorkiem","titlePl":"Placki z serem żółtym i szczypiorkiem","titleEn":"Cheese and chive pancakes","anchor":"en:cheeses","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"fondue-serowe","titlePl":"Fondue serowe","titleEn":"Cheese fondue","anchor":"en:cheeses","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"zapiekanka-makaronowa-z-serem-i-szynka","titlePl":"Zapiekanka makaronowa z serem i szynką","titleEn":"Ham and cheese pasta bake","anchor":"en:cheeses","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kotlet-cordon-bleu","titlePl":"Kotlet cordon bleu","titleEn":"Chicken cordon bleu","anchor":"en:cheeses","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"placki-ziemniaczane-z-serem-i-boczkiem","titlePl":"Placki ziemniaczane z serem i boczkiem","titleEn":"Potato pancakes with cheese and bacon","anchor":"en:cheeses","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-z-serem-i-ziemniakami","titlePl":"Zupa z serem i ziemniakami","titleEn":"Cheese and potato soup","anchor":"en:cheeses","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pierogi-z-serem-i-boczkiem","titlePl":"Pierogi z serem i boczkiem","titleEn":"Pierogi with cheese and bacon","anchor":"en:cheeses","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"tartiflette","titlePl":"Tartiflette","titleEn":"Tartiflette","anchor":"en:cheeses","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"grilled-cheese","titlePl":"Grilled cheese","titleEn":"Grilled cheese sandwich","anchor":"en:cheeses","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"raclette-z-ziemniakami","titlePl":"Raclette z ziemniakami","titleEn":"Raclette with potatoes","anchor":"en:cheeses","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"quesadilla-z-serem-i-fasola","titlePl":"Quesadilla z serem i fasolą","titleEn":"Cheese and bean quesadilla","anchor":"en:cheeses","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"gofry-wytrawne-z-serem-i-szynka","titlePl":"Gofry wytrawne z serem i szynką","titleEn":"Savoury ham and cheese waffles","anchor":"en:cheeses","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"nalesniki-z-szynka-i-serem","titlePl":"Naleśniki z szynką i serem","titleEn":"Ham and cheese crêpes","anchor":"en:cheeses","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-z-serem-szynka-i-ananasem","titlePl":"Sałatka z serem, szynką i ananasem","titleEn":"Cheese, ham and pineapple salad","anchor":"en:cheeses","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"gougeres","titlePl":"Gougères","titleEn":"Gougères cheese puffs","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"francuska","classic":true}
+{"id":"paluchy-serowe-z-ciasta-francuskiego","titlePl":"Paluchy serowe z ciasta francuskiego","titleEn":"Cheese straws","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"brytyjska","classic":true}
+{"id":"pao-de-queijo","titlePl":"Pão de queijo","titleEn":"Brazilian cheese bread","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"południowoamerykańska","classic":true}
+{"id":"chlebek-serowy-z-czosnkiem","titlePl":"Chlebek serowy z czosnkiem","titleEn":"Cheesy garlic bread","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"oscypek-z-grilla-z-zurawina","titlePl":"Oscypek z grilla z żurawiną","titleEn":"Grilled smoked cheese with cranberries","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"krakersy-serowe","titlePl":"Krakersy serowe","titleEn":"Cheese crackers","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"rogaliki-z-serem-i-szynka","titlePl":"Rogaliki z serem i szynką","titleEn":"Ham and cheese croissants","anchor":"en:cheeses","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"skyr-z-owocami-i-granola","titlePl":"Skyr z owocami i granolą","titleEn":"Skyr with fruit and granola","anchor":"en:skyrs","meal":"śniadanie","cuisine":"skandynawska","classic":true}
+{"id":"placuszki-ze-skyrem","titlePl":"Placuszki ze skyrem","titleEn":"Skyr pancakes","anchor":"en:skyrs","meal":"śniadanie","cuisine":"skandynawska","classic":false}
+{"id":"koktajl-ze-skyrem-i-jagodami","titlePl":"Koktajl ze skyrem i jagodami","titleEn":"Skyr blueberry smoothie","anchor":"en:skyrs","meal":"śniadanie","cuisine":"skandynawska","classic":false}
+{"id":"owsianka-nocna-ze-skyrem","titlePl":"Owsianka nocna ze skyrem","titleEn":"Overnight oats with skyr","anchor":"en:skyrs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"skyr-z-miodem-i-orzechami","titlePl":"Skyr z miodem i orzechami","titleEn":"Skyr with honey and nuts","anchor":"en:skyrs","meal":"śniadanie","cuisine":"skandynawska","classic":false}
+{"id":"bowl-ze-skyrem-bananem-i-maslem-orzechowym","titlePl":"Bowl ze skyrem, bananem i masłem orzechowym","titleEn":"Skyr bowl with banana and peanut butter","anchor":"en:skyrs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"sernik-ze-skyru","titlePl":"Sernik ze skyru","titleEn":"Skyr cheesecake","anchor":"en:skyrs","meal":"przekąska-deser","cuisine":"skandynawska","classic":false}
+{"id":"mus-ze-skyru-i-malin","titlePl":"Mus ze skyru i malin","titleEn":"Skyr raspberry mousse","anchor":"en:skyrs","meal":"przekąska-deser","cuisine":"skandynawska","classic":false}
+{"id":"lody-ze-skyru","titlePl":"Lody ze skyru","titleEn":"Skyr ice cream","anchor":"en:skyrs","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"ciasto-ze-skyrem-i-rabarbarem","titlePl":"Ciasto ze skyrem i rabarbarem","titleEn":"Skyr rhubarb cake","anchor":"en:skyrs","meal":"przekąska-deser","cuisine":"skandynawska","classic":false}
+{"id":"dip-ze-skyru-z-ziolami","titlePl":"Dip ze skyru z ziołami","titleEn":"Skyr herb dip","anchor":"en:skyrs","meal":"przekąska-deser","cuisine":"skandynawska","classic":false}
+{"id":"tarta-ze-skyrem-i-owocami","titlePl":"Tarta ze skyrem i owocami","titleEn":"Skyr fruit tart","anchor":"en:skyrs","meal":"przekąska-deser","cuisine":"domowa","classic":false}
