@@ -719,3 +719,159 @@
 {"id":"salatka-z-ogorka-i-kurczaka-z-sezamem","titlePl":"Sałatka z ogórka i kurczaka z sezamem","titleEn":"Sesame chicken cucumber salad","anchor":"en:cucumbers","meal":"kolacja","cuisine":"domowa","classic":false}
 {"id":"rolki-z-ogorka-z-serkiem-i-lososiem","titlePl":"Rolki z ogórka z serkiem i łososiem","titleEn":"Cucumber rolls with cream cheese and salmon","anchor":"en:cucumbers","meal":"kolacja","cuisine":"domowa","classic":false}
 {"id":"raita-z-ogorkiem","titlePl":"Raita z ogórkiem","titleEn":"Cucumber raita","anchor":"en:cucumbers","meal":"kolacja","cuisine":"indyjska","classic":true}
+{"id":"szakszuka","titlePl":"Szakszuka","titleEn":"Shakshuka","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"bliskowschodnia","classic":true}
+{"id":"jajecznica-z-pomidorami","titlePl":"Jajecznica z pomidorami","titleEn":"Scrambled eggs with tomatoes","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"pan-con-tomate","titlePl":"Pan con tomate","titleEn":"Pan con tomate","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"hiszpańska","classic":true}
+{"id":"kanapki-z-pomidorem-i-szczypiorkiem","titlePl":"Kanapki z pomidorem i szczypiorkiem","titleEn":"Tomato and chive sandwiches","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"menemen","titlePl":"Menemen","titleEn":"Menemen","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"turecka","classic":true}
+{"id":"pomidory-pieczone-z-jajkiem","titlePl":"Pomidory pieczone z jajkiem","titleEn":"Baked tomatoes with eggs","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"pomidory-z-bekonem-na-grzance","titlePl":"Pomidory z bekonem na grzance","titleEn":"Tomatoes and bacon on toast","anchor":"en:tomatoes","meal":"śniadanie","cuisine":"brytyjska","classic":false}
+{"id":"zupa-pomidorowa-z-ryzem","titlePl":"Zupa pomidorowa z ryżem","titleEn":"Tomato soup with rice","anchor":"en:tomatoes","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pomidory-faszerowane-ryzem-i-miesem","titlePl":"Pomidory faszerowane ryżem i mięsem","titleEn":"Tomatoes stuffed with rice and meat","anchor":"en:tomatoes","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"gazpacho","titlePl":"Gazpacho","titleEn":"Gazpacho","anchor":"en:tomatoes","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"pomidory-faszerowane-kasza-i-serem","titlePl":"Pomidory faszerowane kaszą i serem","titleEn":"Tomatoes stuffed with groats and cheese","anchor":"en:tomatoes","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-krem-z-pieczonych-pomidorow","titlePl":"Zupa krem z pieczonych pomidorów","titleEn":"Roasted tomato cream soup","anchor":"en:tomatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pappa-al-pomodoro","titlePl":"Pappa al pomodoro","titleEn":"Pappa al pomodoro","anchor":"en:tomatoes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"kurczak-w-pomidorach-z-bazylia","titlePl":"Kurczak w pomidorach z bazylią","titleEn":"Chicken in tomatoes with basil","anchor":"en:tomatoes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"salatka-caprese","titlePl":"Sałatka caprese","titleEn":"Caprese salad","anchor":"en:tomatoes","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"bruschetta-z-pomidorami","titlePl":"Bruschetta z pomidorami","titleEn":"Tomato bruschetta","anchor":"en:tomatoes","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"salatka-z-pomidorow-z-cebula","titlePl":"Sałatka z pomidorów z cebulą","titleEn":"Tomato and onion salad","anchor":"en:tomatoes","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"panzanella","titlePl":"Panzanella","titleEn":"Panzanella","anchor":"en:tomatoes","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"tarta-pomidorowa","titlePl":"Tarta pomidorowa","titleEn":"Tomato tart","anchor":"en:tomatoes","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"pomidory-z-mozzarella-zapiekane","titlePl":"Pomidory z mozzarellą zapiekane","titleEn":"Baked tomatoes with mozzarella","anchor":"en:tomatoes","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-pomidorow-z-tunczykiem-i-jajkiem","titlePl":"Sałatka z pomidorów z tuńczykiem i jajkiem","titleEn":"Tomato salad with tuna and egg","anchor":"en:tomatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salsa-pomidorowa-z-nachos","titlePl":"Salsa pomidorowa z nachos","titleEn":"Tomato salsa with tortilla chips","anchor":"en:tomatoes","meal":"przekąska-deser","cuisine":"meksykańska","classic":true}
+{"id":"pomidorki-koktajlowe-faszerowane-serkiem","titlePl":"Pomidorki koktajlowe faszerowane serkiem","titleEn":"Cherry tomatoes stuffed with cream cheese","anchor":"en:tomatoes","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"szaszlyki-caprese","titlePl":"Szaszłyki caprese","titleEn":"Caprese skewers","anchor":"en:tomatoes","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"pomidory-konfitowane-w-oliwie","titlePl":"Pomidory konfitowane w oliwie","titleEn":"Tomato confit in olive oil","anchor":"en:tomatoes","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"tarta-z-pomidorkami-i-ciastem-francuskim","titlePl":"Tarta z pomidorkami i ciastem francuskim","titleEn":"Puff pastry cherry tomato tart","anchor":"en:tomatoes","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"pomidory-zapiekane-z-ziolami-i-bulka","titlePl":"Pomidory zapiekane z ziołami i bułką","titleEn":"Tomatoes provençale","anchor":"en:tomatoes","meal":"przekąska-deser","cuisine":"francuska","classic":true}
+{"id":"makaron-z-sosem-pomidorowym","titlePl":"Makaron z sosem pomidorowym","titleEn":"Pasta with tomato sauce","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"spaghetti-all-arrabbiata","titlePl":"Spaghetti all'arrabbiata","titleEn":"Penne all'arrabbiata","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"pulpety-w-sosie-pomidorowym","titlePl":"Pulpety w sosie pomidorowym","titleEn":"Meatballs in tomato sauce","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kurczak-cacciatore","titlePl":"Kurczak cacciatore","titleEn":"Chicken cacciatore","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"zupa-pomidorowa-z-pomidorow-z-puszki","titlePl":"Zupa pomidorowa z pomidorów z puszki","titleEn":"Tomato soup from canned tomatoes","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fasola-po-bretonsku","titlePl":"Fasola po bretońsku","titleEn":"Polish baked beans with sausage","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"jajka-w-pomidorach-po-wlosku","titlePl":"Jajka w pomidorach po włosku","titleEn":"Eggs in purgatory","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"ciecierzyca-w-sosie-pomidorowym","titlePl":"Ciecierzyca w sosie pomidorowym","titleEn":"Chickpeas in tomato sauce","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"ryba-duszona-w-sosie-pomidorowym","titlePl":"Ryba duszona w sosie pomidorowym","titleEn":"Fish stewed in tomato sauce","anchor":"en:canned-tomatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pizza-margherita","titlePl":"Pizza margherita","titleEn":"Pizza margherita","anchor":"en:tomato-purees","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"makaron-z-passata-i-bazylia","titlePl":"Makaron z passatą i bazylią","titleEn":"Pasta with passata and basil","anchor":"en:tomato-purees","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"golabki-w-sosie-z-passaty","titlePl":"Gołąbki w sosie z passaty","titleEn":"Cabbage rolls in passata","anchor":"en:tomato-purees","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kurczak-w-sosie-pomidorowo-smietanowym","titlePl":"Kurczak w sosie pomidorowo-śmietanowym","titleEn":"Chicken in tomato cream sauce","anchor":"en:tomato-purees","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"zupa-pomidorowa-krem-z-passaty","titlePl":"Zupa pomidorowa krem z passaty","titleEn":"Passata cream of tomato soup","anchor":"en:tomato-purees","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pizza-z-salami","titlePl":"Pizza z salami","titleEn":"Salami pizza","anchor":"en:tomato-purees","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"pulpety-rybne-w-sosie-pomidorowym","titlePl":"Pulpety rybne w sosie pomidorowym","titleEn":"Fish balls in tomato sauce","anchor":"en:tomato-purees","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"baklazan-duszony-w-passacie","titlePl":"Bakłażan duszony w passacie","titleEn":"Eggplant braised in passata","anchor":"en:tomato-purees","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"ryz-z-passata-i-warzywami","titlePl":"Ryż z passatą i warzywami","titleEn":"Tomato rice with vegetables","anchor":"en:tomato-purees","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"pasta-z-suszonych-pomidorow-na-kanapki","titlePl":"Pasta z suszonych pomidorów na kanapki","titleEn":"Sun-dried tomato spread","anchor":"en:dried-tomatoes","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"omlet-z-suszonymi-pomidorami-i-bazylia","titlePl":"Omlet z suszonymi pomidorami i bazylią","titleEn":"Sun-dried tomato and basil omelette","anchor":"en:dried-tomatoes","meal":"śniadanie","cuisine":"włoska","classic":false}
+{"id":"twarozek-z-suszonymi-pomidorami","titlePl":"Twarożek z suszonymi pomidorami","titleEn":"Quark with sun-dried tomatoes","anchor":"en:dried-tomatoes","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"jajecznica-z-suszonymi-pomidorami-i-feta","titlePl":"Jajecznica z suszonymi pomidorami i fetą","titleEn":"Scrambled eggs with sun-dried tomatoes and feta","anchor":"en:dried-tomatoes","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"buleczki-z-suszonymi-pomidorami","titlePl":"Bułeczki z suszonymi pomidorami","titleEn":"Sun-dried tomato rolls","anchor":"en:dried-tomatoes","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"frittata-z-suszonymi-pomidorami-i-szpinakiem","titlePl":"Frittata z suszonymi pomidorami i szpinakiem","titleEn":"Sun-dried tomato and spinach frittata","anchor":"en:dried-tomatoes","meal":"śniadanie","cuisine":"włoska","classic":false}
+{"id":"makaron-z-suszonymi-pomidorami-i-kurczakiem","titlePl":"Makaron z suszonymi pomidorami i kurczakiem","titleEn":"Pasta with sun-dried tomatoes and chicken","anchor":"en:dried-tomatoes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kurczak-po-toskansku","titlePl":"Kurczak po toskańsku","titleEn":"Tuscan chicken","anchor":"en:dried-tomatoes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"risotto-z-suszonymi-pomidorami","titlePl":"Risotto z suszonymi pomidorami","titleEn":"Sun-dried tomato risotto","anchor":"en:dried-tomatoes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"piers-z-kurczaka-faszerowana-suszonymi-pomidorami","titlePl":"Pierś z kurczaka faszerowana suszonymi pomidorami","titleEn":"Chicken breast stuffed with sun-dried tomatoes","anchor":"en:dried-tomatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-pesto-z-suszonych-pomidorow","titlePl":"Makaron z pesto z suszonych pomidorów","titleEn":"Pasta with red pesto","anchor":"en:dried-tomatoes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"dorsz-z-suszonymi-pomidorami-i-oliwkami","titlePl":"Dorsz z suszonymi pomidorami i oliwkami","titleEn":"Cod with sun-dried tomatoes and olives","anchor":"en:dried-tomatoes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"salatka-z-suszonymi-pomidorami-i-mozzarella","titlePl":"Sałatka z suszonymi pomidorami i mozzarellą","titleEn":"Sun-dried tomato and mozzarella salad","anchor":"en:dried-tomatoes","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-makaronem-i-suszonymi-pomidorami","titlePl":"Sałatka z makaronem i suszonymi pomidorami","titleEn":"Pasta salad with sun-dried tomatoes","anchor":"en:dried-tomatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"focaccia-z-suszonymi-pomidorami","titlePl":"Focaccia z suszonymi pomidorami","titleEn":"Sun-dried tomato focaccia","anchor":"en:dried-tomatoes","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"muffiny-z-suszonymi-pomidorami-i-oliwkami","titlePl":"Muffiny z suszonymi pomidorami i oliwkami","titleEn":"Savoury muffins with sun-dried tomatoes and olives","anchor":"en:dried-tomatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-kasza-i-suszonymi-pomidorami","titlePl":"Sałatka z kaszą i suszonymi pomidorami","titleEn":"Grain salad with sun-dried tomatoes","anchor":"en:dried-tomatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"wrap-z-kurczakiem-i-suszonymi-pomidorami","titlePl":"Wrap z kurczakiem i suszonymi pomidorami","titleEn":"Chicken wrap with sun-dried tomatoes","anchor":"en:dried-tomatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"jajecznica-z-papryka","titlePl":"Jajecznica z papryką","titleEn":"Scrambled eggs with peppers","anchor":"en:sweet-peppers","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"jajka-w-papryce-z-piekarnika","titlePl":"Jajka w papryce z piekarnika","titleEn":"Eggs baked in bell peppers","anchor":"en:sweet-peppers","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-papryka-i-serkiem","titlePl":"Kanapki z papryką i serkiem","titleEn":"Bell pepper and cream cheese sandwiches","anchor":"en:sweet-peppers","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"omlet-z-papryka-i-szynka","titlePl":"Omlet z papryką i szynką","titleEn":"Ham and pepper omelette","anchor":"en:sweet-peppers","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"pasta-paprykowa-z-twarogiem","titlePl":"Pasta paprykowa z twarogiem","titleEn":"Pepper and quark spread","anchor":"en:sweet-peppers","meal":"śniadanie","cuisine":"węgierska","classic":false}
+{"id":"ajvar-na-grzankach","titlePl":"Ajvar na grzankach","titleEn":"Ajvar on toast","anchor":"en:sweet-peppers","meal":"śniadanie","cuisine":"bałkańska","classic":true}
+{"id":"papryka-faszerowana-kasza-i-warzywami","titlePl":"Papryka faszerowana kaszą i warzywami","titleEn":"Peppers stuffed with groats and vegetables","anchor":"en:sweet-peppers","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"leczo-z-kielbasa","titlePl":"Leczo z kiełbasą","titleEn":"Lecsó with sausage","anchor":"en:sweet-peppers","meal":"obiad","cuisine":"węgierska","classic":true}
+{"id":"kurczak-paprykarz","titlePl":"Kurczak paprykarz","titleEn":"Chicken paprikash","anchor":"en:sweet-peppers","meal":"obiad","cuisine":"węgierska","classic":true}
+{"id":"zupa-krem-z-pieczonej-papryki","titlePl":"Zupa krem z pieczonej papryki","titleEn":"Roasted red pepper soup","anchor":"en:sweet-peppers","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"piperade-z-jajkami","titlePl":"Piperade z jajkami","titleEn":"Piperade with eggs","anchor":"en:sweet-peppers","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"kurczak-z-papryka-po-chinsku","titlePl":"Kurczak z papryką po chińsku","titleEn":"Chinese chicken with peppers","anchor":"en:sweet-peppers","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"salatka-z-pieczonej-papryki","titlePl":"Sałatka z pieczonej papryki","titleEn":"Roasted pepper salad","anchor":"en:sweet-peppers","meal":"kolacja","cuisine":"bałkańska","classic":true}
+{"id":"papryka-faszerowana-feta","titlePl":"Papryka faszerowana fetą","titleEn":"Peppers stuffed with feta","anchor":"en:sweet-peppers","meal":"kolacja","cuisine":"bałkańska","classic":true}
+{"id":"fajitas-warzywne","titlePl":"Fajitas warzywne","titleEn":"Vegetable fajitas","anchor":"en:sweet-peppers","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"muhammara-z-pita","titlePl":"Muhammara z pitą","titleEn":"Muhammara with pita","anchor":"en:sweet-peppers","meal":"kolacja","cuisine":"bliskowschodnia","classic":true}
+{"id":"papryka-z-grilla-z-oliwa-i-czosnkiem","titlePl":"Papryka z grilla z oliwą i czosnkiem","titleEn":"Grilled peppers with olive oil and garlic","anchor":"en:sweet-peppers","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"salatka-z-papryka-kurczakiem-i-kukurydza","titlePl":"Sałatka z papryką, kurczakiem i kukurydzą","titleEn":"Pepper, chicken and corn salad","anchor":"en:sweet-peppers","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"omlet-ze-szpinakiem","titlePl":"Omlet ze szpinakiem","titleEn":"Spinach omelette","anchor":"en:spinachs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"jajka-po-florentynsku","titlePl":"Jajka po florentyńsku","titleEn":"Eggs Florentine","anchor":"en:spinachs","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"koktajl-ze-szpinakiem-i-bananem","titlePl":"Koktajl ze szpinakiem i bananem","titleEn":"Spinach banana smoothie","anchor":"en:spinachs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"nalesniki-szpinakowe-z-serem","titlePl":"Naleśniki szpinakowe z serem","titleEn":"Spinach crêpes with cheese","anchor":"en:spinachs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"placuszki-ze-szpinakiem","titlePl":"Placuszki ze szpinakiem","titleEn":"Spinach pancakes","anchor":"en:spinachs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"jajecznica-ze-szpinakiem-i-czosnkiem","titlePl":"Jajecznica ze szpinakiem i czosnkiem","titleEn":"Scrambled eggs with spinach and garlic","anchor":"en:spinachs","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"makaron-ze-szpinakiem-i-gorgonzola","titlePl":"Makaron ze szpinakiem i gorgonzolą","titleEn":"Pasta with spinach and gorgonzola","anchor":"en:spinachs","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"palak-paneer","titlePl":"Palak paneer","titleEn":"Palak paneer","anchor":"en:spinachs","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"szpinak-z-jajkiem-sadzonym-i-ziemniakami","titlePl":"Szpinak z jajkiem sadzonym i ziemniakami","titleEn":"Spinach with fried egg and potatoes","anchor":"en:spinachs","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pierogi-ze-szpinakiem-i-feta","titlePl":"Pierogi ze szpinakiem i fetą","titleEn":"Spinach and feta pierogi","anchor":"en:spinachs","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-krem-ze-szpinaku","titlePl":"Zupa krem ze szpinaku","titleEn":"Spinach cream soup","anchor":"en:spinachs","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kurczak-w-sosie-szpinakowym","titlePl":"Kurczak w sosie szpinakowym","titleEn":"Chicken in spinach sauce","anchor":"en:spinachs","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"dal-ze-szpinakiem","titlePl":"Dal ze szpinakiem","titleEn":"Spinach dal","anchor":"en:spinachs","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"spanakopita","titlePl":"Spanakopita","titleEn":"Spanakopita","anchor":"en:spinachs","meal":"kolacja","cuisine":"grecka","classic":true}
+{"id":"salatka-ze-szpinakiem-i-truskawkami","titlePl":"Sałatka ze szpinakiem i truskawkami","titleEn":"Spinach and strawberry salad","anchor":"en:spinachs","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"tarta-ze-szpinakiem","titlePl":"Tarta ze szpinakiem","titleEn":"Spinach quiche","anchor":"en:spinachs","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"salatka-ze-szpinakiem-gruszka-i-serem-plesniowym","titlePl":"Sałatka ze szpinakiem, gruszką i serem pleśniowym","titleEn":"Spinach, pear and blue cheese salad","anchor":"en:spinachs","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"nalesniki-ze-szpinakiem-i-lososiem","titlePl":"Naleśniki ze szpinakiem i łososiem","titleEn":"Crêpes with spinach and salmon","anchor":"en:spinachs","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"szpinak-z-ciecierzyca","titlePl":"Szpinak z ciecierzycą","titleEn":"Spinach with chickpeas","anchor":"en:spinachs","meal":"kolacja","cuisine":"hiszpańska","classic":true}
+{"id":"salata-ze-smietana","titlePl":"Sałata ze śmietaną","titleEn":"Butter lettuce with sour cream","anchor":"en:lettuces","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zupa-z-salaty","titlePl":"Zupa z sałaty","titleEn":"Lettuce soup","anchor":"en:lettuces","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"kurczak-z-salata-i-ziemniakami","titlePl":"Kurczak z sałatą i ziemniakami","titleEn":"Chicken with lettuce salad and potatoes","anchor":"en:lettuces","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"salata-z-groszkiem-po-francusku","titlePl":"Sałata z groszkiem po francusku","titleEn":"French peas with lettuce","anchor":"en:lettuces","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"lodeczki-z-salaty-z-miesem-po-tajsku","titlePl":"Łódeczki z sałaty z mięsem po tajsku","titleEn":"Thai larb lettuce cups","anchor":"en:lettuces","meal":"obiad","cuisine":"tajska","classic":true}
+{"id":"salata-duszona-z-czosnkiem","titlePl":"Sałata duszona z czosnkiem","titleEn":"Braised lettuce with garlic","anchor":"en:lettuces","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"salata-z-sosem-winegret","titlePl":"Sałata z sosem winegret","titleEn":"Green salad with vinaigrette","anchor":"en:lettuces","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"salatka-cezar-z-jajkiem","titlePl":"Sałatka cezar z jajkiem","titleEn":"Caesar salad with egg","anchor":"en:lettuces","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"salatka-cobb","titlePl":"Sałatka cobb","titleEn":"Cobb salad","anchor":"en:lettuces","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"salatka-z-salaty-jajka-i-rzodkiewki","titlePl":"Sałatka z sałaty, jajka i rzodkiewki","titleEn":"Lettuce, egg and radish salad","anchor":"en:lettuces","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"wrapy-salatowe-z-kurczakiem","titlePl":"Wrapy sałatowe z kurczakiem","titleEn":"Chicken lettuce wraps","anchor":"en:lettuces","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"salatka-wedge-z-sosem-serowym","titlePl":"Sałatka wedge z sosem serowym","titleEn":"Wedge salad with blue cheese dressing","anchor":"en:lettuces","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"salatka-z-salaty-i-owocow","titlePl":"Sałatka z sałaty i owoców","titleEn":"Lettuce and fruit salad","anchor":"en:lettuces","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"makaron-z-rukola-i-pomidorkami","titlePl":"Makaron z rukolą i pomidorkami","titleEn":"Pasta with rocket and cherry tomatoes","anchor":"en:rocket","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"pizza-z-rukola-i-szynka-parmenska","titlePl":"Pizza z rukolą i szynką parmeńską","titleEn":"Pizza with rocket and prosciutto","anchor":"en:rocket","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"risotto-z-rukola","titlePl":"Risotto z rukolą","titleEn":"Rocket risotto","anchor":"en:rocket","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"tagliata-z-rukola-i-parmezanem","titlePl":"Tagliata z rukolą i parmezanem","titleEn":"Tagliata with rocket and parmesan","anchor":"en:rocket","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"pesto-z-rukoli-z-makaronem","titlePl":"Pesto z rukoli z makaronem","titleEn":"Rocket pesto pasta","anchor":"en:rocket","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"gnocchi-z-rukola-i-gorgonzola","titlePl":"Gnocchi z rukolą i gorgonzolą","titleEn":"Gnocchi with rocket and gorgonzola","anchor":"en:rocket","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"salatka-z-rukola-gruszka-i-parmezanem","titlePl":"Sałatka z rukolą, gruszką i parmezanem","titleEn":"Rocket, pear and parmesan salad","anchor":"en:rocket","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-rukola-i-burakiem","titlePl":"Sałatka z rukolą i burakiem","titleEn":"Rocket and beetroot salad","anchor":"en:rocket","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"rukola-z-szynka-parmenska-i-melonem","titlePl":"Rukola z szynką parmeńską i melonem","titleEn":"Rocket with prosciutto and melon","anchor":"en:rocket","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-rukola-i-kozim-serem","titlePl":"Sałatka z rukolą i kozim serem","titleEn":"Rocket and goat cheese salad","anchor":"en:rocket","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"salatka-z-rukola-truskawkami-i-balsamico","titlePl":"Sałatka z rukolą, truskawkami i balsamico","titleEn":"Rocket, strawberry and balsamic salad","anchor":"en:rocket","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-rukola-i-grillowanym-lososiem","titlePl":"Sałatka z rukolą i grillowanym łososiem","titleEn":"Rocket and grilled salmon salad","anchor":"en:rocket","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"roszponka-z-burakiem-i-kozim-serem","titlePl":"Roszponka z burakiem i kozim serem","titleEn":"Lamb's lettuce with beetroot and goat cheese","anchor":"en:corn-salad","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"roszponka-z-jajkiem-i-boczkiem","titlePl":"Roszponka z jajkiem i boczkiem","titleEn":"Lamb's lettuce with egg and bacon","anchor":"en:corn-salad","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"roszponka-z-pomarancza-i-orzechami","titlePl":"Roszponka z pomarańczą i orzechami","titleEn":"Lamb's lettuce with orange and walnuts","anchor":"en:corn-salad","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"roszponka-z-gruszka-i-serem-plesniowym","titlePl":"Roszponka z gruszką i serem pleśniowym","titleEn":"Lamb's lettuce with pear and blue cheese","anchor":"en:corn-salad","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"roszponka-z-ziemniakami-po-niemiecku","titlePl":"Roszponka z ziemniakami po niemiecku","titleEn":"Lamb's lettuce with warm potato dressing","anchor":"en:corn-salad","meal":"kolacja","cuisine":"niemiecka","classic":true}
+{"id":"roszponka-z-wedzonym-pstragiem","titlePl":"Roszponka z wędzonym pstrągiem","titleEn":"Lamb's lettuce with smoked trout","anchor":"en:corn-salad","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"roszponka-z-awokado-i-pestkami-dyni","titlePl":"Roszponka z awokado i pestkami dyni","titleEn":"Lamb's lettuce with avocado and pumpkin seeds","anchor":"en:corn-salad","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-maslem-i-rzodkiewka","titlePl":"Kanapki z masłem i rzodkiewką","titleEn":"Radish and butter sandwiches","anchor":"en:radishes","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"twarozek-z-rzodkiewka-i-szczypiorkiem","titlePl":"Twarożek z rzodkiewką i szczypiorkiem","titleEn":"Quark with radish and chives","anchor":"en:radishes","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"jajka-faszerowane-rzodkiewka","titlePl":"Jajka faszerowane rzodkiewką","titleEn":"Eggs stuffed with radish","anchor":"en:radishes","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"serek-wiejski-z-rzodkiewka","titlePl":"Serek wiejski z rzodkiewką","titleEn":"Cottage cheese with radishes","anchor":"en:radishes","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"pasta-jajeczna-z-rzodkiewka","titlePl":"Pasta jajeczna z rzodkiewką","titleEn":"Egg spread with radish","anchor":"en:radishes","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"kanapki-z-hummusem-i-rzodkiewka","titlePl":"Kanapki z hummusem i rzodkiewką","titleEn":"Hummus and radish sandwiches","anchor":"en:radishes","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"salatka-z-rzodkiewki-ze-smietana","titlePl":"Sałatka z rzodkiewki ze śmietaną","titleEn":"Radish and sour cream salad","anchor":"en:radishes","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"rzodkiewka-pieczona-z-maslem","titlePl":"Rzodkiewka pieczona z masłem","titleEn":"Butter-roasted radishes","anchor":"en:radishes","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"salatka-z-rzodkiewki-ogorka-i-koperku","titlePl":"Sałatka z rzodkiewki, ogórka i koperku","titleEn":"Radish, cucumber and dill salad","anchor":"en:radishes","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"rzodkiewka-z-maslem-i-sola","titlePl":"Rzodkiewka z masłem i solą","titleEn":"Radishes with butter and salt","anchor":"en:radishes","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"salatka-z-rzodkiewki-i-kurczaka","titlePl":"Sałatka z rzodkiewki i kurczaka","titleEn":"Radish and chicken salad","anchor":"en:radishes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"rzodkiewki-marynowane","titlePl":"Rzodkiewki marynowane","titleEn":"Quick pickled radishes","anchor":"en:radishes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"zupa-krem-z-pasternaku","titlePl":"Zupa krem z pasternaku","titleEn":"Parsnip cream soup","anchor":"en:parsnip","meal":"obiad","cuisine":"brytyjska","classic":false}
+{"id":"pasternak-pieczony-z-miodem-do-kurczaka","titlePl":"Pasternak pieczony z miodem do kurczaka","titleEn":"Roast chicken with honey parsnips","anchor":"en:parsnip","meal":"obiad","cuisine":"brytyjska","classic":true}
+{"id":"puree-z-pasternaku-do-wolowiny","titlePl":"Puree z pasternaku do wołowiny","titleEn":"Beef with parsnip purée","anchor":"en:parsnip","meal":"obiad","cuisine":"brytyjska","classic":false}
+{"id":"gulasz-z-pasternakiem-i-soczewica","titlePl":"Gulasz z pasternakiem i soczewicą","titleEn":"Parsnip and lentil stew","anchor":"en:parsnip","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pasternak-z-jablkiem-zapiekany","titlePl":"Pasternak z jabłkiem zapiekany","titleEn":"Parsnip and apple bake","anchor":"en:parsnip","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"curry-z-pasternakiem","titlePl":"Curry z pasternakiem","titleEn":"Parsnip curry","anchor":"en:parsnip","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"frytki-z-pasternaku","titlePl":"Frytki z pasternaku","titleEn":"Parsnip fries","anchor":"en:parsnip","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placki-z-pasternaku","titlePl":"Placki z pasternaku","titleEn":"Parsnip fritters","anchor":"en:parsnip","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-pieczonego-pasternaku-i-rukoli","titlePl":"Sałatka z pieczonego pasternaku i rukoli","titleEn":"Roasted parsnip and rocket salad","anchor":"en:parsnip","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"chipsy-z-pasternaku","titlePl":"Chipsy z pasternaku","titleEn":"Parsnip crisps","anchor":"en:parsnip","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pasternak-glazurowany-z-syropem-klonowym","titlePl":"Pasternak glazurowany z syropem klonowym","titleEn":"Maple-glazed parsnips","anchor":"en:parsnip","meal":"kolacja","cuisine":"brytyjska","classic":false}
+{"id":"pasternak-zapiekany-z-serem","titlePl":"Pasternak zapiekany z serem","titleEn":"Parsnip gratin","anchor":"en:parsnip","meal":"kolacja","cuisine":"francuska","classic":false}
