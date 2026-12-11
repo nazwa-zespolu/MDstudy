@@ -172,3 +172,162 @@
 {"id":"watrobka-drobiowa-z-zurawina","titlePl":"Wątróbka drobiowa z żurawiną","titleEn":"Chicken livers with cranberries","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"polska","classic":false}
 {"id":"watrobka-drobiowa-w-winie-z-grzankami","titlePl":"Wątróbka drobiowa w winie z grzankami","titleEn":"Chicken livers in wine on toast","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"francuska","classic":false}
 {"id":"watrobka-drobiowa-po-zydowsku-z-jajkiem","titlePl":"Wątróbka drobiowa po żydowsku z jajkiem","titleEn":"Chopped chicken liver with egg","anchor":"en:chicken-liver","meal":"kolacja","cuisine":"żydowska","classic":true}
+{"id":"ryba-po-grecku","titlePl":"Ryba po grecku","titleEn":"Polish Greek-style fish","anchor":"en:fishes","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"ryba-smazona-z-frytkami-i-surowka","titlePl":"Ryba smażona z frytkami i surówką","titleEn":"Fried fish with chips and slaw","anchor":"en:fishes","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zupa-rybna","titlePl":"Zupa rybna","titleEn":"Fish soup","anchor":"en:fishes","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"ryba-pieczona-w-folii-z-warzywami","titlePl":"Ryba pieczona w folii z warzywami","titleEn":"Fish baked in foil with vegetables","anchor":"en:fishes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fish-and-chips","titlePl":"Fish and chips","titleEn":"Fish and chips","anchor":"en:fishes","meal":"obiad","cuisine":"brytyjska","classic":true}
+{"id":"curry-rybne-z-mlekiem-kokosowym","titlePl":"Curry rybne z mlekiem kokosowym","titleEn":"Fish curry with coconut milk","anchor":"en:fishes","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"ryba-w-sosie-koperkowym-z-ziemniakami","titlePl":"Ryba w sosie koperkowym z ziemniakami","titleEn":"Fish in dill sauce with potatoes","anchor":"en:fishes","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"paluszki-rybne-domowe","titlePl":"Paluszki rybne domowe","titleEn":"Homemade fish fingers","anchor":"en:fishes","meal":"kolacja","cuisine":"brytyjska","classic":false}
+{"id":"tacos-rybne-z-kapusta","titlePl":"Tacos rybne z kapustą","titleEn":"Fish tacos with cabbage slaw","anchor":"en:fishes","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"kotlety-rybne","titlePl":"Kotlety rybne","titleEn":"Fish patties","anchor":"en:fishes","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"ryba-w-galarecie","titlePl":"Ryba w galarecie","titleEn":"Fish in aspic","anchor":"en:fishes","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"ceviche","titlePl":"Ceviche","titleEn":"Ceviche","anchor":"en:fishes","meal":"kolacja","cuisine":"południowoamerykańska","classic":true}
+{"id":"ryba-z-pieca-z-pomidorami-i-oliwkami","titlePl":"Ryba z pieca z pomidorami i oliwkami","titleEn":"Baked fish with tomatoes and olives","anchor":"en:fishes","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"jajecznica-z-lososiem-i-szczypiorkiem","titlePl":"Jajecznica z łososiem i szczypiorkiem","titleEn":"Scrambled eggs with salmon and chives","anchor":"en:salmons","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"omlet-z-lososiem-i-szpinakiem","titlePl":"Omlet z łososiem i szpinakiem","titleEn":"Salmon and spinach omelette","anchor":"en:salmons","meal":"śniadanie","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-pasta-z-pieczonego-lososia","titlePl":"Kanapki z pastą z pieczonego łososia","titleEn":"Sandwiches with baked salmon spread","anchor":"en:salmons","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"placki-ziemniaczane-z-lososiem-i-smietana","titlePl":"Placki ziemniaczane z łososiem i śmietaną","titleEn":"Potato pancakes with salmon and sour cream","anchor":"en:salmons","meal":"śniadanie","cuisine":"polska","classic":false}
+{"id":"bajgle-z-lososiem-i-twarozkiem","titlePl":"Bajgle z łososiem i twarożkiem","titleEn":"Bagels with salmon and cream cheese","anchor":"en:salmons","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"jajka-w-koszulce-z-lososiem-na-grzance","titlePl":"Jajka w koszulce z łososiem na grzance","titleEn":"Poached eggs with salmon on toast","anchor":"en:salmons","meal":"śniadanie","cuisine":"brytyjska","classic":false}
+{"id":"losos-pieczony-z-cytryna-i-koperkiem","titlePl":"Łosoś pieczony z cytryną i koperkiem","titleEn":"Baked salmon with lemon and dill","anchor":"en:salmons","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"losos-w-sosie-smietanowym-ze-szpinakiem","titlePl":"Łosoś w sosie śmietanowym ze szpinakiem","titleEn":"Salmon in creamy spinach sauce","anchor":"en:salmons","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-lososiem-i-brokulami","titlePl":"Makaron z łososiem i brokułami","titleEn":"Pasta with salmon and broccoli","anchor":"en:salmons","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"losos-teriyaki-z-ryzem","titlePl":"Łosoś teriyaki z ryżem","titleEn":"Salmon teriyaki with rice","anchor":"en:salmons","meal":"obiad","cuisine":"japońska","classic":true}
+{"id":"losos-z-kasza-jaglana-i-warzywami","titlePl":"Łosoś z kaszą jaglaną i warzywami","titleEn":"Salmon with millet and vegetables","anchor":"en:salmons","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-lososiowa-po-finsku","titlePl":"Zupa łososiowa po fińsku","titleEn":"Finnish salmon soup","anchor":"en:salmons","meal":"obiad","cuisine":"skandynawska","classic":true}
+{"id":"losos-w-panierce-z-ziol","titlePl":"Łosoś w panierce z ziół","titleEn":"Herb-crusted salmon","anchor":"en:salmons","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"poke-bowl-z-lososiem","titlePl":"Poke bowl z łososiem","titleEn":"Salmon poke bowl","anchor":"en:salmons","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"salatka-z-lososiem-i-awokado","titlePl":"Sałatka z łososiem i awokado","titleEn":"Salmon and avocado salad","anchor":"en:salmons","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"burgery-z-lososia","titlePl":"Burgery z łososia","titleEn":"Salmon burgers","anchor":"en:salmons","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"tatar-z-lososia","titlePl":"Tatar z łososia","titleEn":"Salmon tartare","anchor":"en:salmons","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"losos-z-grilla-z-sosem-jogurtowym","titlePl":"Łosoś z grilla z sosem jogurtowym","titleEn":"Grilled salmon with yogurt sauce","anchor":"en:salmons","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"gravlax","titlePl":"Gravlax","titleEn":"Gravlax","anchor":"en:salmons","meal":"kolacja","cuisine":"skandynawska","classic":true}
+{"id":"losos-z-sezamem-i-makaronem-soba","titlePl":"Łosoś z sezamem i makaronem soba","titleEn":"Sesame salmon with soba noodles","anchor":"en:salmons","meal":"kolacja","cuisine":"japońska","classic":false}
+{"id":"dorsz-pieczony-z-ziemniakami-i-maslem","titlePl":"Dorsz pieczony z ziemniakami i masłem","titleEn":"Baked cod with potatoes and butter","anchor":"en:cods","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"dorsz-w-panierce","titlePl":"Dorsz w panierce","titleEn":"Breaded cod","anchor":"en:cods","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"dorsz-duszony-w-pomidorach","titlePl":"Dorsz duszony w pomidorach","titleEn":"Cod stewed in tomatoes","anchor":"en:cods","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"dorsz-w-sosie-musztardowym","titlePl":"Dorsz w sosie musztardowym","titleEn":"Cod in mustard sauce","anchor":"en:cods","meal":"obiad","cuisine":"skandynawska","classic":false}
+{"id":"bacalhau-a-bras","titlePl":"Bacalhau à Brás","titleEn":"Bacalhau à Brás","anchor":"en:cods","meal":"obiad","cuisine":"portugalska","classic":true}
+{"id":"dorsz-z-puree-z-groszku","titlePl":"Dorsz z puree z groszku","titleEn":"Cod with pea purée","anchor":"en:cods","meal":"obiad","cuisine":"brytyjska","classic":false}
+{"id":"dorsz-po-kaszubsku","titlePl":"Dorsz po kaszubsku","titleEn":"Kashubian-style cod","anchor":"en:cods","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"dorsz-z-warzywami-na-parze","titlePl":"Dorsz z warzywami na parze","titleEn":"Steamed cod with vegetables","anchor":"en:cods","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"kotleciki-z-dorsza","titlePl":"Kotleciki z dorsza","titleEn":"Cod cakes","anchor":"en:cods","meal":"kolacja","cuisine":"portugalska","classic":true}
+{"id":"dorsz-w-ciescie-piwnym","titlePl":"Dorsz w cieście piwnym","titleEn":"Beer-battered cod","anchor":"en:cods","meal":"kolacja","cuisine":"brytyjska","classic":false}
+{"id":"dorsz-z-chorizo-i-ciecierzyca","titlePl":"Dorsz z chorizo i ciecierzycą","titleEn":"Cod with chorizo and chickpeas","anchor":"en:cods","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"dorsz-z-sosem-salsa-verde","titlePl":"Dorsz z sosem salsa verde","titleEn":"Cod with salsa verde","anchor":"en:cods","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"dorsz-z-miso","titlePl":"Dorsz z miso","titleEn":"Miso-glazed cod","anchor":"en:cods","meal":"kolacja","cuisine":"japońska","classic":true}
+{"id":"mintaj-w-panierce-z-ziemniakami","titlePl":"Mintaj w panierce z ziemniakami","titleEn":"Breaded pollock with potatoes","anchor":"en:pollocks","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"mintaj-po-grecku-z-marchewka","titlePl":"Mintaj po grecku z marchewką","titleEn":"Pollock with carrot-tomato topping","anchor":"en:pollocks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"mintaj-zapiekany-z-serem-i-porem","titlePl":"Mintaj zapiekany z serem i porem","titleEn":"Pollock baked with cheese and leek","anchor":"en:pollocks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"mintaj-w-sosie-koperkowym-z-ryzem","titlePl":"Mintaj w sosie koperkowym z ryżem","titleEn":"Pollock in dill sauce with rice","anchor":"en:pollocks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zapiekanka-z-mintaja-i-ziemniakow","titlePl":"Zapiekanka z mintaja i ziemniaków","titleEn":"Pollock and potato bake","anchor":"en:pollocks","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"mintaj-z-kapusta-kiszona","titlePl":"Mintaj z kapustą kiszoną","titleEn":"Pollock with sauerkraut","anchor":"en:pollocks","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"mintaj-w-ciescie-z-sosem-tatarskim","titlePl":"Mintaj w cieście z sosem tatarskim","titleEn":"Battered pollock with tartare sauce","anchor":"en:pollocks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"mintaj-w-curry-z-warzywami","titlePl":"Mintaj w curry z warzywami","titleEn":"Pollock vegetable curry","anchor":"en:pollocks","meal":"kolacja","cuisine":"indyjska","classic":false}
+{"id":"mintaj-z-warzywami-z-piekarnika","titlePl":"Mintaj z warzywami z piekarnika","titleEn":"Oven-baked pollock with vegetables","anchor":"en:pollocks","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pulpety-z-mintaja-w-sosie-pomidorowym","titlePl":"Pulpety z mintaja w sosie pomidorowym","titleEn":"Pollock balls in tomato sauce","anchor":"en:pollocks","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"mintaj-na-parze-z-sosem-sojowo-imbirowym","titlePl":"Mintaj na parze z sosem sojowo-imbirowym","titleEn":"Steamed pollock with soy-ginger sauce","anchor":"en:pollocks","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"wrap-z-mintajem-i-salata","titlePl":"Wrap z mintajem i sałatą","titleEn":"Pollock and lettuce wrap","anchor":"en:pollocks","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"morszczuk-pieczony-z-cytryna","titlePl":"Morszczuk pieczony z cytryną","titleEn":"Baked hake with lemon","anchor":"en:hake","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"morszczuk-w-sosie-zielonym","titlePl":"Morszczuk w sosie zielonym","titleEn":"Hake in green sauce","anchor":"en:hake","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"morszczuk-smazony-z-mizeria","titlePl":"Morszczuk smażony z mizerią","titleEn":"Fried hake with cucumber salad","anchor":"en:hake","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"morszczuk-z-ziemniakami-i-papryka","titlePl":"Morszczuk z ziemniakami i papryką","titleEn":"Hake with potatoes and peppers","anchor":"en:hake","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"morszczuk-w-sosie-smietanowym-z-porem","titlePl":"Morszczuk w sosie śmietanowym z porem","titleEn":"Hake in creamy leek sauce","anchor":"en:hake","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"morszczuk-po-baskijsku","titlePl":"Morszczuk po baskijsku","titleEn":"Basque-style hake","anchor":"en:hake","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"morszczuk-z-pesto-i-pomidorkami","titlePl":"Morszczuk z pesto i pomidorkami","titleEn":"Hake with pesto and cherry tomatoes","anchor":"en:hake","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"morszczuk-w-panierce-z-parmezanem","titlePl":"Morszczuk w panierce z parmezanem","titleEn":"Parmesan-crusted hake","anchor":"en:hake","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"morszczuk-z-kuskusem-i-warzywami","titlePl":"Morszczuk z kuskusem i warzywami","titleEn":"Hake with couscous and vegetables","anchor":"en:hake","meal":"kolacja","cuisine":"północnoafrykańska","classic":false}
+{"id":"morszczuk-z-ciecierzyca-i-szpinakiem","titlePl":"Morszczuk z ciecierzycą i szpinakiem","titleEn":"Hake with chickpeas and spinach","anchor":"en:hake","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"morszczuk-z-sosem-chrzanowym","titlePl":"Morszczuk z sosem chrzanowym","titleEn":"Hake with horseradish sauce","anchor":"en:hake","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"morszczuk-po-tajsku-w-czerwonym-curry","titlePl":"Morszczuk po tajsku w czerwonym curry","titleEn":"Hake in Thai red curry","anchor":"en:hake","meal":"kolacja","cuisine":"tajska","classic":false}
+{"id":"pstrag-pieczony-z-maslem-i-migdalami","titlePl":"Pstrąg pieczony z masłem i migdałami","titleEn":"Trout amandine","anchor":"en:trouts","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"pstrag-smazony-z-ziemniakami","titlePl":"Pstrąg smażony z ziemniakami","titleEn":"Pan-fried trout with potatoes","anchor":"en:trouts","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"pstrag-z-grilla-z-ziolami","titlePl":"Pstrąg z grilla z ziołami","titleEn":"Grilled trout with herbs","anchor":"en:trouts","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"pstrag-w-folii-z-cytryna-i-czosnkiem","titlePl":"Pstrąg w folii z cytryną i czosnkiem","titleEn":"Trout baked in foil with lemon and garlic","anchor":"en:trouts","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pstrag-w-sosie-smietanowo-koperkowym","titlePl":"Pstrąg w sosie śmietanowo-koperkowym","titleEn":"Trout in sour cream and dill sauce","anchor":"en:trouts","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"pstrag-faszerowany-ziolami-i-kasza","titlePl":"Pstrąg faszerowany ziołami i kaszą","titleEn":"Trout stuffed with herbs and groats","anchor":"en:trouts","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"pstrag-z-salatka-ziemniaczana","titlePl":"Pstrąg z sałatką ziemniaczaną","titleEn":"Trout with potato salad","anchor":"en:trouts","meal":"kolacja","cuisine":"niemiecka","classic":false}
+{"id":"pstrag-z-chrzanem-i-burakami","titlePl":"Pstrąg z chrzanem i burakami","titleEn":"Trout with horseradish and beetroot","anchor":"en:trouts","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"pasta-z-pstraga","titlePl":"Pasta z pstrąga","titleEn":"Trout spread","anchor":"en:trouts","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"pstrag-z-warzywami-z-piekarnika","titlePl":"Pstrąg z warzywami z piekarnika","titleEn":"Oven-baked trout with vegetables","anchor":"en:trouts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pstrag-z-sosem-jogurtowo-ogorkowym","titlePl":"Pstrąg z sosem jogurtowo-ogórkowym","titleEn":"Trout with yogurt cucumber sauce","anchor":"en:trouts","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"salatka-z-pstragiem-i-rukola","titlePl":"Sałatka z pstrągiem i rukolą","titleEn":"Trout and rocket salad","anchor":"en:trouts","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"makrela-pieczona-z-cytryna","titlePl":"Makrela pieczona z cytryną","titleEn":"Baked mackerel with lemon","anchor":"en:mackerels","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makrela-z-grilla-z-ziemniakami","titlePl":"Makrela z grilla z ziemniakami","titleEn":"Grilled mackerel with potatoes","anchor":"en:mackerels","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"makrela-smazona-z-salatka-z-burakow","titlePl":"Makrela smażona z sałatką z buraków","titleEn":"Fried mackerel with beetroot salad","anchor":"en:mackerels","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"makrela-w-sosie-pomidorowym","titlePl":"Makrela w sosie pomidorowym","titleEn":"Mackerel in tomato sauce","anchor":"en:mackerels","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"makrela-z-miso","titlePl":"Makrela z miso","titleEn":"Miso-glazed mackerel","anchor":"en:mackerels","meal":"obiad","cuisine":"japońska","classic":true}
+{"id":"makrela-duszona-po-koreansku-z-rzodkwia","titlePl":"Makrela duszona po koreańsku z rzodkwią","titleEn":"Korean braised mackerel with radish","anchor":"en:mackerels","meal":"obiad","cuisine":"koreańska","classic":true}
+{"id":"makrela-marynowana-z-cebula","titlePl":"Makrela marynowana z cebulą","titleEn":"Marinated mackerel with onion","anchor":"en:mackerels","meal":"kolacja","cuisine":"skandynawska","classic":false}
+{"id":"makrela-z-salatka-z-ogorka","titlePl":"Makrela z sałatką z ogórka","titleEn":"Mackerel with cucumber salad","anchor":"en:mackerels","meal":"kolacja","cuisine":"skandynawska","classic":false}
+{"id":"makrela-z-kasza-gryczana-i-rzodkiewka","titlePl":"Makrela z kaszą gryczaną i rzodkiewką","titleEn":"Mackerel with buckwheat and radish","anchor":"en:mackerels","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"makrela-z-rusztu-z-salsa-pomidorowa","titlePl":"Makrela z rusztu z salsą pomidorową","titleEn":"Grilled mackerel with tomato salsa","anchor":"en:mackerels","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"makrela-w-zalewie-octowej","titlePl":"Makrela w zalewie octowej","titleEn":"Soused mackerel","anchor":"en:mackerels","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"makrela-na-ostro-z-ryzem","titlePl":"Makrela na ostro z ryżem","titleEn":"Spicy mackerel with rice","anchor":"en:mackerels","meal":"kolacja","cuisine":"tajska","classic":false}
+{"id":"karp-smazony","titlePl":"Karp smażony","titleEn":"Fried carp","anchor":"en:carp","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"karp-w-galarecie","titlePl":"Karp w galarecie","titleEn":"Carp in aspic","anchor":"en:carp","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"karp-po-zydowsku","titlePl":"Karp po żydowsku","titleEn":"Jewish-style carp","anchor":"en:carp","meal":"obiad","cuisine":"żydowska","classic":true}
+{"id":"karp-pieczony-z-jablkami","titlePl":"Karp pieczony z jabłkami","titleEn":"Baked carp with apples","anchor":"en:carp","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"karp-w-szarym-sosie","titlePl":"Karp w szarym sosie","titleEn":"Carp in grey sauce","anchor":"en:carp","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zupa-rybna-z-karpia","titlePl":"Zupa rybna z karpia","titleEn":"Carp fish soup","anchor":"en:carp","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"karp-duszony-w-smietanie","titlePl":"Karp duszony w śmietanie","titleEn":"Carp braised in sour cream","anchor":"en:carp","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"karp-po-czesku-w-panierce","titlePl":"Karp po czesku w panierce","titleEn":"Czech-style breaded carp","anchor":"en:carp","meal":"obiad","cuisine":"czeska","classic":true}
+{"id":"tilapia-w-panierce-kukurydzianej","titlePl":"Tilapia w panierce kukurydzianej","titleEn":"Cornmeal-crusted tilapia","anchor":"en:tilapia","meal":"obiad","cuisine":"amerykańska","classic":false}
+{"id":"tilapia-pieczona-z-warzywami","titlePl":"Tilapia pieczona z warzywami","titleEn":"Baked tilapia with vegetables","anchor":"en:tilapia","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"tilapia-w-sosie-curry","titlePl":"Tilapia w sosie curry","titleEn":"Tilapia curry","anchor":"en:tilapia","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"tilapia-z-maslem-czosnkowym-i-ryzem","titlePl":"Tilapia z masłem czosnkowym i ryżem","titleEn":"Garlic butter tilapia with rice","anchor":"en:tilapia","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"tilapia-z-mango-i-salsa","titlePl":"Tilapia z mango i salsą","titleEn":"Tilapia with mango salsa","anchor":"en:tilapia","meal":"obiad","cuisine":"karaibska","classic":false}
+{"id":"tilapia-w-sosie-pomidorowym-z-oliwkami","titlePl":"Tilapia w sosie pomidorowym z oliwkami","titleEn":"Tilapia in tomato sauce with olives","anchor":"en:tilapia","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"sandacz-pieczony-z-maslem-i-ziolami","titlePl":"Sandacz pieczony z masłem i ziołami","titleEn":"Baked pike-perch with herb butter","anchor":"en:pike-perch","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"sandacz-po-polsku-z-jajkiem","titlePl":"Sandacz po polsku z jajkiem","titleEn":"Polish-style pike-perch with egg butter","anchor":"en:pike-perch","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"sandacz-w-sosie-kurkowym","titlePl":"Sandacz w sosie kurkowym","titleEn":"Pike-perch in chanterelle sauce","anchor":"en:pike-perch","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"sandacz-z-grilla-z-ziemniakami","titlePl":"Sandacz z grilla z ziemniakami","titleEn":"Grilled pike-perch with potatoes","anchor":"en:pike-perch","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"sandacz-w-sosie-rakowym","titlePl":"Sandacz w sosie rakowym","titleEn":"Pike-perch in crayfish sauce","anchor":"en:pike-perch","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"sandacz-smazony-ze-szpinakiem","titlePl":"Sandacz smażony ze szpinakiem","titleEn":"Pan-fried pike-perch with spinach","anchor":"en:pike-perch","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"krewetki-w-sosie-czosnkowym","titlePl":"Krewetki w sosie czosnkowym","titleEn":"Garlic shrimp","anchor":"en:shrimps","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"spaghetti-z-krewetkami","titlePl":"Spaghetti z krewetkami","titleEn":"Spaghetti with shrimp","anchor":"en:shrimps","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"paella-z-krewetkami","titlePl":"Paella z krewetkami","titleEn":"Shrimp paella","anchor":"en:shrimps","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"krewetki-curry-z-mlekiem-kokosowym","titlePl":"Krewetki curry z mlekiem kokosowym","titleEn":"Coconut shrimp curry","anchor":"en:shrimps","meal":"obiad","cuisine":"tajska","classic":false}
+{"id":"ryz-smazony-z-krewetkami","titlePl":"Ryż smażony z krewetkami","titleEn":"Shrimp fried rice","anchor":"en:shrimps","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"risotto-z-krewetkami","titlePl":"Risotto z krewetkami","titleEn":"Shrimp risotto","anchor":"en:shrimps","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"zupa-tom-yum-z-krewetkami","titlePl":"Zupa tom yum z krewetkami","titleEn":"Tom yum soup with shrimp","anchor":"en:shrimps","meal":"obiad","cuisine":"tajska","classic":true}
+{"id":"pad-thai-z-krewetkami","titlePl":"Pad thai z krewetkami","titleEn":"Shrimp pad thai","anchor":"en:shrimps","meal":"kolacja","cuisine":"tajska","classic":true}
+{"id":"salatka-z-krewetkami-i-awokado","titlePl":"Sałatka z krewetkami i awokado","titleEn":"Shrimp and avocado salad","anchor":"en:shrimps","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"krewetki-z-cukinia-i-pomidorkami","titlePl":"Krewetki z cukinią i pomidorkami","titleEn":"Shrimp with zucchini and cherry tomatoes","anchor":"en:shrimps","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"tacos-z-krewetkami","titlePl":"Tacos z krewetkami","titleEn":"Shrimp tacos","anchor":"en:shrimps","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"krewetki-saganaki-z-feta","titlePl":"Krewetki saganaki z fetą","titleEn":"Shrimp saganaki with feta","anchor":"en:shrimps","meal":"kolacja","cuisine":"grecka","classic":true}
+{"id":"krewetki-z-makaronem-ryzowym-i-warzywami","titlePl":"Krewetki z makaronem ryżowym i warzywami","titleEn":"Shrimp with rice noodles and vegetables","anchor":"en:shrimps","meal":"kolacja","cuisine":"wietnamska","classic":false}
+{"id":"krewetki-w-tempurze","titlePl":"Krewetki w tempurze","titleEn":"Shrimp tempura","anchor":"en:shrimps","meal":"przekąska-deser","cuisine":"japońska","classic":true}
+{"id":"krewetki-w-panierce-kokosowej","titlePl":"Krewetki w panierce kokosowej","titleEn":"Coconut shrimp","anchor":"en:shrimps","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"koktajl-z-krewetek","titlePl":"Koktajl z krewetek","titleEn":"Shrimp cocktail","anchor":"en:shrimps","meal":"przekąska-deser","cuisine":"brytyjska","classic":true}
+{"id":"sajgonki-z-krewetkami","titlePl":"Sajgonki z krewetkami","titleEn":"Fresh spring rolls with shrimp","anchor":"en:shrimps","meal":"przekąska-deser","cuisine":"wietnamska","classic":true}
+{"id":"szaszlyki-z-krewetek-z-grilla","titlePl":"Szaszłyki z krewetek z grilla","titleEn":"Grilled shrimp skewers","anchor":"en:shrimps","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"pierozki-gyoza-z-krewetkami","titlePl":"Pierożki gyoza z krewetkami","titleEn":"Shrimp gyoza","anchor":"en:shrimps","meal":"przekąska-deser","cuisine":"japońska","classic":true}
+{"id":"kalmary-duszone-w-pomidorach","titlePl":"Kalmary duszone w pomidorach","titleEn":"Calamari stewed in tomatoes","anchor":"en:calamari","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"makaron-z-kalmarami-i-czosnkiem","titlePl":"Makaron z kalmarami i czosnkiem","titleEn":"Pasta with calamari and garlic","anchor":"en:calamari","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kalmary-nadziewane-ryzem","titlePl":"Kalmary nadziewane ryżem","titleEn":"Rice-stuffed calamari","anchor":"en:calamari","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"ryz-z-kalmarami","titlePl":"Ryż z kalmarami","titleEn":"Rice with calamari","anchor":"en:calamari","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"kalmary-z-grilla-z-salatka","titlePl":"Kalmary z grilla z sałatką","titleEn":"Grilled calamari with salad","anchor":"en:calamari","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"kalmary-smazone-na-ostro-z-warzywami","titlePl":"Kalmary smażone na ostro z warzywami","titleEn":"Spicy stir-fried squid with vegetables","anchor":"en:calamari","meal":"obiad","cuisine":"koreańska","classic":false}
+{"id":"kalmary-w-panierce-z-sosem-czosnkowym","titlePl":"Kalmary w panierce z sosem czosnkowym","titleEn":"Fried calamari with garlic dip","anchor":"en:calamari","meal":"przekąska-deser","cuisine":"hiszpańska","classic":true}
+{"id":"krazki-kalmarow-w-ciescie","titlePl":"Krążki kalmarów w cieście","titleEn":"Battered calamari rings","anchor":"en:calamari","meal":"przekąska-deser","cuisine":"grecka","classic":true}
+{"id":"salatka-z-kalmarow","titlePl":"Sałatka z kalmarów","titleEn":"Calamari salad","anchor":"en:calamari","meal":"przekąska-deser","cuisine":"włoska","classic":false}
+{"id":"kalmary-z-czosnkiem-i-natka","titlePl":"Kalmary z czosnkiem i natką","titleEn":"Calamari with garlic and parsley","anchor":"en:calamari","meal":"przekąska-deser","cuisine":"hiszpańska","classic":false}
+{"id":"kalmary-z-sola-i-pieprzem","titlePl":"Kalmary z solą i pieprzem","titleEn":"Salt and pepper squid","anchor":"en:calamari","meal":"przekąska-deser","cuisine":"chińska","classic":true}
+{"id":"kalmary-marynowane-w-cytrynie","titlePl":"Kalmary marynowane w cytrynie","titleEn":"Lemon-marinated calamari","anchor":"en:calamari","meal":"przekąska-deser","cuisine":"grecka","classic":false}
+{"id":"mule-w-bialym-winie","titlePl":"Mule w białym winie","titleEn":"Mussels in white wine","anchor":"en:mussels","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"mule-z-frytkami","titlePl":"Mule z frytkami","titleEn":"Mussels with fries","anchor":"en:mussels","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"mule-w-sosie-pomidorowym","titlePl":"Mule w sosie pomidorowym","titleEn":"Mussels in tomato sauce","anchor":"en:mussels","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"spaghetti-z-malzami","titlePl":"Spaghetti z małżami","titleEn":"Spaghetti with mussels","anchor":"en:mussels","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"mule-w-smietanie-z-czosnkiem","titlePl":"Mule w śmietanie z czosnkiem","titleEn":"Mussels in garlic cream","anchor":"en:mussels","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"mule-w-curry-kokosowym","titlePl":"Mule w curry kokosowym","titleEn":"Mussels in coconut curry","anchor":"en:mussels","meal":"obiad","cuisine":"tajska","classic":false}
+{"id":"zupa-z-malzy","titlePl":"Zupa z małży","titleEn":"Mussel soup","anchor":"en:mussels","meal":"obiad","cuisine":"francuska","classic":false}
+{"id":"dorada-pieczona-z-cytryna-i-ziolami","titlePl":"Dorada pieczona z cytryną i ziołami","titleEn":"Baked sea bream with lemon and herbs","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"dorada-z-grilla-z-warzywami","titlePl":"Dorada z grilla z warzywami","titleEn":"Grilled sea bream with vegetables","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"dorada-w-soli","titlePl":"Dorada w soli","titleEn":"Salt-baked sea bream","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"dorada-z-ziemniakami-i-oliwkami","titlePl":"Dorada z ziemniakami i oliwkami","titleEn":"Sea bream with potatoes and olives","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"filet-z-dorady-z-risotto","titlePl":"Filet z dorady z risotto","titleEn":"Sea bream fillet with risotto","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"dorada-w-folii-z-pomidorami","titlePl":"Dorada w folii z pomidorami","titleEn":"Sea bream baked in foil with tomatoes","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"dorada-z-sosem-imbirowym","titlePl":"Dorada z sosem imbirowym","titleEn":"Sea bream with ginger sauce","anchor":"en:gilthead-seabream","meal":"obiad","cuisine":"chińska","classic":false}
