@@ -1587,3 +1587,254 @@
 {"id":"kotlety-z-kaszy-i-warzyw","titlePl":"Kotlety z kaszy i warzyw","titleEn":"Groats and vegetable patties","anchor":"en:groats","meal":"obiad","cuisine":"polska","classic":false}
 {"id":"kasza-z-warzywami-z-patelni","titlePl":"Kasza z warzywami z patelni","titleEn":"Pan-fried groats with vegetables","anchor":"en:groats","meal":"obiad","cuisine":"polska","classic":false}
 {"id":"kasza-z-miesem-mielonym-i-pomidorami","titlePl":"Kasza z mięsem mielonym i pomidorami","titleEn":"Groats with ground meat and tomatoes","anchor":"en:groats","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"fasolka-po-bretonsku-z-kielbasa","titlePl":"Fasolka po bretońsku z kiełbasą","titleEn":"Breton-style beans with sausage","anchor":"en:common-beans","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"zupa-fasolowa-z-boczkiem","titlePl":"Zupa fasolowa z boczkiem","titleEn":"Bean soup with bacon","anchor":"en:common-beans","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"gulasz-z-fasoli-z-wolowina","titlePl":"Gulasz z fasoli z wołowiną","titleEn":"Bean and beef stew","anchor":"en:common-beans","meal":"obiad","cuisine":"węgierska","classic":false}
+{"id":"feijoada","titlePl":"Feijoada","titleEn":"Feijoada","anchor":"en:common-beans","meal":"obiad","cuisine":"południowoamerykańska","classic":true}
+{"id":"fasola-duszona-z-warzywami","titlePl":"Fasola duszona z warzywami","titleEn":"Braised beans with vegetables","anchor":"en:common-beans","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fasola-z-ryzem-po-kreolsku-z-kielbasa","titlePl":"Fasola z ryżem po kreolsku z kiełbasą","titleEn":"Red beans and rice with sausage","anchor":"en:common-beans","meal":"obiad","cuisine":"amerykańska","classic":true}
+{"id":"zupa-fasolowa-z-kielbasa-po-wegiersku","titlePl":"Zupa fasolowa z kiełbasą po węgiersku","titleEn":"Hungarian bean soup with sausage","anchor":"en:common-beans","meal":"obiad","cuisine":"węgierska","classic":true}
+{"id":"pasta-z-fasoli-z-czosnkiem","titlePl":"Pasta z fasoli z czosnkiem","titleEn":"Bean and garlic spread","anchor":"en:common-beans","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-fasola-i-tunczykiem","titlePl":"Sałatka z fasolą i tuńczykiem","titleEn":"Bean and tuna salad","anchor":"en:common-beans","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"burrito-z-fasola-i-wolowina","titlePl":"Burrito z fasolą i wołowiną","titleEn":"Beef and bean burrito","anchor":"en:common-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"fasola-z-jajkiem-sadzonym","titlePl":"Fasola z jajkiem sadzonym","titleEn":"Beans with fried eggs","anchor":"en:common-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"kotlety-z-fasoli","titlePl":"Kotlety z fasoli","titleEn":"Bean patties","anchor":"en:common-beans","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"fasola-z-boczkiem-na-grzankach","titlePl":"Fasola z boczkiem na grzankach","titleEn":"Beans and bacon on toast","anchor":"en:common-beans","meal":"kolacja","cuisine":"brytyjska","classic":false}
+{"id":"fasolka-po-bretonsku","titlePl":"Fasolka po bretońsku","titleEn":"Polish baked beans in tomato sauce","anchor":"en:white-beans","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"cassoulet","titlePl":"Cassoulet","titleEn":"Cassoulet","anchor":"en:white-beans","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"zupa-z-bialej-fasoli-z-rozmarynem","titlePl":"Zupa z białej fasoli z rozmarynem","titleEn":"White bean soup with rosemary","anchor":"en:white-beans","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"fasola-biala-z-kielbasa-i-pomidorami","titlePl":"Fasola biała z kiełbasą i pomidorami","titleEn":"White beans with sausage and tomatoes","anchor":"en:white-beans","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"fabada-asturiana","titlePl":"Fabada asturiana","titleEn":"Fabada asturiana","anchor":"en:white-beans","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"pasta-e-fagioli","titlePl":"Pasta e fagioli","titleEn":"Pasta e fagioli","anchor":"en:white-beans","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"fasolada","titlePl":"Fasolada","titleEn":"Fasolada","anchor":"en:white-beans","meal":"obiad","cuisine":"grecka","classic":true}
+{"id":"fasola-biala-z-tunczykiem-i-cebula","titlePl":"Fasola biała z tuńczykiem i cebulą","titleEn":"White beans with tuna and onion","anchor":"en:white-beans","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"pasta-z-bialej-fasoli-z-suszonymi-pomidorami","titlePl":"Pasta z białej fasoli z suszonymi pomidorami","titleEn":"White bean and sun-dried tomato spread","anchor":"en:white-beans","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"fasola-biala-na-grzankach-z-szynka","titlePl":"Fasola biała na grzankach z szynką","titleEn":"White beans on toast with ham","anchor":"en:white-beans","meal":"kolacja","cuisine":"brytyjska","classic":false}
+{"id":"salatka-z-bialej-fasoli-i-pomidorow","titlePl":"Sałatka z białej fasoli i pomidorów","titleEn":"White bean and tomato salad","anchor":"en:white-beans","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"fasola-biala-z-szalwia-i-czosnkiem","titlePl":"Fasola biała z szałwią i czosnkiem","titleEn":"White beans with sage and garlic","anchor":"en:white-beans","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"fasola-biala-z-kielbasa-z-patelni","titlePl":"Fasola biała z kiełbasą z patelni","titleEn":"Skillet white beans with sausage","anchor":"en:white-beans","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"chili-con-carne","titlePl":"Chili con carne","titleEn":"Chili con carne","anchor":"en:red-beans","meal":"obiad","cuisine":"meksykańska","classic":true}
+{"id":"chili-sin-carne","titlePl":"Chili sin carne","titleEn":"Vegetarian chili","anchor":"en:red-beans","meal":"obiad","cuisine":"meksykańska","classic":false}
+{"id":"rajma","titlePl":"Rajma","titleEn":"Rajma","anchor":"en:red-beans","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"czerwona-fasola-z-ryzem-po-karaibsku","titlePl":"Czerwona fasola z ryżem po karaibsku","titleEn":"Caribbean rice and peas","anchor":"en:red-beans","meal":"obiad","cuisine":"karaibska","classic":true}
+{"id":"zupa-z-czerwonej-fasoli-z-kielbasa","titlePl":"Zupa z czerwonej fasoli z kiełbasą","titleEn":"Red bean soup with sausage","anchor":"en:red-beans","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"lobio","titlePl":"Lobio","titleEn":"Lobio","anchor":"en:red-beans","meal":"obiad","cuisine":"gruzińska","classic":true}
+{"id":"gulasz-z-czerwonej-fasoli-z-wieprzowina","titlePl":"Gulasz z czerwonej fasoli z wieprzowiną","titleEn":"Red bean and pork stew","anchor":"en:red-beans","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"salatka-z-czerwonej-fasoli-kukurydzy-i-kurczaka","titlePl":"Sałatka z czerwonej fasoli, kukurydzy i kurczaka","titleEn":"Red bean, corn and chicken salad","anchor":"en:red-beans","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"nachos-z-czerwona-fasola-i-miesem","titlePl":"Nachos z czerwoną fasolą i mięsem","titleEn":"Loaded nachos with beans and meat","anchor":"en:red-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"tortilla-z-czerwona-fasola-i-serem","titlePl":"Tortilla z czerwoną fasolą i serem","titleEn":"Red bean and cheese tortilla","anchor":"en:red-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"burgery-z-czerwonej-fasoli","titlePl":"Burgery z czerwonej fasoli","titleEn":"Red bean burgers","anchor":"en:red-beans","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-czerwonej-fasoli-i-ogorka-kiszonego","titlePl":"Sałatka z czerwonej fasoli i ogórka kiszonego","titleEn":"Red bean and pickle salad","anchor":"en:red-beans","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"zupa-z-czarnej-fasoli","titlePl":"Zupa z czarnej fasoli","titleEn":"Black bean soup","anchor":"en:black-beans","meal":"obiad","cuisine":"meksykańska","classic":true}
+{"id":"czarna-fasola-z-ryzem-i-wieprzowina","titlePl":"Czarna fasola z ryżem i wieprzowiną","titleEn":"Black beans and rice with pork","anchor":"en:black-beans","meal":"obiad","cuisine":"karaibska","classic":true}
+{"id":"enchiladas-z-czarna-fasola-i-kurczakiem","titlePl":"Enchiladas z czarną fasolą i kurczakiem","titleEn":"Chicken and black bean enchiladas","anchor":"en:black-beans","meal":"obiad","cuisine":"meksykańska","classic":true}
+{"id":"burrito-bowl-z-czarna-fasola","titlePl":"Burrito bowl z czarną fasolą","titleEn":"Black bean burrito bowl","anchor":"en:black-beans","meal":"obiad","cuisine":"meksykańska","classic":false}
+{"id":"chili-z-czarna-fasola-i-wolowina","titlePl":"Chili z czarną fasolą i wołowiną","titleEn":"Black bean beef chili","anchor":"en:black-beans","meal":"obiad","cuisine":"amerykańska","classic":false}
+{"id":"gallo-pinto","titlePl":"Gallo pinto","titleEn":"Gallo pinto","anchor":"en:black-beans","meal":"obiad","cuisine":"południowoamerykańska","classic":true}
+{"id":"tacos-z-czarna-fasola","titlePl":"Tacos z czarną fasolą","titleEn":"Black bean tacos","anchor":"en:black-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"burgery-z-czarnej-fasoli","titlePl":"Burgery z czarnej fasoli","titleEn":"Black bean burgers","anchor":"en:black-beans","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"quesadilla-z-czarna-fasola-i-kurczakiem","titlePl":"Quesadilla z czarną fasolą i kurczakiem","titleEn":"Chicken and black bean quesadilla","anchor":"en:black-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"salatka-z-czarna-fasola-i-mango","titlePl":"Sałatka z czarną fasolą i mango","titleEn":"Black bean mango salad","anchor":"en:black-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"huevos-rancheros","titlePl":"Huevos rancheros","titleEn":"Huevos rancheros","anchor":"en:black-beans","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"bataty-z-czarna-fasola-i-chorizo","titlePl":"Bataty z czarną fasolą i chorizo","titleEn":"Sweet potato hash with black beans and chorizo","anchor":"en:black-beans","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"chana-masala","titlePl":"Chana masala","titleEn":"Chana masala","anchor":"en:chickpeas","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"gulasz-z-ciecierzycy-z-kurczakiem","titlePl":"Gulasz z ciecierzycy z kurczakiem","titleEn":"Chicken and chickpea stew","anchor":"en:chickpeas","meal":"obiad","cuisine":"północnoafrykańska","classic":false}
+{"id":"zupa-z-ciecierzycy-i-chorizo","titlePl":"Zupa z ciecierzycy i chorizo","titleEn":"Chickpea and chorizo soup","anchor":"en:chickpeas","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"harira","titlePl":"Harira","titleEn":"Harira","anchor":"en:chickpeas","meal":"obiad","cuisine":"północnoafrykańska","classic":true}
+{"id":"ciecierzyca-ze-szpinakiem-i-jajkiem","titlePl":"Ciecierzyca ze szpinakiem i jajkiem","titleEn":"Chickpeas with spinach and egg","anchor":"en:chickpeas","meal":"obiad","cuisine":"hiszpańska","classic":false}
+{"id":"curry-z-ciecierzyca-i-mlekiem-kokosowym","titlePl":"Curry z ciecierzycą i mlekiem kokosowym","titleEn":"Chickpea coconut curry","anchor":"en:chickpeas","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"cocido-madrileno","titlePl":"Cocido madrileño","titleEn":"Cocido madrileño","anchor":"en:chickpeas","meal":"obiad","cuisine":"hiszpańska","classic":true}
+{"id":"falafel-z-pita","titlePl":"Falafel z pitą","titleEn":"Falafel in pita","anchor":"en:chickpeas","meal":"kolacja","cuisine":"bliskowschodnia","classic":true}
+{"id":"salatka-z-ciecierzyca-i-tunczykiem","titlePl":"Sałatka z ciecierzycą i tuńczykiem","titleEn":"Chickpea and tuna salad","anchor":"en:chickpeas","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"bowl-z-ciecierzyca-i-warzywami","titlePl":"Bowl z ciecierzycą i warzywami","titleEn":"Chickpea vegetable bowl","anchor":"en:chickpeas","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"shawarma-z-kurczaka-z-hummusem","titlePl":"Shawarma z kurczaka z hummusem","titleEn":"Chicken shawarma with hummus","anchor":"en:chickpeas","meal":"kolacja","cuisine":"bliskowschodnia","classic":true}
+{"id":"ciecierzyca-z-pomidorami-i-feta","titlePl":"Ciecierzyca z pomidorami i fetą","titleEn":"Chickpeas with tomatoes and feta","anchor":"en:chickpeas","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"fatteh-z-ciecierzyca","titlePl":"Fatteh z ciecierzycą","titleEn":"Chickpea fatteh","anchor":"en:chickpeas","meal":"kolacja","cuisine":"bliskowschodnia","classic":true}
+{"id":"hummus","titlePl":"Hummus","titleEn":"Hummus","anchor":"en:chickpeas","meal":"przekąska-deser","cuisine":"bliskowschodnia","classic":true}
+{"id":"ciecierzyca-pieczona-z-przyprawami","titlePl":"Ciecierzyca pieczona z przyprawami","titleEn":"Crispy roasted chickpeas","anchor":"en:chickpeas","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"hummus-z-miesem-mielonym-i-piniami","titlePl":"Hummus z mięsem mielonym i piniami","titleEn":"Hummus with spiced meat and pine nuts","anchor":"en:chickpeas","meal":"przekąska-deser","cuisine":"bliskowschodnia","classic":true}
+{"id":"blondie-z-ciecierzycy","titlePl":"Blondie z ciecierzycy","titleEn":"Chickpea blondies","anchor":"en:chickpeas","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"socca","titlePl":"Socca","titleEn":"Socca","anchor":"en:chickpeas","meal":"przekąska-deser","cuisine":"francuska","classic":true}
+{"id":"pakory-z-maki-z-ciecierzycy","titlePl":"Pakory z mąki z ciecierzycy","titleEn":"Chickpea flour pakoras","anchor":"en:chickpeas","meal":"przekąska-deser","cuisine":"indyjska","classic":true}
+{"id":"zupa-z-soczewicy-z-kielbasa","titlePl":"Zupa z soczewicy z kiełbasą","titleEn":"Lentil soup with sausage","anchor":"en:lentils","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"soczewica-duszona-z-warzywami","titlePl":"Soczewica duszona z warzywami","titleEn":"Braised lentils with vegetables","anchor":"en:lentils","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gulasz-z-soczewicy-i-wolowiny","titlePl":"Gulasz z soczewicy i wołowiny","titleEn":"Lentil and beef stew","anchor":"en:lentils","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"soczewica-z-kielbaskami-po-francusku","titlePl":"Soczewica z kiełbaskami po francusku","titleEn":"French lentils with sausages","anchor":"en:lentils","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"bolognese-z-soczewicy","titlePl":"Bolognese z soczewicy","titleEn":"Lentil bolognese","anchor":"en:lentils","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kotlety-z-soczewicy","titlePl":"Kotlety z soczewicy","titleEn":"Lentil patties","anchor":"en:lentils","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"zapiekanka-pasterska-z-soczewica","titlePl":"Zapiekanka pasterska z soczewicą","titleEn":"Lentil shepherd's pie","anchor":"en:lentils","meal":"obiad","cuisine":"brytyjska","classic":false}
+{"id":"salatka-z-soczewica-i-feta","titlePl":"Sałatka z soczewicą i fetą","titleEn":"Lentil and feta salad","anchor":"en:lentils","meal":"kolacja","cuisine":"grecka","classic":false}
+{"id":"salatka-z-soczewica-i-boczkiem","titlePl":"Sałatka z soczewicą i boczkiem","titleEn":"Warm lentil salad with bacon","anchor":"en:lentils","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"soczewica-z-lososiem","titlePl":"Soczewica z łososiem","titleEn":"Salmon with lentils","anchor":"en:lentils","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"pasta-z-soczewicy-na-kanapki","titlePl":"Pasta z soczewicy na kanapki","titleEn":"Lentil sandwich spread","anchor":"en:lentils","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"soczewica-z-jajkiem-sadzonym","titlePl":"Soczewica z jajkiem sadzonym","titleEn":"Lentils with fried egg","anchor":"en:lentils","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"soczewica-z-pieczona-papryka-i-kozim-serem","titlePl":"Soczewica z pieczoną papryką i kozim serem","titleEn":"Lentils with roasted pepper and goat cheese","anchor":"en:lentils","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"dal-z-czerwonej-soczewicy","titlePl":"Dal z czerwonej soczewicy","titleEn":"Red lentil dal","anchor":"en:red-lentils","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"zupa-z-czerwonej-soczewicy-po-turecku","titlePl":"Zupa z czerwonej soczewicy po turecku","titleEn":"Turkish red lentil soup","anchor":"en:red-lentils","meal":"obiad","cuisine":"turecka","classic":true}
+{"id":"curry-z-czerwona-soczewica-i-kurczakiem","titlePl":"Curry z czerwoną soczewicą i kurczakiem","titleEn":"Chicken and red lentil curry","anchor":"en:red-lentils","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"zupa-z-czerwonej-soczewicy-z-boczkiem","titlePl":"Zupa z czerwonej soczewicy z boczkiem","titleEn":"Red lentil soup with bacon","anchor":"en:red-lentils","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gulasz-z-czerwonej-soczewicy-i-dyni","titlePl":"Gulasz z czerwonej soczewicy i dyni","titleEn":"Red lentil and pumpkin stew","anchor":"en:red-lentils","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"czerwona-soczewica-z-mielonym-w-sosie-pomidorowym","titlePl":"Czerwona soczewica z mielonym w sosie pomidorowym","titleEn":"Red lentil and ground meat sauce","anchor":"en:red-lentils","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kotlety-z-czerwonej-soczewicy","titlePl":"Kotlety z czerwonej soczewicy","titleEn":"Red lentil patties","anchor":"en:red-lentils","meal":"kolacja","cuisine":"turecka","classic":true}
+{"id":"pasta-z-czerwonej-soczewicy-z-suszonymi-pomidorami","titlePl":"Pasta z czerwonej soczewicy z suszonymi pomidorami","titleEn":"Red lentil spread with sun-dried tomatoes","anchor":"en:red-lentils","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placki-z-czerwonej-soczewicy","titlePl":"Placki z czerwonej soczewicy","titleEn":"Red lentil fritters","anchor":"en:red-lentils","meal":"kolacja","cuisine":"indyjska","classic":false}
+{"id":"czerwona-soczewica-z-ryzem-i-jogurtem","titlePl":"Czerwona soczewica z ryżem i jogurtem","titleEn":"Red lentils with rice and yogurt","anchor":"en:red-lentils","meal":"kolacja","cuisine":"indyjska","classic":false}
+{"id":"czerwona-soczewica-z-jajkiem-i-szpinakiem","titlePl":"Czerwona soczewica z jajkiem i szpinakiem","titleEn":"Red lentils with egg and spinach","anchor":"en:red-lentils","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"salatka-z-czerwonej-soczewicy-z-kurczakiem","titlePl":"Sałatka z czerwonej soczewicy z kurczakiem","titleEn":"Red lentil salad with chicken","anchor":"en:red-lentils","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"grochowka-z-wedzonka","titlePl":"Grochówka z wędzonką","titleEn":"Pea soup with smoked pork","anchor":"en:dried-peas","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"grochowka-wojskowa-z-kielbasa","titlePl":"Grochówka wojskowa z kiełbasą","titleEn":"Army-style pea soup with sausage","anchor":"en:dried-peas","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"puree-z-grochu-do-golonki","titlePl":"Purée z grochu do golonki","titleEn":"Pork knuckle with pea purée","anchor":"en:dried-peas","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"grochowka-weganska-z-majerankiem","titlePl":"Grochówka wegańska z majerankiem","titleEn":"Vegan split pea soup with marjoram","anchor":"en:dried-peas","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-grochowa-z-boczkiem","titlePl":"Zupa grochowa z boczkiem","titleEn":"Split pea soup with bacon","anchor":"en:dried-peas","meal":"obiad","cuisine":"brytyjska","classic":false}
+{"id":"groch-z-kapusta-i-boczkiem","titlePl":"Groch z kapustą i boczkiem","titleEn":"Split peas with cabbage and bacon","anchor":"en:dried-peas","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"erwtensoep","titlePl":"Erwtensoep","titleEn":"Dutch pea soup","anchor":"en:dried-peas","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"dal-z-zoltego-grochu","titlePl":"Dal z żółtego grochu","titleEn":"Yellow split pea dal","anchor":"en:dried-peas","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"jajecznica-na-masle","titlePl":"Jajecznica na maśle","titleEn":"Scrambled eggs with butter","anchor":"en:eggs","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"jajka-sadzone-z-boczkiem","titlePl":"Jajka sadzone z boczkiem","titleEn":"Fried eggs with bacon","anchor":"en:eggs","meal":"śniadanie","cuisine":"brytyjska","classic":true}
+{"id":"jajka-na-miekko","titlePl":"Jajka na miękko","titleEn":"Soft-boiled eggs","anchor":"en:eggs","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"jajka-w-koszulce","titlePl":"Jajka w koszulce","titleEn":"Poached eggs","anchor":"en:eggs","meal":"śniadanie","cuisine":"domowa","classic":true}
+{"id":"jajka-po-benedyktynsku","titlePl":"Jajka po benedyktyńsku","titleEn":"Eggs Benedict","anchor":"en:eggs","meal":"śniadanie","cuisine":"amerykańska","classic":true}
+{"id":"jajecznica-z-kielbasa","titlePl":"Jajecznica z kiełbasą","titleEn":"Scrambled eggs with sausage","anchor":"en:eggs","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"omlet-biszkoptowy-z-dzemem","titlePl":"Omlet biszkoptowy z dżemem","titleEn":"Fluffy omelette with jam","anchor":"en:eggs","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"pasta-jajeczna-ze-szczypiorkiem","titlePl":"Pasta jajeczna ze szczypiorkiem","titleEn":"Egg spread with chives","anchor":"en:eggs","meal":"śniadanie","cuisine":"polska","classic":true}
+{"id":"jajka-zapiekane-w-kokilkach-z-szynka","titlePl":"Jajka zapiekane w kokilkach z szynką","titleEn":"Baked eggs in ramekins with ham","anchor":"en:eggs","meal":"śniadanie","cuisine":"francuska","classic":false}
+{"id":"jajka-w-sosie-chrzanowym-z-ziemniakami","titlePl":"Jajka w sosie chrzanowym z ziemniakami","titleEn":"Eggs in horseradish sauce with potatoes","anchor":"en:eggs","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"jajka-sadzone-z-ziemniakami-i-szpinakiem","titlePl":"Jajka sadzone z ziemniakami i szpinakiem","titleEn":"Fried eggs with potatoes and spinach","anchor":"en:eggs","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"kotlety-jajeczne","titlePl":"Kotlety jajeczne","titleEn":"Egg patties","anchor":"en:eggs","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"jajka-w-sosie-musztardowym","titlePl":"Jajka w sosie musztardowym","titleEn":"Eggs in mustard sauce","anchor":"en:eggs","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"quiche-lorraine","titlePl":"Quiche lorraine","titleEn":"Quiche lorraine","anchor":"en:eggs","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"egg-curry","titlePl":"Egg curry","titleEn":"Egg curry","anchor":"en:eggs","meal":"obiad","cuisine":"indyjska","classic":true}
+{"id":"ramen-z-jajkiem-i-wieprzowina","titlePl":"Ramen z jajkiem i wieprzowiną","titleEn":"Ramen with egg and pork","anchor":"en:eggs","meal":"obiad","cuisine":"japońska","classic":true}
+{"id":"jajka-faszerowane","titlePl":"Jajka faszerowane","titleEn":"Stuffed eggs","anchor":"en:eggs","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-jajeczna-z-majonezem","titlePl":"Sałatka jajeczna z majonezem","titleEn":"Egg mayonnaise salad","anchor":"en:eggs","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"omlet-z-szynka-i-serem","titlePl":"Omlet z szynką i serem","titleEn":"Ham and cheese omelette","anchor":"en:eggs","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"frittata-z-ziemniakami-i-boczkiem","titlePl":"Frittata z ziemniakami i boczkiem","titleEn":"Potato and bacon frittata","anchor":"en:eggs","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"jajka-szkockie","titlePl":"Jajka szkockie","titleEn":"Scotch eggs","anchor":"en:eggs","meal":"kolacja","cuisine":"brytyjska","classic":true}
+{"id":"omlet-po-japonsku","titlePl":"Omlet po japońsku","titleEn":"Japanese rolled omelette","anchor":"en:eggs","meal":"kolacja","cuisine":"japońska","classic":true}
+{"id":"jajka-w-galarecie-z-szynka","titlePl":"Jajka w galarecie z szynką","titleEn":"Eggs in aspic with ham","anchor":"en:eggs","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"jajka-marynowane-w-sosie-sojowym","titlePl":"Jajka marynowane w sosie sojowym","titleEn":"Soy-marinated eggs","anchor":"en:eggs","meal":"przekąska-deser","cuisine":"japońska","classic":true}
+{"id":"jajka-faszerowane-pasta-z-tunczyka","titlePl":"Jajka faszerowane pastą z tuńczyka","titleEn":"Tuna-stuffed eggs","anchor":"en:eggs","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"bezy","titlePl":"Bezy","titleEn":"Meringues","anchor":"en:eggs","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"kogel-mogel","titlePl":"Kogel-mogel","titleEn":"Kogel mogel","anchor":"en:eggs","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"muffiny-jajeczne-z-warzywami","titlePl":"Muffiny jajeczne z warzywami","titleEn":"Vegetable egg muffins","anchor":"en:eggs","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"jajka-faszerowane-z-boczkiem","titlePl":"Jajka faszerowane z boczkiem","titleEn":"Bacon deviled eggs","anchor":"en:eggs","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"makaron-z-sosem-smietanowym-i-kurczakiem","titlePl":"Makaron z sosem śmietanowym i kurczakiem","titleEn":"Pasta with creamy chicken sauce","anchor":"en:pastas","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-kapusta-i-boczkiem","titlePl":"Makaron z kapustą i boczkiem","titleEn":"Pasta with cabbage and bacon","anchor":"en:pastas","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"makaron-z-truskawkami-i-smietana","titlePl":"Makaron z truskawkami i śmietaną","titleEn":"Pasta with strawberries and cream","anchor":"en:pastas","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"makaron-po-chinsku-z-wieprzowina-i-warzywami","titlePl":"Makaron po chińsku z wieprzowiną i warzywami","titleEn":"Chinese noodles with pork and vegetables","anchor":"en:pastas","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"zapiekanka-makaronowa-z-tunczykiem","titlePl":"Zapiekanka makaronowa z tuńczykiem","titleEn":"Tuna pasta bake","anchor":"en:pastas","meal":"obiad","cuisine":"brytyjska","classic":true}
+{"id":"makaron-z-pesto-bazyliowym","titlePl":"Makaron z pesto bazyliowym","titleEn":"Pasta with basil pesto","anchor":"en:pastas","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"makaron-z-kielbasa-i-papryka","titlePl":"Makaron z kiełbasą i papryką","titleEn":"Pasta with sausage and peppers","anchor":"en:pastas","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"salatka-makaronowa-z-szynka-i-kukurydza","titlePl":"Sałatka makaronowa z szynką i kukurydzą","titleEn":"Pasta salad with ham and corn","anchor":"en:pastas","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"makaron-z-tunczykiem-i-kaparami","titlePl":"Makaron z tuńczykiem i kaparami","titleEn":"Pasta with tuna and capers","anchor":"en:pastas","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"makaron-z-czosnkiem-i-natka","titlePl":"Makaron z czosnkiem i natką","titleEn":"Pasta with garlic and parsley","anchor":"en:pastas","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-makaronowa-z-kurczakiem-i-pesto","titlePl":"Sałatka makaronowa z kurczakiem i pesto","titleEn":"Chicken pesto pasta salad","anchor":"en:pastas","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"makaron-z-jajkiem-i-boczkiem-z-patelni","titlePl":"Makaron z jajkiem i boczkiem z patelni","titleEn":"Skillet pasta with egg and bacon","anchor":"en:pastas","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"makaron-z-warzywami-z-jednego-garnka","titlePl":"Makaron z warzywami z jednego garnka","titleEn":"One-pot vegetable pasta","anchor":"en:pastas","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"spaghetti-z-klopsikami","titlePl":"Spaghetti z klopsikami","titleEn":"Spaghetti and meatballs","anchor":"en:spaghetti","meal":"obiad","cuisine":"amerykańska","classic":true}
+{"id":"spaghetti-alle-vongole","titlePl":"Spaghetti alle vongole","titleEn":"Spaghetti alle vongole","anchor":"en:spaghetti","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"spaghetti-alla-puttanesca-z-tunczykiem","titlePl":"Spaghetti alla puttanesca z tuńczykiem","titleEn":"Spaghetti puttanesca with tuna","anchor":"en:spaghetti","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"spaghetti-z-sosem-pomidorowym-i-bazylia","titlePl":"Spaghetti z sosem pomidorowym i bazylią","titleEn":"Spaghetti al pomodoro","anchor":"en:spaghetti","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"spaghetti-amatriciana","titlePl":"Spaghetti amatriciana","titleEn":"Spaghetti all'amatriciana","anchor":"en:spaghetti","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"spaghetti-z-cytryna-i-parmezanem","titlePl":"Spaghetti z cytryną i parmezanem","titleEn":"Lemon parmesan spaghetti","anchor":"en:spaghetti","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"spaghetti-z-kurczakiem-i-szpinakiem","titlePl":"Spaghetti z kurczakiem i szpinakiem","titleEn":"Spaghetti with chicken and spinach","anchor":"en:spaghetti","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"frittata-ze-spaghetti","titlePl":"Frittata ze spaghetti","titleEn":"Spaghetti frittata","anchor":"en:spaghetti","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"spaghetti-z-anchois-i-bulka-tarta","titlePl":"Spaghetti z anchois i bułką tartą","titleEn":"Spaghetti with anchovies and breadcrumbs","anchor":"en:spaghetti","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"spaghetti-z-cukinia-i-boczkiem","titlePl":"Spaghetti z cukinią i boczkiem","titleEn":"Spaghetti with zucchini and bacon","anchor":"en:spaghetti","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"spaghetti-po-azjatycku-z-warzywami","titlePl":"Spaghetti po azjatycku z warzywami","titleEn":"Asian-style vegetable spaghetti","anchor":"en:spaghetti","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"spaghetti-z-pomidorkami-i-mozzarella","titlePl":"Spaghetti z pomidorkami i mozzarellą","titleEn":"Spaghetti with cherry tomatoes and mozzarella","anchor":"en:spaghetti","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"spaghetti-z-lososiem-wedzonym-i-smietana","titlePl":"Spaghetti z łososiem wędzonym i śmietaną","titleEn":"Spaghetti with smoked salmon and cream","anchor":"en:spaghetti","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"penne-alla-vodka","titlePl":"Penne alla vodka","titleEn":"Penne alla vodka","anchor":"en:penne","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"penne-z-kurczakiem-i-brokulami","titlePl":"Penne z kurczakiem i brokułami","titleEn":"Penne with chicken and broccoli","anchor":"en:penne","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"penne-zapiekane-z-miesem-i-serem","titlePl":"Penne zapiekane z mięsem i serem","titleEn":"Baked penne with meat and cheese","anchor":"en:penne","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"penne-z-kielbasa-i-pomidorami","titlePl":"Penne z kiełbasą i pomidorami","titleEn":"Penne with sausage and tomatoes","anchor":"en:penne","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"penne-z-lososiem-i-szpinakiem","titlePl":"Penne z łososiem i szpinakiem","titleEn":"Penne with salmon and spinach","anchor":"en:penne","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"penne-z-gorgonzola-i-szpinakiem","titlePl":"Penne z gorgonzolą i szpinakiem","titleEn":"Penne with gorgonzola and spinach","anchor":"en:penne","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"salatka-z-penne-tunczykiem-i-oliwkami","titlePl":"Sałatka z penne, tuńczykiem i oliwkami","titleEn":"Penne salad with tuna and olives","anchor":"en:penne","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"penne-z-pieczonymi-warzywami","titlePl":"Penne z pieczonymi warzywami","titleEn":"Penne with roasted vegetables","anchor":"en:penne","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"penne-z-cukinia-i-ricotta","titlePl":"Penne z cukinią i ricottą","titleEn":"Penne with zucchini and ricotta","anchor":"en:penne","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"penne-z-boczkiem-i-groszkiem","titlePl":"Penne z boczkiem i groszkiem","titleEn":"Penne with bacon and peas","anchor":"en:penne","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"penne-z-kurczakiem-w-sosie-pesto","titlePl":"Penne z kurczakiem w sosie pesto","titleEn":"Penne with chicken pesto","anchor":"en:penne","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"penne-z-baklazanem-i-pomidorami","titlePl":"Penne z bakłażanem i pomidorami","titleEn":"Penne with eggplant and tomatoes","anchor":"en:penne","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"fusilli-z-kurczakiem-i-papryka","titlePl":"Fusilli z kurczakiem i papryką","titleEn":"Fusilli with chicken and peppers","anchor":"en:fusilli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fusilli-z-miesem-mielonym-i-pomidorami","titlePl":"Fusilli z mięsem mielonym i pomidorami","titleEn":"Fusilli with ground meat and tomatoes","anchor":"en:fusilli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fusilli-z-brokulem-i-kielbasa","titlePl":"Fusilli z brokułem i kiełbasą","titleEn":"Fusilli with broccoli and sausage","anchor":"en:fusilli","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"fusilli-z-sosem-serowym-i-szynka","titlePl":"Fusilli z sosem serowym i szynką","titleEn":"Fusilli with cheese sauce and ham","anchor":"en:fusilli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fusilli-z-soczewica-i-pomidorami","titlePl":"Fusilli z soczewicą i pomidorami","titleEn":"Fusilli with lentils and tomatoes","anchor":"en:fusilli","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fusilli-z-cukinia-i-feta","titlePl":"Fusilli z cukinią i fetą","titleEn":"Fusilli with zucchini and feta","anchor":"en:fusilli","meal":"obiad","cuisine":"grecka","classic":false}
+{"id":"salatka-z-fusilli-i-kurczakiem","titlePl":"Sałatka z fusilli i kurczakiem","titleEn":"Fusilli chicken salad","anchor":"en:fusilli","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"salatka-z-fusilli-brokulem-i-jajkiem","titlePl":"Sałatka z fusilli, brokułem i jajkiem","titleEn":"Fusilli, broccoli and egg salad","anchor":"en:fusilli","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"fusilli-z-pesto-i-pomidorkami","titlePl":"Fusilli z pesto i pomidorkami","titleEn":"Fusilli with pesto and cherry tomatoes","anchor":"en:fusilli","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-z-fusilli-i-tunczykiem","titlePl":"Sałatka z fusilli i tuńczykiem","titleEn":"Fusilli tuna salad","anchor":"en:fusilli","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"fusilli-z-boczkiem-i-pieczarkami","titlePl":"Fusilli z boczkiem i pieczarkami","titleEn":"Fusilli with bacon and mushrooms","anchor":"en:fusilli","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"fusilli-z-awokado-i-bazylia","titlePl":"Fusilli z awokado i bazylią","titleEn":"Fusilli with avocado basil sauce","anchor":"en:fusilli","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"tagliatelle-z-ragu-bolognese","titlePl":"Tagliatelle z ragu bolognese","titleEn":"Tagliatelle with ragù bolognese","anchor":"en:tagliatelle","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"tagliatelle-z-kurkami-w-smietanie","titlePl":"Tagliatelle z kurkami w śmietanie","titleEn":"Tagliatelle with chanterelles in cream","anchor":"en:tagliatelle","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"tagliatelle-z-lososiem-w-sosie-smietanowym","titlePl":"Tagliatelle z łososiem w sosie śmietanowym","titleEn":"Tagliatelle with salmon in cream sauce","anchor":"en:tagliatelle","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"tagliatelle-z-krewetkami-i-czosnkiem","titlePl":"Tagliatelle z krewetkami i czosnkiem","titleEn":"Tagliatelle with garlic shrimp","anchor":"en:tagliatelle","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"tagliatelle-z-kurczakiem-i-szpinakiem","titlePl":"Tagliatelle z kurczakiem i szpinakiem","titleEn":"Tagliatelle with chicken and spinach","anchor":"en:tagliatelle","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"tagliatelle-z-ragu-z-dzika","titlePl":"Tagliatelle z ragu z dzika","titleEn":"Tagliatelle with wild boar ragù","anchor":"en:tagliatelle","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"tagliatelle-z-maslem-i-parmezanem","titlePl":"Tagliatelle z masłem i parmezanem","titleEn":"Tagliatelle with butter and parmesan","anchor":"en:tagliatelle","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"tagliatelle-z-szynka-parmenska-i-groszkiem","titlePl":"Tagliatelle z szynką parmeńską i groszkiem","titleEn":"Tagliatelle with prosciutto and peas","anchor":"en:tagliatelle","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"tagliatelle-z-cukinia-i-cytryna","titlePl":"Tagliatelle z cukinią i cytryną","titleEn":"Tagliatelle with zucchini and lemon","anchor":"en:tagliatelle","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"tagliatelle-z-pieczarkami-i-boczkiem","titlePl":"Tagliatelle z pieczarkami i boczkiem","titleEn":"Tagliatelle with mushrooms and bacon","anchor":"en:tagliatelle","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"tagliatelle-z-pomidorami-i-oliwkami","titlePl":"Tagliatelle z pomidorami i oliwkami","titleEn":"Tagliatelle with tomatoes and olives","anchor":"en:tagliatelle","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"tagliatelle-z-kurczakiem-i-pesto","titlePl":"Tagliatelle z kurczakiem i pesto","titleEn":"Tagliatelle with chicken pesto","anchor":"en:tagliatelle","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"lasagne-bolognese","titlePl":"Lasagne bolognese","titleEn":"Lasagne bolognese","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"lasagne-ze-szpinakiem-i-ricotta","titlePl":"Lasagne ze szpinakiem i ricottą","titleEn":"Spinach and ricotta lasagne","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"lasagne-z-warzywami","titlePl":"Lasagne z warzywami","titleEn":"Vegetable lasagne","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"lasagne-z-kurczakiem-i-pieczarkami","titlePl":"Lasagne z kurczakiem i pieczarkami","titleEn":"Chicken and mushroom lasagne","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"lasagne-z-lososiem-i-szpinakiem","titlePl":"Lasagne z łososiem i szpinakiem","titleEn":"Salmon and spinach lasagne","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"lasagne-z-dynia-i-szalwia","titlePl":"Lasagne z dynią i szałwią","titleEn":"Pumpkin and sage lasagne","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"lasagne-z-cukinia-i-miesem-mielonym","titlePl":"Lasagne z cukinią i mięsem mielonym","titleEn":"Zucchini and ground meat lasagne","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"zupa-lasagne","titlePl":"Zupa lasagne","titleEn":"Lasagne soup","anchor":"en:lasagna-sheets","meal":"obiad","cuisine":"amerykańska","classic":false}
+{"id":"kluski-z-makaronu-jajecznego-z-serem","titlePl":"Kluski z makaronu jajecznego z serem","titleEn":"Egg noodles with cheese","anchor":"en:egg-pastas","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"rosol-z-makaronem-jajecznym-domowym","titlePl":"Rosół z makaronem jajecznym domowym","titleEn":"Chicken soup with homemade egg noodles","anchor":"en:egg-pastas","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"makaron-jajeczny-z-kapusta-i-grzybami","titlePl":"Makaron jajeczny z kapustą i grzybami","titleEn":"Egg noodles with cabbage and mushrooms","anchor":"en:egg-pastas","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"kluski-jajeczne-z-gulaszem","titlePl":"Kluski jajeczne z gulaszem","titleEn":"Egg noodles with goulash","anchor":"en:egg-pastas","meal":"obiad","cuisine":"węgierska","classic":false}
+{"id":"spatzle-z-serem-i-cebula","titlePl":"Spätzle z serem i cebulą","titleEn":"Käsespätzle","anchor":"en:egg-pastas","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"makaron-jajeczny-z-kurczakiem-po-azjatycku","titlePl":"Makaron jajeczny z kurczakiem po azjatycku","titleEn":"Asian chicken egg noodles","anchor":"en:egg-pastas","meal":"obiad","cuisine":"chińska","classic":false}
+{"id":"zupa-z-makaronem-jajecznym-i-wolowina","titlePl":"Zupa z makaronem jajecznym i wołowiną","titleEn":"Beef and egg noodle soup","anchor":"en:egg-pastas","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-jablkami-i-cynamonem","titlePl":"Makaron z jabłkami i cynamonem","titleEn":"Egg noodles with apples and cinnamon","anchor":"en:egg-pastas","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"kugel-makaronowy","titlePl":"Kugel makaronowy","titleEn":"Noodle kugel","anchor":"en:egg-pastas","meal":"przekąska-deser","cuisine":"żydowska","classic":true}
+{"id":"makaron-z-makiem-i-miodem","titlePl":"Makaron z makiem i miodem","titleEn":"Noodles with poppy seeds and honey","anchor":"en:egg-pastas","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"makaron-z-twarogiem-i-rodzynkami-zapiekany","titlePl":"Makaron z twarogiem i rodzynkami zapiekany","titleEn":"Baked noodles with quark and raisins","anchor":"en:egg-pastas","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"makaron-z-truskawkami-i-jogurtem","titlePl":"Makaron z truskawkami i jogurtem","titleEn":"Noodles with strawberries and yogurt","anchor":"en:egg-pastas","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"kluski-z-makiem","titlePl":"Kluski z makiem","titleEn":"Poppy seed noodles","anchor":"en:egg-pastas","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"pad-thai-z-kurczakiem","titlePl":"Pad thai z kurczakiem","titleEn":"Chicken pad thai","anchor":"en:rice-vermicelli","meal":"obiad","cuisine":"tajska","classic":true}
+{"id":"bun-cha","titlePl":"Bun cha","titleEn":"Bún chả","anchor":"en:rice-vermicelli","meal":"obiad","cuisine":"wietnamska","classic":true}
+{"id":"singapore-noodles","titlePl":"Singapore noodles","titleEn":"Singapore noodles","anchor":"en:rice-vermicelli","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"zupa-laksa","titlePl":"Zupa laksa","titleEn":"Laksa","anchor":"en:rice-vermicelli","meal":"obiad","cuisine":"indonezyjska","classic":true}
+{"id":"pad-see-ew-z-wolowina","titlePl":"Pad see ew z wołowiną","titleEn":"Beef pad see ew","anchor":"en:rice-vermicelli","meal":"obiad","cuisine":"tajska","classic":true}
+{"id":"makaron-ryzowy-z-tofu-i-warzywami","titlePl":"Makaron ryżowy z tofu i warzywami","titleEn":"Rice noodles with tofu and vegetables","anchor":"en:rice-vermicelli","meal":"obiad","cuisine":"tajska","classic":false}
+{"id":"salatka-z-makaronem-ryzowym-i-krewetkami","titlePl":"Sałatka z makaronem ryżowym i krewetkami","titleEn":"Rice noodle salad with shrimp","anchor":"en:rice-vermicelli","meal":"kolacja","cuisine":"wietnamska","classic":false}
+{"id":"sajgonki-z-makaronem-ryzowym-i-warzywami","titlePl":"Sajgonki z makaronem ryżowym i warzywami","titleEn":"Vegetable rice paper rolls","anchor":"en:rice-vermicelli","meal":"kolacja","cuisine":"wietnamska","classic":true}
+{"id":"bun-bo","titlePl":"Bun bo","titleEn":"Bún bò with lemongrass beef","anchor":"en:rice-vermicelli","meal":"kolacja","cuisine":"wietnamska","classic":true}
+{"id":"makaron-ryzowy-z-sosem-orzechowym","titlePl":"Makaron ryżowy z sosem orzechowym","titleEn":"Rice noodles with peanut sauce","anchor":"en:rice-vermicelli","meal":"kolacja","cuisine":"tajska","classic":false}
+{"id":"salatka-z-makaronem-ryzowym-i-kurczakiem","titlePl":"Sałatka z makaronem ryżowym i kurczakiem","titleEn":"Rice noodle chicken salad","anchor":"en:rice-vermicelli","meal":"kolacja","cuisine":"wietnamska","classic":false}
+{"id":"zupa-z-makaronem-ryzowym-i-kurczakiem","titlePl":"Zupa z makaronem ryżowym i kurczakiem","titleEn":"Chicken rice noodle soup","anchor":"en:rice-vermicelli","meal":"kolacja","cuisine":"wietnamska","classic":false}
+{"id":"chow-mein-z-kurczakiem","titlePl":"Chow mein z kurczakiem","titleEn":"Chicken chow mein","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"lo-mein-z-wolowina","titlePl":"Lo mein z wołowiną","titleEn":"Beef lo mein","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"ramen-z-kurczakiem","titlePl":"Ramen z kurczakiem","titleEn":"Chicken ramen","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"japońska","classic":true}
+{"id":"dan-dan-noodles","titlePl":"Dan dan noodles","titleEn":"Dan dan noodles","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"udon-z-warzywami-i-tofu","titlePl":"Udon z warzywami i tofu","titleEn":"Udon with vegetables and tofu","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"japońska","classic":false}
+{"id":"yakisoba","titlePl":"Yakisoba","titleEn":"Yakisoba","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"japońska","classic":true}
+{"id":"zupa-z-makaronem-i-wolowina-po-chinsku","titlePl":"Zupa z makaronem i wołowiną po chińsku","titleEn":"Chinese beef noodle soup","anchor":"en:wheat-noodles","meal":"obiad","cuisine":"chińska","classic":true}
+{"id":"makaron-sezamowy-na-zimno","titlePl":"Makaron sezamowy na zimno","titleEn":"Cold sesame noodles","anchor":"en:wheat-noodles","meal":"kolacja","cuisine":"chińska","classic":true}
+{"id":"makaron-z-krewetkami-i-warzywami-z-woka","titlePl":"Makaron z krewetkami i warzywami z woka","titleEn":"Shrimp and vegetable noodle stir-fry","anchor":"en:wheat-noodles","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"japchae","titlePl":"Japchae","titleEn":"Japchae","anchor":"en:wheat-noodles","meal":"kolacja","cuisine":"koreańska","classic":true}
+{"id":"makaron-z-czosnkiem-i-chili","titlePl":"Makaron z czosnkiem i chili","titleEn":"Garlic chili noodles","anchor":"en:wheat-noodles","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"makaron-z-jajkiem-i-dymka","titlePl":"Makaron z jajkiem i dymką","titleEn":"Egg and scallion noodles","anchor":"en:wheat-noodles","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"makaron-z-wieprzowina-mielona-i-fasolka","titlePl":"Makaron z wieprzowiną mieloną i fasolką","titleEn":"Noodles with ground pork and green beans","anchor":"en:wheat-noodles","meal":"kolacja","cuisine":"chińska","classic":false}
+{"id":"gnocchi-z-sosem-pomidorowym","titlePl":"Gnocchi z sosem pomidorowym","titleEn":"Gnocchi with tomato sauce","anchor":"en:gnocchi","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"gnocchi-z-maslem-i-szalwia","titlePl":"Gnocchi z masłem i szałwią","titleEn":"Gnocchi with butter and sage","anchor":"en:gnocchi","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"gnocchi-z-pesto","titlePl":"Gnocchi z pesto","titleEn":"Gnocchi with pesto","anchor":"en:gnocchi","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"gnocchi-z-kielbasa-i-szpinakiem","titlePl":"Gnocchi z kiełbasą i szpinakiem","titleEn":"Gnocchi with sausage and spinach","anchor":"en:gnocchi","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"gnocchi-z-kurczakiem-w-sosie-smietanowym","titlePl":"Gnocchi z kurczakiem w sosie śmietanowym","titleEn":"Gnocchi with chicken in cream sauce","anchor":"en:gnocchi","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gnocchi-z-ragu","titlePl":"Gnocchi z ragu","titleEn":"Gnocchi with ragù","anchor":"en:gnocchi","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"gnocchi-z-patelni-z-boczkiem-i-groszkiem","titlePl":"Gnocchi z patelni z boczkiem i groszkiem","titleEn":"Pan-fried gnocchi with bacon and peas","anchor":"en:gnocchi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"gnocchi-pieczone-z-warzywami","titlePl":"Gnocchi pieczone z warzywami","titleEn":"Sheet-pan gnocchi with vegetables","anchor":"en:gnocchi","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"gnocchi-z-krewetkami-i-czosnkiem","titlePl":"Gnocchi z krewetkami i czosnkiem","titleEn":"Gnocchi with garlic shrimp","anchor":"en:gnocchi","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"gnocchi-zapiekane-z-serem","titlePl":"Gnocchi zapiekane z serem","titleEn":"Baked gnocchi with cheese","anchor":"en:gnocchi","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"gnocchi-z-grzybami","titlePl":"Gnocchi z grzybami","titleEn":"Gnocchi with mushrooms","anchor":"en:gnocchi","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"gnocchi-z-pomidorkami-i-szynka-parmenska","titlePl":"Gnocchi z pomidorkami i szynką parmeńską","titleEn":"Gnocchi with cherry tomatoes and prosciutto","anchor":"en:gnocchi","meal":"kolacja","cuisine":"włoska","classic":false}
