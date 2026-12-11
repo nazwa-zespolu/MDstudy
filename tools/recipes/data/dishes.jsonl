@@ -875,3 +875,149 @@
 {"id":"chipsy-z-pasternaku","titlePl":"Chipsy z pasternaku","titleEn":"Parsnip crisps","anchor":"en:parsnip","meal":"kolacja","cuisine":"domowa","classic":false}
 {"id":"pasternak-glazurowany-z-syropem-klonowym","titlePl":"Pasternak glazurowany z syropem klonowym","titleEn":"Maple-glazed parsnips","anchor":"en:parsnip","meal":"kolacja","cuisine":"brytyjska","classic":false}
 {"id":"pasternak-zapiekany-z-serem","titlePl":"Pasternak zapiekany z serem","titleEn":"Parsnip gratin","anchor":"en:parsnip","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"zupa-krem-z-dyni","titlePl":"Zupa krem z dyni","titleEn":"Pumpkin cream soup","anchor":"en:pumpkins","meal":"obiad","cuisine":"domowa","classic":true}
+{"id":"risotto-z-dynia","titlePl":"Risotto z dynią","titleEn":"Pumpkin risotto","anchor":"en:pumpkins","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"curry-z-dynia-i-ciecierzyca","titlePl":"Curry z dynią i ciecierzycą","titleEn":"Pumpkin and chickpea curry","anchor":"en:pumpkins","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"makaron-z-dynia-i-szalwia","titlePl":"Makaron z dynią i szałwią","titleEn":"Pasta with pumpkin and sage","anchor":"en:pumpkins","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"gulasz-z-dynia-i-wolowina","titlePl":"Gulasz z dynią i wołowiną","titleEn":"Beef and pumpkin stew","anchor":"en:pumpkins","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"dynia-faszerowana-miesem-i-ryzem","titlePl":"Dynia faszerowana mięsem i ryżem","titleEn":"Pumpkin stuffed with meat and rice","anchor":"en:pumpkins","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gnocchi-dyniowe","titlePl":"Gnocchi dyniowe","titleEn":"Pumpkin gnocchi","anchor":"en:pumpkins","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"dynia-pieczona-z-feta","titlePl":"Dynia pieczona z fetą","titleEn":"Roasted pumpkin with feta","anchor":"en:pumpkins","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-z-pieczona-dynia-i-kasza","titlePl":"Sałatka z pieczoną dynią i kaszą","titleEn":"Roasted pumpkin and grain salad","anchor":"en:pumpkins","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placki-dyniowe","titlePl":"Placki dyniowe","titleEn":"Pumpkin fritters","anchor":"en:pumpkins","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"dynia-pieczona-z-kurczakiem","titlePl":"Dynia pieczona z kurczakiem","titleEn":"Chicken with roasted pumpkin","anchor":"en:pumpkins","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"hummus-dyniowy","titlePl":"Hummus dyniowy","titleEn":"Pumpkin hummus","anchor":"en:pumpkins","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"tarta-z-dynia-i-kozim-serem","titlePl":"Tarta z dynią i kozim serem","titleEn":"Pumpkin and goat cheese tart","anchor":"en:pumpkins","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"ciasto-dyniowe","titlePl":"Ciasto dyniowe","titleEn":"Pumpkin pie","anchor":"en:pumpkins","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"muffiny-dyniowe","titlePl":"Muffiny dyniowe","titleEn":"Pumpkin muffins","anchor":"en:pumpkins","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"placuszki-dyniowe-z-cynamonem","titlePl":"Placuszki dyniowe z cynamonem","titleEn":"Cinnamon pumpkin pancakes","anchor":"en:pumpkins","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"chlebek-dyniowy","titlePl":"Chlebek dyniowy","titleEn":"Pumpkin bread","anchor":"en:pumpkins","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"dynia-marynowana-w-occie","titlePl":"Dynia marynowana w occie","titleEn":"Pickled pumpkin","anchor":"en:pumpkins","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"sernik-dyniowy","titlePl":"Sernik dyniowy","titleEn":"Pumpkin cheesecake","anchor":"en:pumpkins","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"curry-z-batatami-i-szpinakiem","titlePl":"Curry z batatami i szpinakiem","titleEn":"Sweet potato and spinach curry","anchor":"en:sweet-potatoes","meal":"obiad","cuisine":"indyjska","classic":false}
+{"id":"zupa-krem-z-batatow","titlePl":"Zupa krem z batatów","titleEn":"Sweet potato soup","anchor":"en:sweet-potatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"bataty-faszerowane-fasola","titlePl":"Bataty faszerowane fasolą","titleEn":"Sweet potatoes stuffed with beans","anchor":"en:sweet-potatoes","meal":"obiad","cuisine":"meksykańska","classic":false}
+{"id":"bataty-z-kurczakiem-z-blachy","titlePl":"Bataty z kurczakiem z blachy","titleEn":"Sheet-pan chicken with sweet potatoes","anchor":"en:sweet-potatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"gulasz-z-batatow-i-ciecierzycy","titlePl":"Gulasz z batatów i ciecierzycy","titleEn":"Sweet potato and chickpea stew","anchor":"en:sweet-potatoes","meal":"obiad","cuisine":"północnoafrykańska","classic":false}
+{"id":"puree-z-batatow-do-schabu","titlePl":"Puree z batatów do schabu","titleEn":"Pork loin with sweet potato mash","anchor":"en:sweet-potatoes","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"frytki-z-batatow","titlePl":"Frytki z batatów","titleEn":"Sweet potato fries","anchor":"en:sweet-potatoes","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"bataty-z-feta-i-granatem","titlePl":"Bataty z fetą i granatem","titleEn":"Sweet potatoes with feta and pomegranate","anchor":"en:sweet-potatoes","meal":"kolacja","cuisine":"bliskowschodnia","classic":false}
+{"id":"burrito-z-batatami-i-fasola","titlePl":"Burrito z batatami i fasolą","titleEn":"Sweet potato and bean burrito","anchor":"en:sweet-potatoes","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"salatka-z-pieczonych-batatow-i-rukoli","titlePl":"Sałatka z pieczonych batatów i rukoli","titleEn":"Roasted sweet potato and rocket salad","anchor":"en:sweet-potatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placki-z-batatow","titlePl":"Placki z batatów","titleEn":"Sweet potato fritters","anchor":"en:sweet-potatoes","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"bataty-zapiekane-z-serem-i-boczkiem","titlePl":"Bataty zapiekane z serem i boczkiem","titleEn":"Loaded sweet potatoes with cheese and bacon","anchor":"en:sweet-potatoes","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"brownie-z-batatow","titlePl":"Brownie z batatów","titleEn":"Sweet potato brownies","anchor":"en:sweet-potatoes","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"chipsy-z-batatow","titlePl":"Chipsy z batatów","titleEn":"Sweet potato chips","anchor":"en:sweet-potatoes","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"ciasto-z-batatow","titlePl":"Ciasto z batatów","titleEn":"Sweet potato pie","anchor":"en:sweet-potatoes","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"placuszki-z-batatow","titlePl":"Placuszki z batatów","titleEn":"Sweet potato pancakes","anchor":"en:sweet-potatoes","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"muffiny-z-batatow","titlePl":"Muffiny z batatów","titleEn":"Sweet potato muffins","anchor":"en:sweet-potatoes","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"bataty-z-cynamonem-i-syropem-klonowym","titlePl":"Bataty z cynamonem i syropem klonowym","titleEn":"Cinnamon maple sweet potatoes","anchor":"en:sweet-potatoes","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"szparagi-z-maslem-i-bulka-tarta","titlePl":"Szparagi z masłem i bułką tartą","titleEn":"Asparagus with buttered breadcrumbs","anchor":"en:asparagus","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"szparagi-z-sosem-holenderskim","titlePl":"Szparagi z sosem holenderskim","titleEn":"Asparagus with hollandaise","anchor":"en:asparagus","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"zupa-krem-ze-szparagow","titlePl":"Zupa krem ze szparagów","titleEn":"Asparagus cream soup","anchor":"en:asparagus","meal":"obiad","cuisine":"domowa","classic":true}
+{"id":"risotto-ze-szparagami","titlePl":"Risotto ze szparagami","titleEn":"Asparagus risotto","anchor":"en:asparagus","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"makaron-ze-szparagami-i-lososiem","titlePl":"Makaron ze szparagami i łososiem","titleEn":"Pasta with asparagus and salmon","anchor":"en:asparagus","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"szparagi-z-ziemniakami-i-szynka","titlePl":"Szparagi z ziemniakami i szynką","titleEn":"Asparagus with potatoes and ham","anchor":"en:asparagus","meal":"obiad","cuisine":"niemiecka","classic":true}
+{"id":"kurczak-ze-szparagami-w-sosie-cytrynowym","titlePl":"Kurczak ze szparagami w sosie cytrynowym","titleEn":"Lemon chicken with asparagus","anchor":"en:asparagus","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"szparagi-zawijane-w-szynce-parmenskiej","titlePl":"Szparagi zawijane w szynce parmeńskiej","titleEn":"Prosciutto-wrapped asparagus","anchor":"en:asparagus","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"szparagi-z-jajkiem-w-koszulce","titlePl":"Szparagi z jajkiem w koszulce","titleEn":"Asparagus with poached egg","anchor":"en:asparagus","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"tarta-ze-szparagami","titlePl":"Tarta ze szparagami","titleEn":"Asparagus tart","anchor":"en:asparagus","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"szparagi-z-grilla-z-parmezanem","titlePl":"Szparagi z grilla z parmezanem","titleEn":"Grilled asparagus with parmesan","anchor":"en:asparagus","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"salatka-ze-szparagow-i-truskawek","titlePl":"Sałatka ze szparagów i truskawek","titleEn":"Asparagus and strawberry salad","anchor":"en:asparagus","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"frittata-ze-szparagami","titlePl":"Frittata ze szparagami","titleEn":"Asparagus frittata","anchor":"en:asparagus","meal":"kolacja","cuisine":"włoska","classic":false}
+{"id":"szparagi-pieczone-z-czosnkiem","titlePl":"Szparagi pieczone z czosnkiem","titleEn":"Garlic roasted asparagus","anchor":"en:asparagus","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"fenkul-pieczony-z-parmezanem","titlePl":"Fenkuł pieczony z parmezanem","titleEn":"Fennel gratin with parmesan","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"ryba-pieczona-z-fenkulem-i-cytryna","titlePl":"Ryba pieczona z fenkułem i cytryną","titleEn":"Fish baked with fennel and lemon","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"zupa-z-fenkulu-i-ziemniakow","titlePl":"Zupa z fenkułu i ziemniaków","titleEn":"Fennel and potato soup","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"fenkul-duszony-z-pomidorami","titlePl":"Fenkuł duszony z pomidorami","titleEn":"Fennel braised with tomatoes","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"wieprzowina-z-fenkulem","titlePl":"Wieprzowina z fenkułem","titleEn":"Pork with fennel","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"makaron-z-fenkulem-i-kielbasa","titlePl":"Makaron z fenkułem i kiełbasą","titleEn":"Pasta with fennel and sausage","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"salatka-z-fenkulu-i-pomaranczy","titlePl":"Sałatka z fenkułu i pomarańczy","titleEn":"Fennel and orange salad","anchor":"en:fennel-bulbs","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"zupa-kukurydziana","titlePl":"Zupa kukurydziana","titleEn":"Corn chowder","anchor":"en:canned-corn","meal":"obiad","cuisine":"amerykańska","classic":true}
+{"id":"kurczak-z-kukurydza-w-sosie-smietanowym","titlePl":"Kurczak z kukurydzą w sosie śmietanowym","titleEn":"Creamy chicken with corn","anchor":"en:canned-corn","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"ryz-z-kukurydza-i-groszkiem","titlePl":"Ryż z kukurydzą i groszkiem","titleEn":"Rice with corn and peas","anchor":"en:canned-corn","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"zupa-meksykanska-z-kukurydza-i-fasola","titlePl":"Zupa meksykańska z kukurydzą i fasolą","titleEn":"Mexican corn and bean soup","anchor":"en:canned-corn","meal":"obiad","cuisine":"meksykańska","classic":false}
+{"id":"placki-z-kukurydza-i-cukinia","titlePl":"Placki z kukurydzą i cukinią","titleEn":"Corn and zucchini fritters","anchor":"en:canned-corn","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"chili-z-kukurydza-i-fasola","titlePl":"Chili z kukurydzą i fasolą","titleEn":"Corn and bean chili","anchor":"en:canned-corn","meal":"obiad","cuisine":"meksykańska","classic":false}
+{"id":"salatka-z-kukurydza-i-tunczykiem","titlePl":"Sałatka z kukurydzą i tuńczykiem","titleEn":"Corn and tuna salad","anchor":"en:canned-corn","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-meksykanska-z-kukurydza-i-fasola","titlePl":"Sałatka meksykańska z kukurydzą i fasolą","titleEn":"Mexican corn and bean salad","anchor":"en:canned-corn","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"quesadilla-z-kukurydza-i-serem","titlePl":"Quesadilla z kukurydzą i serem","titleEn":"Corn and cheese quesadilla","anchor":"en:canned-corn","meal":"kolacja","cuisine":"meksykańska","classic":false}
+{"id":"salatka-z-kukurydza-i-kurczakiem","titlePl":"Sałatka z kukurydzą i kurczakiem","titleEn":"Corn and chicken salad","anchor":"en:canned-corn","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"esquites-kukurydza-z-limonka-i-serem","titlePl":"Esquites – kukurydza z limonką i serem","titleEn":"Esquites","anchor":"en:canned-corn","meal":"kolacja","cuisine":"meksykańska","classic":true}
+{"id":"salatka-z-kukurydza-papryka-i-ryzem","titlePl":"Sałatka z kukurydzą, papryką i ryżem","titleEn":"Corn, pepper and rice salad","anchor":"en:canned-corn","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"placuszki-kukurydziane","titlePl":"Placuszki kukurydziane","titleEn":"Corn fritters","anchor":"en:canned-corn","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"salsa-kukurydziana-z-nachos","titlePl":"Salsa kukurydziana z nachos","titleEn":"Corn salsa with tortilla chips","anchor":"en:canned-corn","meal":"przekąska-deser","cuisine":"meksykańska","classic":false}
+{"id":"muffiny-kukurydziane","titlePl":"Muffiny kukurydziane","titleEn":"Corn muffins","anchor":"en:canned-corn","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"dip-z-kukurydza-i-serem","titlePl":"Dip z kukurydzą i serem","titleEn":"Cheesy corn dip","anchor":"en:canned-corn","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"kukurydza-pieczona-z-przyprawami","titlePl":"Kukurydza pieczona z przyprawami","titleEn":"Spiced roasted corn","anchor":"en:canned-corn","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"babeczki-z-kukurydza-i-boczkiem","titlePl":"Babeczki z kukurydzą i boczkiem","titleEn":"Corn and bacon savoury bites","anchor":"en:canned-corn","meal":"przekąska-deser","cuisine":"amerykańska","classic":false}
+{"id":"tapenada-na-grzankach","titlePl":"Tapenada na grzankach","titleEn":"Tapenade on toast","anchor":"en:olives","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"salatka-z-oliwkami-i-pomarancza","titlePl":"Sałatka z oliwkami i pomarańczą","titleEn":"Olive and orange salad","anchor":"en:olives","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"makaron-puttanesca","titlePl":"Makaron puttanesca","titleEn":"Pasta puttanesca","anchor":"en:olives","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"kurczak-z-oliwkami-i-cytryna","titlePl":"Kurczak z oliwkami i cytryną","titleEn":"Chicken with olives and lemon","anchor":"en:olives","meal":"kolacja","cuisine":"północnoafrykańska","classic":true}
+{"id":"focaccia-z-oliwkami","titlePl":"Focaccia z oliwkami","titleEn":"Olive focaccia","anchor":"en:olives","meal":"kolacja","cuisine":"włoska","classic":true}
+{"id":"salatka-z-oliwkami-ziemniakami-i-jajkiem","titlePl":"Sałatka z oliwkami, ziemniakami i jajkiem","titleEn":"Potato, olive and egg salad","anchor":"en:olives","meal":"kolacja","cuisine":"hiszpańska","classic":false}
+{"id":"muffuletta","titlePl":"Muffuletta","titleEn":"Muffuletta sandwich","anchor":"en:olives","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"oliwki-marynowane-z-ziolami","titlePl":"Oliwki marynowane z ziołami","titleEn":"Herb-marinated olives","anchor":"en:olives","meal":"przekąska-deser","cuisine":"grecka","classic":false}
+{"id":"oliwki-w-ciescie","titlePl":"Oliwki w cieście","titleEn":"Olive cheese balls","anchor":"en:olives","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"oliwki-nadziewane-serem","titlePl":"Oliwki nadziewane serem","titleEn":"Cheese-stuffed olives","anchor":"en:olives","meal":"przekąska-deser","cuisine":"hiszpańska","classic":false}
+{"id":"chlebek-z-oliwkami-i-serem","titlePl":"Chlebek z oliwkami i serem","titleEn":"Olive and cheese bread","anchor":"en:olives","meal":"przekąska-deser","cuisine":"francuska","classic":false}
+{"id":"szaszlyki-z-oliwek-sera-i-salami","titlePl":"Szaszłyki z oliwek, sera i salami","titleEn":"Olive, cheese and salami skewers","anchor":"en:olives","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"oliwki-smazone-w-panierce","titlePl":"Oliwki smażone w panierce","titleEn":"Fried breaded olives","anchor":"en:olives","meal":"przekąska-deser","cuisine":"włoska","classic":true}
+{"id":"zupa-z-czosnku-niedzwiedziego","titlePl":"Zupa z czosnku niedźwiedziego","titleEn":"Wild garlic soup","anchor":"en:wild-garlic","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"makaron-z-pesto-z-czosnku-niedzwiedziego","titlePl":"Makaron z pesto z czosnku niedźwiedziego","titleEn":"Pasta with wild garlic pesto","anchor":"en:wild-garlic","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"pierogi-z-czosnkiem-niedzwiedzim-i-serem","titlePl":"Pierogi z czosnkiem niedźwiedzim i serem","titleEn":"Wild garlic and cheese pierogi","anchor":"en:wild-garlic","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"risotto-z-czosnkiem-niedzwiedzim","titlePl":"Risotto z czosnkiem niedźwiedzim","titleEn":"Wild garlic risotto","anchor":"en:wild-garlic","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"kurczak-z-maslem-z-czosnku-niedzwiedziego","titlePl":"Kurczak z masłem z czosnku niedźwiedziego","titleEn":"Chicken with wild garlic butter","anchor":"en:wild-garlic","meal":"obiad","cuisine":"domowa","classic":false}
+{"id":"kopytka-z-czosnkiem-niedzwiedzim","titlePl":"Kopytka z czosnkiem niedźwiedzim","titleEn":"Wild garlic potato dumplings","anchor":"en:wild-garlic","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"twarozek-z-czosnkiem-niedzwiedzim","titlePl":"Twarożek z czosnkiem niedźwiedzim","titleEn":"Quark with wild garlic","anchor":"en:wild-garlic","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"placki-z-czosnkiem-niedzwiedzim","titlePl":"Placki z czosnkiem niedźwiedzim","titleEn":"Wild garlic fritters","anchor":"en:wild-garlic","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"omlet-z-czosnkiem-niedzwiedzim","titlePl":"Omlet z czosnkiem niedźwiedzim","titleEn":"Wild garlic omelette","anchor":"en:wild-garlic","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"pesto-z-czosnku-niedzwiedziego-na-grzankach","titlePl":"Pesto z czosnku niedźwiedziego na grzankach","titleEn":"Wild garlic pesto toasts","anchor":"en:wild-garlic","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"salatka-ziemniaczana-z-czosnkiem-niedzwiedzim","titlePl":"Sałatka ziemniaczana z czosnkiem niedźwiedzim","titleEn":"Potato salad with wild garlic","anchor":"en:wild-garlic","meal":"kolacja","cuisine":"niemiecka","classic":false}
+{"id":"buleczki-z-czosnkiem-niedzwiedzim","titlePl":"Bułeczki z czosnkiem niedźwiedzim","titleEn":"Wild garlic rolls","anchor":"en:wild-garlic","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"karczochy-po-rzymsku","titlePl":"Karczochy po rzymsku","titleEn":"Roman-style artichokes","anchor":"en:artichokes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"makaron-z-karczochami-i-cytryna","titlePl":"Makaron z karczochami i cytryną","titleEn":"Pasta with artichokes and lemon","anchor":"en:artichokes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"risotto-z-karczochami","titlePl":"Risotto z karczochami","titleEn":"Artichoke risotto","anchor":"en:artichokes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"karczochy-faszerowane","titlePl":"Karczochy faszerowane","titleEn":"Stuffed artichokes","anchor":"en:artichokes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"kurczak-z-karczochami","titlePl":"Kurczak z karczochami","titleEn":"Chicken with artichokes","anchor":"en:artichokes","meal":"obiad","cuisine":"włoska","classic":false}
+{"id":"karczochy-gotowane-z-sosem-winegret","titlePl":"Karczochy gotowane z sosem winegret","titleEn":"Boiled artichokes with vinaigrette","anchor":"en:artichokes","meal":"obiad","cuisine":"francuska","classic":true}
+{"id":"pizza-z-karczochami-i-szynka","titlePl":"Pizza z karczochami i szynką","titleEn":"Pizza with artichokes and ham","anchor":"en:artichokes","meal":"obiad","cuisine":"włoska","classic":true}
+{"id":"cykoria-zapiekana-z-szynka-i-serem","titlePl":"Cykoria zapiekana z szynką i serem","titleEn":"Endives baked with ham and cheese","anchor":"en:endives","meal":"kolacja","cuisine":"francuska","classic":true}
+{"id":"salatka-z-cykorii-z-gruszka-i-orzechami","titlePl":"Sałatka z cykorii z gruszką i orzechami","titleEn":"Endive salad with pear and walnuts","anchor":"en:endives","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"lodeczki-z-cykorii-z-twarozkiem","titlePl":"Łódeczki z cykorii z twarożkiem","titleEn":"Endive boats with cream cheese","anchor":"en:endives","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"cykoria-karmelizowana","titlePl":"Cykoria karmelizowana","titleEn":"Caramelised endives","anchor":"en:endives","meal":"kolacja","cuisine":"francuska","classic":false}
+{"id":"salatka-z-cykorii-i-pomaranczy","titlePl":"Sałatka z cykorii i pomarańczy","titleEn":"Endive and orange salad","anchor":"en:endives","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"lodeczki-z-cykorii-z-lososiem","titlePl":"Łódeczki z cykorii z łososiem","titleEn":"Endive boats with smoked salmon","anchor":"en:endives","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"cykoria-z-grilla-z-serem-plesniowym","titlePl":"Cykoria z grilla z serem pleśniowym","titleEn":"Grilled endives with blue cheese","anchor":"en:endives","meal":"kolacja","cuisine":"domowa","classic":false}
+{"id":"zupa-ogorkowa","titlePl":"Zupa ogórkowa","titleEn":"Pickled cucumber soup","anchor":"en:gherkins-pickled-in-brine","meal":"obiad","cuisine":"polska","classic":true}
+{"id":"rassolnik","titlePl":"Rassolnik","titleEn":"Rassolnik","anchor":"en:gherkins-pickled-in-brine","meal":"obiad","cuisine":"rosyjska","classic":true}
+{"id":"zrazy-z-ogorkiem-kiszonym-i-boczkiem","titlePl":"Zrazy z ogórkiem kiszonym i boczkiem","titleEn":"Beef roulades with pickles and bacon","anchor":"en:gherkins-pickled-in-brine","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"zupa-ogorkowa-wegetarianska","titlePl":"Zupa ogórkowa wegetariańska","titleEn":"Vegetarian pickle soup","anchor":"en:gherkins-pickled-in-brine","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"sos-ogorkowy-do-pulpetow","titlePl":"Sos ogórkowy do pulpetów","titleEn":"Meatballs in pickle sauce","anchor":"en:gherkins-pickled-in-brine","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"pierogi-z-ogorkiem-kiszonym-i-ziemniakami","titlePl":"Pierogi z ogórkiem kiszonym i ziemniakami","titleEn":"Pierogi with pickles and potato","anchor":"en:gherkins-pickled-in-brine","meal":"obiad","cuisine":"polska","classic":false}
+{"id":"salatka-z-ogorkow-kiszonych-z-cebula","titlePl":"Sałatka z ogórków kiszonych z cebulą","titleEn":"Pickle and onion salad","anchor":"en:gherkins-pickled-in-brine","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-sledziowa-z-ogorkiem-kiszonym","titlePl":"Sałatka śledziowa z ogórkiem kiszonym","titleEn":"Herring salad with pickles","anchor":"en:gherkins-pickled-in-brine","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-ziemniaczana-z-ogorkiem-kiszonym","titlePl":"Sałatka ziemniaczana z ogórkiem kiszonym","titleEn":"Potato salad with pickles","anchor":"en:gherkins-pickled-in-brine","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"salatka-z-kiszonych-ogorkow-jajka-i-kukurydzy","titlePl":"Sałatka z kiszonych ogórków, jajka i kukurydzy","titleEn":"Pickle, egg and corn salad","anchor":"en:gherkins-pickled-in-brine","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"tatar-z-ogorkiem-kiszonym","titlePl":"Tatar z ogórkiem kiszonym","titleEn":"Steak tartare with pickles","anchor":"en:gherkins-pickled-in-brine","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"salatka-z-kielbasa-i-ogorkiem-kiszonym","titlePl":"Sałatka z kiełbasą i ogórkiem kiszonym","titleEn":"Sausage and pickle salad","anchor":"en:gherkins-pickled-in-brine","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"ogorki-kiszone-domowe","titlePl":"Ogórki kiszone domowe","titleEn":"Homemade fermented pickles","anchor":"en:gherkins-pickled-in-brine","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"ogorki-malosolne","titlePl":"Ogórki małosolne","titleEn":"Quick-fermented half-sour pickles","anchor":"en:gherkins-pickled-in-brine","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"kanapki-z-ogorkiem-kiszonym-i-smalcem","titlePl":"Kanapki z ogórkiem kiszonym i smalcem","titleEn":"Pickles and lard on bread","anchor":"en:gherkins-pickled-in-brine","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"ogorki-kiszone-w-panierce","titlePl":"Ogórki kiszone w panierce","titleEn":"Fried pickles","anchor":"en:gherkins-pickled-in-brine","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"roladki-z-szynki-z-ogorkiem","titlePl":"Roladki z szynki z ogórkiem","titleEn":"Ham and pickle roll-ups","anchor":"en:gherkins-pickled-in-brine","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"koreczki-z-ogorkiem-i-serem","titlePl":"Koreczki z ogórkiem i serem","titleEn":"Pickle and cheese bites","anchor":"en:gherkins-pickled-in-brine","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"salatka-z-ogorkiem-konserwowym-i-jajkiem","titlePl":"Sałatka z ogórkiem konserwowym i jajkiem","titleEn":"Gherkin and egg salad","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"sos-tatarski-z-jajkiem","titlePl":"Sos tatarski z jajkiem","titleEn":"Tartare sauce with egg","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"polska","classic":true}
+{"id":"salatka-z-ogorkiem-konserwowym-i-kurczakiem","titlePl":"Sałatka z ogórkiem konserwowym i kurczakiem","titleEn":"Gherkin and chicken salad","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"pasta-z-ogorkiem-konserwowym-i-serem-zoltym","titlePl":"Pasta z ogórkiem konserwowym i serem żółtym","titleEn":"Cheese and gherkin spread","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"hot-dogi-z-ogorkiem-konserwowym","titlePl":"Hot dogi z ogórkiem konserwowym","titleEn":"Hot dogs with gherkins","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"amerykańska","classic":true}
+{"id":"salatka-z-makaronem-i-ogorkiem-konserwowym","titlePl":"Sałatka z makaronem i ogórkiem konserwowym","titleEn":"Pasta salad with gherkins","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"polska","classic":false}
+{"id":"burgery-z-ogorkiem-konserwowym-i-serem","titlePl":"Burgery z ogórkiem konserwowym i serem","titleEn":"Cheeseburgers with gherkins","anchor":"en:pickled-gherkins","meal":"kolacja","cuisine":"amerykańska","classic":false}
+{"id":"ogorki-konserwowe-domowe","titlePl":"Ogórki konserwowe domowe","titleEn":"Homemade pickled gherkins","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"polska","classic":true}
+{"id":"koreczki-z-ogorkiem-konserwowym-i-kabanosem","titlePl":"Koreczki z ogórkiem konserwowym i kabanosem","titleEn":"Gherkin and kabanos bites","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"jajka-faszerowane-z-ogorkiem-konserwowym","titlePl":"Jajka faszerowane z ogórkiem konserwowym","titleEn":"Deviled eggs with gherkins","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"polska","classic":false}
+{"id":"ogorki-konserwowe-w-plasterkach-z-miodem","titlePl":"Ogórki konserwowe w plasterkach z miodem","titleEn":"Bread and butter pickles","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"amerykańska","classic":true}
+{"id":"tortilla-rolls-z-ogorkiem-i-szynka","titlePl":"Tortilla rolls z ogórkiem i szynką","titleEn":"Ham and gherkin tortilla pinwheels","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"domowa","classic":false}
+{"id":"kanapki-z-pasta-tatarska","titlePl":"Kanapki z pastą tatarską","titleEn":"Tartare spread sandwiches","anchor":"en:pickled-gherkins","meal":"przekąska-deser","cuisine":"polska","classic":false}
