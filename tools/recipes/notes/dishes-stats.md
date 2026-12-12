@@ -2,52 +2,52 @@
 
 Wygenerowane przez `npm run dishes:stats` z `data/dishes.jsonl`. Siatka i ograniczenia: sekcja 5 `recipe_module/recipe-dataset.md`.
 
-**1840 dań**, 136 kotwic, 290 komórek (śr. 6.3 dania na komórkę). Klasyki (`classic: true`): 665 (36.1%).
+**2035 dań**, 151 kotwic, 322 komórek (śr. 6.3 dania na komórkę). Klasyki (`classic: true`): 715 (35.1%).
 
 ## Posiłki
 
 | posiłek | dania | udział |
 | --- | --- | --- |
-| śniadanie | 174 | 9.5% |
-| obiad | 803 | 43.6% |
-| kolacja | 588 | 32.0% |
-| przekąska-deser | 275 | 14.9% |
+| śniadanie | 204 | 10.0% |
+| obiad | 852 | 41.9% |
+| kolacja | 680 | 33.4% |
+| przekąska-deser | 299 | 14.7% |
 
 ## Kuchnie
 
-Polska i domowa razem: **888 (48.3%)**, cel ok. 50%.
+Polska i domowa razem: **1020 (50.1%)**, cel ok. 50%.
 
 | kuchnia | dania | udział |
 | --- | --- | --- |
-| polska | 477 | 25.9% |
-| domowa | 411 | 22.3% |
-| włoska | 235 | 12.8% |
-| francuska | 96 | 5.2% |
-| amerykańska | 90 | 4.9% |
-| chińska | 61 | 3.3% |
-| grecka | 54 | 2.9% |
-| bliskowschodnia | 43 | 2.3% |
-| indyjska | 41 | 2.2% |
-| meksykańska | 40 | 2.2% |
-| hiszpańska | 38 | 2.1% |
-| brytyjska | 36 | 2.0% |
-| japońska | 34 | 1.8% |
-| niemiecka | 21 | 1.1% |
-| turecka | 19 | 1.0% |
-| tajska | 18 | 1.0% |
-| skandynawska | 15 | 0.8% |
-| północnoafrykańska | 14 | 0.8% |
-| węgierska | 13 | 0.7% |
-| rosyjska | 13 | 0.7% |
-| koreańska | 12 | 0.7% |
-| bałkańska | 12 | 0.7% |
+| polska | 566 | 27.8% |
+| domowa | 454 | 22.3% |
+| włoska | 251 | 12.3% |
+| francuska | 101 | 5.0% |
+| amerykańska | 96 | 4.7% |
+| chińska | 62 | 3.0% |
+| grecka | 54 | 2.7% |
+| hiszpańska | 50 | 2.5% |
+| bliskowschodnia | 44 | 2.2% |
+| brytyjska | 43 | 2.1% |
+| meksykańska | 42 | 2.1% |
+| indyjska | 41 | 2.0% |
+| japońska | 35 | 1.7% |
+| niemiecka | 26 | 1.3% |
+| skandynawska | 20 | 1.0% |
+| turecka | 19 | 0.9% |
+| tajska | 18 | 0.9% |
+| węgierska | 14 | 0.7% |
+| rosyjska | 14 | 0.7% |
+| północnoafrykańska | 14 | 0.7% |
+| koreańska | 12 | 0.6% |
+| bałkańska | 12 | 0.6% |
 | wietnamska | 10 | 0.5% |
-| południowoamerykańska | 9 | 0.5% |
-| czeska | 5 | 0.3% |
-| ukraińska | 5 | 0.3% |
+| południowoamerykańska | 9 | 0.4% |
+| czeska | 5 | 0.2% |
+| ukraińska | 5 | 0.2% |
 | portugalska | 4 | 0.2% |
-| żydowska | 3 | 0.2% |
-| karaibska | 3 | 0.2% |
+| żydowska | 3 | 0.1% |
+| karaibska | 3 | 0.1% |
 | indonezyjska | 2 | 0.1% |
 | austriacka | 2 | 0.1% |
 | litewska | 2 | 0.1% |
@@ -59,9 +59,9 @@ Oznaczenie nadane przy pisaniu tytułu (`m`/`v`/`w` w `.cache/dishes-raw/`), nie
 
 |  | dania | udział | cel |
 | --- | --- | --- | --- |
-| wegetariańskie (z wegańskimi) | 957 | 52.0% | ok. 30% |
-| w tym wegańskie | 300 | 16.3% | ok. 10% |
-| z mięsem lub rybą | 883 | 48.0% |  |
+| wegetariańskie (z wegańskimi) | 957 | 47.0% | ok. 30% |
+| w tym wegańskie | 300 | 14.7% | ok. 10% |
+| z mięsem lub rybą | 1078 | 53.0% |  |
 
 ## Grupy kotwic
 
@@ -69,6 +69,7 @@ Oznaczenie nadane przy pisaniu tytułu (`m`/`v`/`w` w `.cache/dishes-raw/`), nie
 | --- | --- | --- |
 | mięso | 15 | 175 |
 | ryby | 14 | 159 |
+| wędliny i przetwory | 15 | 195 |
 | warzywa | 49 | 683 |
 | nabiał | 24 | 388 |
 | zboża | 15 | 191 |
@@ -91,6 +92,7 @@ Oznaczenie nadane przy pisaniu tytułu (`m`/`v`/`w` w `.cache/dishes-raw/`), nie
 | `en:tilapia` | tilapia | obiad | 6 |
 | `en:tomato-purees` | passata | obiad | 6 |
 | `en:artichokes` | karczoch | obiad | 7 |
+| `en:canned-sardines` | sardynka | kolacja | 7 |
 | `en:canned-tomatoes` | pomidory z puszki | obiad | 7 |
 | `en:corn-salad` | roszponka | kolacja | 7 |
 | `en:endives` | cykoria | kolacja | 7 |
@@ -98,8 +100,7 @@ Oznaczenie nadane przy pisaniu tytułu (`m`/`v`/`w` w `.cache/dishes-raw/`), nie
 | `en:gilthead-seabream` | dorada | obiad | 7 |
 | `en:mussels` | małż | obiad | 7 |
 | `en:rabbit-meat` | królik | obiad | 7 |
-| `en:basmati-rices` | ryż basmati | obiad | 8 |
-| `en:carp` | karp | obiad | 8 |
+| `en:surimi` | surimi | kolacja | 7 |
 
 ## Komórki poniżej 6 dań
 
@@ -117,5 +118,5 @@ Brak.
 | `en:mixed-vegetables` | mieszanka warzyw | mrożonka pomocnicza; dania niosą konkretne warzywa |
 | `en:garden-cress` | rzeżucha | dodatek do jajek i kanapek; dania niesie jajko |
 | `en:bran` | otręby | dodatek do pieczywa i musli, nie niesie dania |
-| `en:rye-flours` | mąka żytnia | mąka do pieczenia i zakwasu; żurek ma kotwicę w kiełbasie (spoza siatki) |
+| `en:rye-flours` | mąka żytnia | mąka do pieczenia i zakwasu; żurek ma kotwicę w kiełbasie |
 | `en:rice-flours` | mąka ryżowa | mąka pomocnicza (zagęszczanie, panierka) |

@@ -661,5 +661,101 @@
       "camembert-zapiekany-z-miodem-i-rozmarynem"
     ],
     "reason": "ten sam pieczony camembert"
+  },
+  {
+    "anchor": "en:sausages",
+    "keep": "zurek-z-kielbasa-i-jajkiem",
+    "drop": [
+      "zurek-ze-smietana-i-jajkiem"
+    ],
+    "reason": "ten sam żurek"
+  },
+  {
+    "anchor": "en:smoked-salmons",
+    "keep": "jajecznica-z-lososiem-wedzonym",
+    "drop": [
+      "jajecznica-z-lososiem-i-szczypiorkiem"
+    ],
+    "reason": "jajecznicę robi się z łososia wędzonego"
+  },
+  {
+    "anchor": "en:eggs",
+    "keep": "jajecznica-z-kielbasa",
+    "drop": [
+      "jajecznica-z-kielbasa-i-cebula-na-chlebie"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:cheeses",
+    "keep": "gofry-wytrawne-z-serem-i-szynka",
+    "drop": [
+      "gofry-z-szynka-i-serem"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:tomato-purees",
+    "keep": "pizza-z-salami",
+    "drop": [
+      "pizza-z-salami-i-papryka"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:quarks",
+    "keep": "twarozek-z-wedzona-makrela",
+    "drop": [
+      "makrela-wedzona-z-twarozkiem-i-rzodkiewka"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:dried-peas",
+    "keep": "grochowka-z-wedzonka",
+    "drop": [
+      "zupa-grochowa-z-szynka"
+    ],
+    "reason": "ta sama grochówka"
+  },
+  {
+    "anchor": "en:buckwheat-groats",
+    "keep": "blinis-gryczane-z-lososiem",
+    "drop": [
+      "blini-z-lososiem-wedzonym"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:basmati-rices",
+    "keep": "kedgeree",
+    "drop": [
+      "kedgeree-z-makrela-wedzona"
+    ],
+    "reason": "wariant ryby"
+  },
+  {
+    "anchor": "en:salmons",
+    "keep": "jajka-w-koszulce-z-lososiem-na-grzance",
+    "drop": [
+      "jajka-po-benedyktynsku-z-lososiem-wedzonym"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:chorizos",
+    "keep": "gulasz-z-ciecierzycy-z-chorizo",
+    "drop": [
+      "zupa-z-ciecierzycy-i-chorizo"
+    ],
+    "reason": "to samo danie"
+  },
+  {
+    "anchor": "en:lettuces",
+    "keep": "salatka-cezar-z-jajkiem",
+    "drop": [
+      "salatka-cezar-z-anchois"
+    ],
+    "reason": "ta sama sałatka cezar"
   }
 ]

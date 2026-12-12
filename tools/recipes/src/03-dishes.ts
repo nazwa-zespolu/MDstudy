@@ -63,8 +63,12 @@ interface VocabEntry {
 // ---------------------------------------------------------------------------
 // Siatka
 // ---------------------------------------------------------------------------
-/** Grupy słownika, z których biorą się kotwice („kasze” i „makarony/ryż” to grupy „zboża” i „makarony”). */
-const ANCHOR_GROUPS = ["mięso", "ryby", "warzywa", "nabiał", "zboża", "strączkowe", "jaja", "makarony"];
+/**
+ * Grupy słownika, z których biorą się kotwice („kasze” i „makarony/ryż” to grupy „zboża” i „makarony”).
+ * „wędliny i przetwory” dołączone po pierwszym przebiegu, bo bez nich dania mięsne były w mniejszości
+ * (sekcja 5 zakłada ok. 30% wegetariańskich), a żurek, śledź czy tuńczyk nie miały kotwicy.
+ */
+const ANCHOR_GROUPS = ["mięso", "ryby", "wędliny i przetwory", "warzywa", "nabiał", "zboża", "strączkowe", "jaja", "makarony"];
 
 const DEFAULT_MEALS: Record<string, Meal[]> = {
   mięso: ["obiad", "kolacja"],
@@ -75,6 +79,7 @@ const DEFAULT_MEALS: Record<string, Meal[]> = {
   strączkowe: ["obiad", "kolacja"],
   jaja: ["śniadanie", "obiad", "kolacja", "przekąska-deser"],
   makarony: ["obiad", "kolacja"],
+  "wędliny i przetwory": ["obiad", "kolacja"],
 };
 
 /** Kotwice bez własnych dań: składniki pomocnicze albo zbyt wąskie, by nieść danie. */
@@ -85,7 +90,7 @@ const SKIP: Record<string, string> = {
   "en:mixed-vegetables": "mrożonka pomocnicza; dania niosą konkretne warzywa",
   "en:frozen-potato-fries": "półprodukt; dania niesie ziemniak",
   "en:bran": "dodatek do pieczywa i musli, nie niesie dania",
-  "en:rye-flours": "mąka do pieczenia i zakwasu; żurek ma kotwicę w kiełbasie (spoza siatki)",
+  "en:rye-flours": "mąka do pieczenia i zakwasu; żurek ma kotwicę w kiełbasie",
   "en:rice-flours": "mąka pomocnicza (zagęszczanie, panierka)",
   "en:garden-cress": "dodatek do jajek i kanapek; dania niesie jajko",
   "en:sprouts": "dodatek do kanapek i sałatek",
@@ -115,6 +120,17 @@ const MEAL_OVERRIDES: Record<string, Meal[]> = {
   "en:shrimps": ["obiad", "kolacja", "przekąska-deser"],
   "en:mussels": ["obiad"],
   "en:calamari": ["obiad", "przekąska-deser"],
+  // wędliny i przetwory
+  "en:frankfurter-sausages": ["śniadanie", "kolacja"],
+  "en:hams": ["śniadanie", "obiad", "kolacja"],
+  "en:salami": ["kolacja", "przekąska-deser"],
+  "en:herring": ["obiad", "kolacja", "przekąska-deser"],
+  "en:canned-sardines": ["kolacja"],
+  "en:smoked-salmons": ["śniadanie", "kolacja", "przekąska-deser"],
+  "en:smoked-mackerels": ["śniadanie", "kolacja"],
+  "en:surimi": ["kolacja"],
+  "pl:kabanosy": ["kolacja", "przekąska-deser"],
+  "en:bacon": ["śniadanie", "obiad", "kolacja"],
   // warzywa
   "en:potatoes": ["śniadanie", "obiad", "kolacja", "przekąska-deser"],
   "en:tomatoes": ["śniadanie", "obiad", "kolacja", "przekąska-deser"],
